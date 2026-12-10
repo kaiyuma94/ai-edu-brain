@@ -130,3 +130,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - [[Car et al. 2025 - DECODE digital health competencies framework]], [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]], [[Pusic et al. 2018 - Learning to balance efficiency and innovation for adaptive expertise]], [[Dell'Acqua et al. 2023 - Navigating the jagged technological frontier]], [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]], [[Adler-Milstein, Redelmeier & Wachter 2024 - The limits of clinician vigilance as an AI safety bulwark]], [[Vaccaro, Almaatouq & Malone 2024 - When combinations of humans and AI are useful]], [[Gaube et al. 2021 - Do as AI say]]
 - New concept: [[Adaptive expertise]]
 - Updated: deskilling, human-AI collaboration patterns, automation bias, levels of human control, revising outcomes, cognitive offloading
+
+## 2026-12-10 ingest | Effects of AI on learning
+- 12 new sources: [[Kosmyna et al. 2025 - Your brain on ChatGPT]], [[Bassner et al. 2026 - Less stress, better scores, same learning]], [[Barcaui 2025 - ChatGPT as a cognitive crutch]], [[Rismanchian et al. 2026 - Faster completion, less learning]], [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]], [[Lehmann, Cornelius & Sting 2025 - AI meets the classroom]], [[Darvishi et al. 2024 - Impact of AI assistance on student agency]], [[Kestin et al. 2025 - AI tutoring outperforms in-class active learning]], [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]], [[Fan et al. 2025 - Beware of metacognitive laziness]], [[Sparrow, Liu & Wegner 2011 - Google effects on memory]], [[Lawson et al. 2026 - Color me confounded]]
+- Already in vault, updated: [[Lee et al. 2025 - The impact of generative AI on critical thinking]] (DOI, effect size, caveats, links to new concepts)
+- New concepts: [[Performance–learning dissociation]], [[Metacognitive laziness]]
+- Updated: Cognitive offloading, Deskilling, never-skilling and mis-skilling, Productive struggle, Self-regulated learning (Cognitive surrender already cited Lee et al.)
+- New tag: topic/ai-and-learning
+- Not added: Wang & Fan 2025 meta-analysis (retracted April 2026)

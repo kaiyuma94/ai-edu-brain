@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 # Cognitive offloading
 
@@ -18,6 +18,8 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Desirable difficulties: removing effort can harm durable learning. Source: [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]]
 - Never-skilling: in learners, offloading from the start can mean the skill is never built. See [[Deskilling, never-skilling and mis-skilling]]
 - AI use linked to lower critical thinking via offloading (correlational survey). Source: [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]
+- Effects-of-AI-on-learning studies: offloading shows up as less study time, lower retention and shallower reasoning. See [[Performance–learning dissociation]], e.g. [[Rismanchian et al. 2026 - Faster completion, less learning]], [[Barcaui 2025 - ChatGPT as a cognitive crutch]], [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]]
+- Google effect: people remember where to find information rather than the information. Source: [[Sparrow, Liu & Wegner 2011 - Google effects on memory]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

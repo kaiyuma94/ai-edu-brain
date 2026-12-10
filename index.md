@@ -20,6 +20,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Performance–learning dissociation]]: AI raises scores while learning stays flat or drops
+- [[Metacognitive laziness]]: handing self-regulation over to AI
 - [[Adaptive expertise]]
 - [[Deskilling, never-skilling and mis-skilling]]
 - [[Cognitive offloading]]
@@ -238,6 +240,18 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Perkins et al. 2024 - The AI Assessment Scale]]
 - [[Van der Vleuten et al. 2012 - A model for programmatic assessment fit for purpose]] (abstract)
 - [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]: Kai's paper; teacher stance and hidden curriculum
+- [[Kosmyna et al. 2025 - Your brain on ChatGPT]]
+- [[Bassner et al. 2026 - Less stress, better scores, same learning]]
+- [[Barcaui 2025 - ChatGPT as a cognitive crutch]]
+- [[Rismanchian et al. 2026 - Faster completion, less learning]]
+- [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]]
+- [[Lehmann, Cornelius & Sting 2025 - AI meets the classroom]]
+- [[Darvishi et al. 2024 - Impact of AI assistance on student agency]]
+- [[Kestin et al. 2025 - AI tutoring outperforms in-class active learning]]
+- [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]]
+- [[Fan et al. 2025 - Beware of metacognitive laziness]]
+- [[Sparrow, Liu & Wegner 2011 - Google effects on memory]]
+- [[Lawson et al. 2026 - Color me confounded]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)
