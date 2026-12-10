@@ -1,0 +1,45 @@
+filters:
+  and:
+    - file.inFolder("wiki")
+formulas:
+  links_out: file.links.length
+properties:
+  formula.links_out:
+    displayName: Links out
+views:
+  - type: table
+    name: Concepts
+    filters:
+      and:
+        - type == "concept"
+    order:
+      - file.name
+      - aliases
+      - tags
+      - formula.links_out
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Entities
+    filters:
+      and:
+        - type == "entity"
+    groupBy:
+      property: kind
+      direction: ASC
+    order:
+      - file.name
+      - affiliation
+      - tags
+  - type: table
+    name: Recently changed
+    order:
+      - file.name
+      - type
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 30

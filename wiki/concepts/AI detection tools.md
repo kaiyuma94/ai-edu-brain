@@ -1,0 +1,30 @@
+---
+type: concept
+aliases: [AI-detectie, AI detectors]
+tags: [topic/assessment, topic/policy]
+created: 2026-12-08
+updated: 2026-12-08
+---
+# AI detection tools
+
+**Definition.** Software claiming to detect AI-generated text.
+
+## Why it matters for AI in education
+Tempting for worried examiners, but unreliable.
+
+## Evidence
+- Detection scores may not be used as evidence of fraud because they are unreliable; examiners check authenticity, examination boards decide. Source: [[UMCG - AI guideline, Education and Training chapter]]
+- Easy to bypass and prone to false positives. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- Detectors create false confidence and can harm validity. Source: [[Dawson et al. 2024 - Validity matters more than cheating]]
+- Invest in redesign rather than detection. Source: [[Lodge et al. 2025 - Enacting assessment reform in a time of AI]]
+- Avoid detectors: inaccurate, biased against second-language writers, discourage a useful tool. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
+- 'AI-vermoedens vergen menselijk onderzoek en controle.' Source: [[Npuls 2025 - Visie op toetsing, examinering en AI]]
+- 'Een verdenking staven met een hoge score van een detectietool is nooit voldoende bewijs.' Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
+- Some student groups are wrongly flagged for AI misuse. Source: [[Bakker et al. 2024 - AI en kansengelijkheid]]
+
+## Tensions and open questions
+
+
+## Related
+- [[Process evidence of own work]]
+- [[Examination board]]

@@ -1,0 +1,132 @@
+---
+type: log
+---
+# Log
+
+Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed by bullets of pages created or changed.
+
+## 2026-12-08 setup | Vault scaffolded
+- Created folder structure, `CLAUDE.md`, `index.md`, `log.md`, templates and Bases.
+
+## 2026-12-08 import | Old vault copied to raw/my-archive
+- Copied 34 notes and 33 images from `~/Documents/Obsidian Vault` (Scribbles left out). Originals untouched.
+
+## 2026-12-08 ingest | STQ teaching portfolio (pilot)
+- Sources: [[Kai - STQ teaching portfolio (Dec 2026)]], [[Kai - STQ portfolio interview (Nov 2026)]]
+- Projects: [[Faculty AI in education]] (+6 outputs), [[STQ teaching portfolio]] (+1 output)
+- Areas: [[AI coordination - medical faculty]], [[Teaching]]
+- 18 concepts, 9 entities created (see index)
+
+## 2026-12-08 ingest | AI guideline notes
+- Sources: [[UMCG - AI guideline, Education and Training chapter]], [[Kai - Student AI guideline draft (v0.1-0.2)]]
+- New concepts: [[Transparency of AI use]], [[AI use declaration]], [[Process evidence of own work]], [[AI detection tools]]
+- New entities: [[UMCG]], [[University of Groningen]], [[Examination board]], [[ASReview]]
+- Updated: [[Practical AI guidelines]], [[Faculty AI in education]], 4 concept pages
+
+## 2026-12-08 fix | Kai's answers on guidelines and organisation
+- Renamed source to [[UMCG - AI guideline, Education and Training chapter]] (written by another team, not Kai).
+- Added [[Onderwijs and opleiden]], [[Faculty of Science and Engineering]]; updated [[UMCG]], [[University of Groningen]], student guideline scope.
+- Skipped Environmental AI literacy workshop (only an idea).
+
+## 2026-12-08 ingest | DocProf, Anke, Cluster DAT
+- Sources: [[Kai - Meetings with Evelyn (DocProf, 2026)]], [[Kai - Meetings with Anke (2026)]], [[Kai - Cluster DAT AI education]]
+- New project: [[Cluster DAT AI education]]
+- New concepts: [[Change agents]], [[Context engineering]], [[ELSA]], [[EU AI Act]], [[Custom AI tool development considerations]]
+- New entities: [[Anke]], [[Evelyn]], [[DocProf]], [[DASH]], [[UMCG AI office]]
+- Updated: [[AI training for teachers (pilot)]] (full workshop design), [[Practical AI guidelines]], [[AI-assisted grading]], [[AI literacy]], area page
+
+## 2026-12-08 ingest | Paper with Margreet Smit
+- Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]] (read from Springer, open access)
+- New: [[Teacher as role model]], [[Programmatic assessment]], [[Cognitive debt]], [[Wenckebach Institute]]
+- Updated 5 concept pages; linked to [[Paper on AI culture and socialisation]]
+
+## 2026-12-08 ingest | Curriculum redesign and two-lane reading list (14 sources)
+- Sources: Biggs 1996, Biggs/Tang/Kennedy 2022, Liu & Bridgeman 2023, Bridgeman et al. 2024, Corbin et al. 2025, Curtis 2025, Perkins et al. 2024, Dawson et al. 2024, TEQSA 2023 and 2025, Van der Vleuten et al. 2012, Klapproth 2026, Achourioti 2025, Laidlaw. Citation stubs in raw/papers.
+- New concepts: [[Two-lane approach]], [[AI Assessment Scale]], [[Discursive and structural assessment changes]], [[AI conditions in learning outcomes]], [[Intended learning processes]], [[SOLO taxonomy]]
+- New entities: [[University of Sydney]], [[TEQSA]]
+- Synthesis: [[How the curriculum redesign papers fit together]]
+- Updated 7 existing concept pages with new evidence
+
+## 2026-12-08 update | Two-lane approach clarified
+- Added 'what the lanes are and are not' (secure ≠ AI-free; checkpoint not foundation) and Kai's foundation-first reading linked to Klapproth, Achourioti, Perkins.
+
+## 2026-12-09 ingest | AMEE Guide 178
+- Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]] (full text, Kai's PDF; PDF not yet in raw/)
+- New concepts: TPACK, PICRAT, CBME, Learner as director, Human in the loop, ITS and virtual patients
+- Updated 6 concept pages
+
+## 2026-12-09 ingest | Npuls kennisbank batch 1 (7 items)
+- Sources: [[Npuls 2025 - Visie op toetsing, examinering en AI]], [[Renkema et al. 2025 - AI-GO raamwerk voor AI-geletterdheid]], [[Theelen et al. 2026 - AI-GO in Actie]], [[Npuls 2026 - AI-waaier voor toetsen]], [[Npuls 2026 - RAISE raamwerk risicobeoordeling AI]], [[Npuls 2026 - Visietool Toetsen]], [[Npuls 2026 - AI, curriculum en arbeidsmarkt]]
+- New: [[AI-GO framework]], [[AI risk assessment]], [[Npuls]]
+- Updated 11 concept/entity pages
+- Remaining AI items in kennisbank: algoritmeregister, Aan de slag met de AI Act, continuous delivery AI EdTech, Referentiekader 2.0, AI Act inleiding, AI funderend onderwijs, AI en kansengelijkheid, Kit AI-assistenten, AI Act webinar, Startnota State of AI, Slimmer onderwijs met AI
+
+## 2026-12-09 ingest | Npuls batch 2 (7 items)
+- Sources: [[Beekman et al. 2025 - Handreiking 1 Toetsing en examinering in het tijdperk van AI]], [[Beekman et al. 2025 - Handreiking 2 AI-integratie op programmaniveau]], [[Beekman et al. 2025 - Handreiking 3 Ontwerpen van AI-gedreven toetstaken]], [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]], [[Bakker et al. 2024 - AI en kansengelijkheid]], [[Npuls 2024 - Kit workshop AI-assistenten in het onderwijs]], [[Npuls 2026 - Aan de slag met de AI Act]]
+- New: [[AI and equal opportunity]]
+- Updated: two-lane, AI conditions in learning outcomes, examination board, AI Act, detection, human in the loop, transparency, process evidence, teacher PD, vision and guidelines outputs
+
+## 2026-12-09 ingest | Alternative assessment part 1: process-based assessment (12 sources)
+- Kai's framing: insight into, and assessment of, the process that precedes the product (e.g. writing a paper)
+- Sources: Flower & Hayes 1981, Hattie & Timperley 2007, Nicol & Macfarlane-Dick 2006, Leijten & Van Waes 2013, Conijn et al. 2022, Driessen et al. 2007, Swiecki et al. 2022, Oliveira et al. 2025 (DRIVE), Nguyen et al. 2024, Cheng et al. 2024, McDermott et al. 2025, Gehringer & Bhandari 2026
+- New concepts: [[Continuous process assessment]], [[Writing as a process]], [[Writing process analytics]], [[AI interaction logs as evidence]], [[Human-AI collaboration patterns]], [[Portfolio assessment]], [[Feedback levels]], [[Self-regulated learning]]
+- Updated: process evidence, intended learning processes, programmatic assessment, AI use declaration, transparency, outsourcing, learner as director, two-lane
+
+## 2026-12-09 ingest | Alternative assessment part 2: oral and live assessment (10 sources)
+- Sources: Joughin 1998, Joughin 2010, Huxham et al. 2012, Memon et al. 2010, Sotiriadou et al. 2020, Ward et al. 2024, Davey et al. 2025, Pearce & Chiavaroli 2023, Koenders & Hsiao 2026 (UU), Church et al. 2025 (preprint)
+- New concepts: [[Oral assessment]], [[Interactive oral assessment]], [[Oral process interview]], [[Authentic assessment]]
+- Updated: two-lane, process evidence, equal opportunity, validity, AI interview as reflective assessment, AI-resilient design principles
+
+## 2026-12-09 ingest | Alternative assessment part 3: assessing AI judgement (10 sources)
+- Sources: Sadler 1989, Tai et al. 2018, Bearman et al. 2024, Bearman & Ajjawi 2023, Long & Magerko 2020, Hornberger et al. 2023, Russell et al. 2023, Goddard et al. 2012, Lee et al. 2025, Lee & Yu (preprint)
+- New concepts: [[Evaluative judgement]], [[Critical evaluation of AI output]], [[Automation bias]]
+- Updated: AI literacy, cognitive surrender, epistemic agency, human in the loop, self-regulated learning, two-lane
+
+## 2026-12-09 ingest | AI as assessor, through levels of human control (13 sources)
+- Kai's lens: human in the loop / on the loop / out of the loop / in command
+- Sources: Parasuraman et al. 2000, HLEG 2019, Santoni de Sio & van den Hoven 2018, Shneiderman 2020, Parasuraman & Riley 1997, Bainbridge 1983, Molenaar 2022, Cukurova 2024, Akata et al. 2020, Goulas et al. 2026, Heinrich et al. 2025, Olivos et al. (preprint), Gaggioli et al. (preprint)
+- New concepts: [[Levels of human control]] (hub), [[Meaningful human control]]
+- Updated: human in the loop, AI-assisted grading, hybrid intelligence, automation bias, EU AI Act
+
+## 2026-12-09 ingest | Learning outcomes in the AI era (13 sources)
+- Kai's focus: programme-level outcome frameworks; adding (e.g. AI literacy), redefining and removing outcomes
+- Sources: QF-EHEA/Dublin descriptors, NLQF, Raamplan 2020, Stovel et al. 2023 (CanMEDS 2025), UNESCO 2024, EC & OECD AILit, Ng et al. 2021, Çalışkan et al. 2022, Oregon State Bloom's revisited, Gonsalves 2024, Lodge et al. 2023 (calculator), Barkhuff et al. 2026 (preprint), Monash
+- New concepts: [[Revising learning outcomes for AI]] (hub), [[Qualification frameworks]], [[CanMEDS]], [[Bloom's taxonomy]]
+- Updated: AI conditions in learning outcomes, AI literacy, CBME, constructive alignment, outsourcing intellectual work
+- CLAUDE.md: added definition of paper vs article
+
+## 2026-12-09 idea | Three layers of AI in learning outcomes
+- Kai's seed idea captured in [[Three layers of AI in learning outcomes]], with a first mapping of vault sources
+
+## 2026-12-09 ingest | Faculty AI education vision v1.1 (Kai)
+- Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]] (EN read in full; NL parallel). Originals not yet in raw/ (stub in raw/my-docs/Faculty AI vision)
+- New concept: [[AI pedagogy]]
+- Updated: AI literacy, epistemic agency, cognitive surrender, hidden curriculum, teacher as role model, productive struggle, revising outcomes, process assessment, Biesta, idea note on three layers
+
+## 2026-12-09 ingest | Sources behind the faculty AI vision
+- 15 sources in four groups: purposes of education (Biesta 2009, 2020; Biesta & van Braak 2020; Huang et al. 2025), cognitive surrender and offloading (Shaw & Nave 2026; Risko & Gilbert 2016; Li et al. 2026), epistemic agency and reflection (Damşa et al. 2010; Chen 2025; Mann et al. 2009), hidden curriculum, role modelling and productive struggle (Hafferty & Franks 1994; Cruess et al. 2008; Passi et al. 2013; Bjork 1994; Kapur 2008)
+- New concepts: [[Cognitive offloading]], [[Reflective practice]]
+- Ma & Smit paper confirmed as STQ Appendix 2 and linked under socialisation
+- AMEE Guide 178 PDF now in raw/papers
+
+## 2026-12-09 update | Huang et al. 2025 and Li et al. 2026
+- Huang: added effect sizes, coding scheme and caveats; corrected "most fragile" (that is socialisation, k = 11)
+- Li et al.: abstract found, read: abstract
+
+## 2026-12-09 update | Kapur, Bjork, Huang removed
+- [[Kapur 2008 - Productive failure]] read in full from PDF
+- [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]] written from secondary knowledge (read: secondary)
+- Huang et al. 2025 meta-analysis removed at Kai's request: its coding of studies to Biesta's domains (e.g. subjectification = self-efficacy, motivation) does not match Biesta's meaning
+
+## 2026-12-09 ingest | Deskilling and never-skilling
+- Sources: [[Abdulnour, Gin & Boscardin 2025 - Educational strategies for clinical supervision of AI use]], [[Berzin & Topol 2025 - Preserving clinical skills in the age of AI assistance]], [[van de Sande et al. 2025 - Endoscopist deskilling risk after exposure to AI in colonoscopy]], [[Monteith et al. 2026 - Artificial intelligence and deskilling in medicine]] (Budzyń et al. 2025 skipped at Kai's choice)
+- New concept: [[Deskilling, never-skilling and mis-skilling]]
+- Updated: Revising learning outcomes for AI, Cognitive offloading, Automation bias, idea note on three layers
+
+## 2026-12-09 update | Deskilling PDFs read
+- [[Abdulnour, Gin & Boscardin 2025 - Educational strategies for clinical supervision of AI use]] and [[Berzin & Topol 2025 - Preserving clinical skills in the age of AI assistance]] read in full from Kai's PDFs. Lancet piece is by Berzin & Topol (was wrongly 'Berzina'; renamed)
+
+## 2026-12-09 ingest | References from Abdulnour and Berzin & Topol
+- [[Car et al. 2025 - DECODE digital health competencies framework]], [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]], [[Pusic et al. 2018 - Learning to balance efficiency and innovation for adaptive expertise]], [[Dell'Acqua et al. 2023 - Navigating the jagged technological frontier]], [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]], [[Adler-Milstein, Redelmeier & Wachter 2024 - The limits of clinician vigilance as an AI safety bulwark]], [[Vaccaro, Almaatouq & Malone 2024 - When combinations of humans and AI are useful]], [[Gaube et al. 2021 - Do as AI say]]
+- New concept: [[Adaptive expertise]]
+- Updated: deskilling, human-AI collaboration patterns, automation bias, levels of human control, revising outcomes, cognitive offloading

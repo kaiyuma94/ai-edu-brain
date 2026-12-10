@@ -1,0 +1,30 @@
+---
+type: concept
+aliases: [Epistemische autonomie]
+tags: [topic/literacy, topic/ethics]
+created: 2026-12-08
+updated: 2026-12-09
+---
+# Epistemic agency
+
+**Definition.** A learner staying active in deciding what to accept, question or reject, and on what grounds, including resisting AI suggestions and knowing when to work without AI.
+
+## Why it matters for AI in education
+It is the student-level form of subjectification and the direct counter to cognitive surrender.
+
+## Evidence
+- Students should be able to say what an AI response contributed, where they disagreed and what judgement was their own. Source: [[Kai - STQ portfolio interview (Nov 2026)]]
+- Core aim of Kai's personal vision: students develop their own judgement and voice. Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- Judging the trustworthiness of each AI interaction, not AI in general. Source: [[Bearman & Ajjawi 2023 - Learning to work with the black box]]
+- Central counter to cognitive surrender in Kai's vision; students decide what to adopt, reject, add, and why. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
+- Shared epistemic agency in groups. Source: [[Damşa et al. 2010 - Shared epistemic agency]]
+- AI as epistemic infrastructure; 'epistemic substitution'. Source: [[Chen 2025 - Generative AI as epistemic infrastructure in education]]
+- Subjectification as existing as a subject rather than an object. Source: [[Biesta 2020 - Risking ourselves in education]]
+
+## Tensions and open questions
+- How to assess it?
+
+## Related
+- [[Cognitive surrender]]
+- [[Biesta's purposes of education]]
+- [[Socratic questioning]]

@@ -1,0 +1,31 @@
+---
+type: concept
+aliases: [Validity of assessment, Toetsvaliditeit]
+tags: [topic/assessment]
+created: 2026-12-08
+updated: 2026-12-09
+---
+# Assessment validity and AI
+
+**Definition.** Whether an assessment still provides adequate evidence that the student attained the learning objective, when AI can produce the submitted product.
+
+## Why it matters for AI in education
+The concern that started most institutional responses to ChatGPT, and still the most-raised one by teachers and examination boards.
+
+## Evidence
+- Written assignments seen as particularly vulnerable by stakeholders. Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- Kai frames this as only one part of the problem; protecting assessment alone leaves broader questions unanswered. Source: [[Kai - STQ portfolio interview (Nov 2026)]]
+- Fraud is defined by assessability: use is fraud when the learning outcomes can no longer be assessed. Source: [[UMCG - AI guideline, Education and Training chapter]]
+- Fraud becomes a validity question; formative and programmatic assessment as answers. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- 'Validity is a claim not an absolute'; a valid submission represents actual capability; cheating is one threat to validity. Source: [[Dawson et al. 2024 - Validity matters more than cheating]]
+- Take-home tasks can't be made AI-proof. Source: [[Liu & Bridgeman 2023 - What to do about assessments if we can't out-design or out-run AI]]
+- The essay was never the point; AI makes the standard take-home essay mostly irrelevant for gauging learning. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
+- Take-home artefacts no longer reliably show learning; validity survives with better assisted and more purposeful unassisted assessment. Source: [[Pearce & Chiavaroli 2023 - Rethinking assessment in response to generative AI]]
+
+## Tensions and open questions
+- Role of examination boards when misuse is suspected.
+
+## Related
+- [[AI-resilient assessment design principles]]
+- [[Constructive alignment]]
+- [[Outsourcing intellectual work]]

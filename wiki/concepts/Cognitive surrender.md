@@ -1,0 +1,30 @@
+---
+type: concept
+aliases: [Cognitieve overgave]
+tags: [topic/literacy]
+created: 2026-12-08
+updated: 2026-12-09
+---
+# Cognitive surrender
+
+**Definition.** Accepting AI output without real evaluation because its volume, fluency and confidence make scrutiny feel unnecessary.
+
+## Why it matters for AI in education
+Names the risk that matters more than obvious errors: plausible output quietly replacing student judgement.
+
+## Evidence
+- Reflection on AI's contribution is part of how education should address cognitive surrender. Source: [[Kai - STQ portfolio interview (Nov 2026)]]
+- Productivity pressure encourages superficial acceptance of answers. Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- Related risk named in the literature: [[Cognitive debt]]. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- Clinical precursor: automation bias and its mitigators. Source: [[Goddard, Roudsari & Wyatt 2012 - Automation bias]] → [[Automation bias]]
+- More confidence in GenAI, less critical thinking. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
+- Risk of narrowing perspectives, language and reasoning when many students use the same systems. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
+- Term coined: adopting AI output with minimal scrutiny, overriding intuition and deliberation; confidence rises even after AI errors. Source: [[Shaw & Nave 2026 - Thinking fast, slow, and artificial]]
+
+## Tensions and open questions
+- Old vault note "Overcoming cognitive surrender" not yet ingested.
+
+## Related
+- [[Epistemic agency]]
+- [[Outsourcing intellectual work]]
+- [[Productive struggle]]

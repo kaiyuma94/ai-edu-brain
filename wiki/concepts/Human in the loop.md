@@ -1,0 +1,22 @@
+---
+type: concept
+aliases: [Human oversight, Menselijke controle]
+tags: [topic/assessment, topic/ethics]
+created: 2026-12-08
+updated: 2026-12-09
+---
+# Human in the loop
+
+**Definition.** Keeping a human responsible for checking AI-generated items, scores and conclusions, especially in high-stakes assessment.
+
+## Evidence
+- Essential until LLMs are reliably better than human raters. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
+- No automated grading by GenAI without human control. Source: [[UMCG - AI guideline, Education and Training chapter]]
+- AI may never decide pass/fail autonomously. Source: [[Npuls 2025 - Visie op toetsing, examinering en AI]]
+- 'AI ondersteunt, mensen beslissen.' Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
+- Humans remain the arbiters of quality of AI output. Source: [[Bearman et al. 2024 - Developing evaluative judgement for a time of generative AI]]; accountability as automation-bias mitigator: [[Goddard, Roudsari & Wyatt 2012 - Automation bias]]
+- HITL formally means intervention in every decision cycle; contrast on-the-loop and in-command. Source: [[HLEG 2019 - Ethics guidelines for trustworthy AI]] → [[Levels of human control]]
+- Being in the loop is not enough: teachers deferred to harsh AI grading errors. Source: [[Goulas, Megalokonomou & Sotirakopoulos 2026 - Why do experts miss AI's errors]]; see [[Meaningful human control]]
+
+## Related
+- [[AI-assisted grading]] · [[Examination board]]

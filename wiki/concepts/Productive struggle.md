@@ -1,0 +1,27 @@
+---
+type: concept
+aliases: [Productieve worsteling]
+tags: [topic/curriculum-design]
+created: 2026-12-08
+updated: 2026-12-09
+---
+# Productive struggle
+
+**Definition.** Effortful engagement with a challenging task, supported by guidance and feedback, that drives deeper learning.
+
+## Why it matters for AI in education
+AI makes struggle easy to skip. Kai's reflection on the AI interview format suggests struggle also builds a sense of ownership.
+
+## Evidence
+- Valued in Kai's personal educational vision. Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- Less ownership felt over AI-assisted text than over self-written text. Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- AI as a source of 'productive friction': output is material to verify, question, improve or justify. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
+- Desirable difficulties. Source: [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]]
+- Productive failure: struggling before instruction improves transfer. Source: [[Kapur 2008 - Productive failure]]
+
+## Tensions and open questions
+- Is the ownership effect substantive or habit?
+
+## Related
+- [[AI interview as reflective assessment]]
+- [[Cognitive surrender]]

@@ -1,0 +1,36 @@
+filters:
+  and:
+    - type == "project"
+formulas:
+  days_left: if(deadline, (date(deadline) - today()).days, "")
+properties:
+  note.status:
+    displayName: Status
+  formula.days_left:
+    displayName: Days left
+views:
+  - type: kanban
+    name: Board
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - idea
+      - active
+      - paused
+      - done
+    order:
+      - file.name
+      - area
+      - deadline
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - status
+      - area
+      - deadline
+      - formula.days_left
+    sort:
+      - property: deadline
+        direction: ASC

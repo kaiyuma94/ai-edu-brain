@@ -1,0 +1,26 @@
+---
+type: concept
+aliases: [Cognitieve ontlasting, Offloading]
+tags: [topic/theory]
+created: 2026-12-09
+updated: 2026-12-09
+---
+# Cognitive offloading
+
+**Definition.** Using physical action or external tools to change a task's information-processing demands so as to reduce cognitive demand (Risko & Gilbert 2016).
+
+## Why it matters for AI in education
+Separates deliberate, useful offloading from unexamined surrender. The vision's 'support vs outsourcing' is a decision about what may be offloaded.
+
+## Evidence
+- Definition, triggers and consequences; metacognitive framework. Source: [[Risko & Gilbert 2016 - Cognitive offloading]]
+- Surrender goes beyond offloading: AI output overrides one's own intuition and deliberation. Source: [[Shaw & Nave 2026 - Thinking fast, slow, and artificial]]
+- Desirable difficulties: removing effort can harm durable learning. Source: [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]]
+- Never-skilling: in learners, offloading from the start can mean the skill is never built. See [[Deskilling, never-skilling and mis-skilling]]
+- AI use linked to lower critical thinking via offloading (correlational survey). Source: [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]
+
+## Tensions and open questions
+- When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])
+
+## Related
+- [[Cognitive surrender]] · [[Outsourcing intellectual work]] · [[Cognitive debt]] · [[Productive struggle]]

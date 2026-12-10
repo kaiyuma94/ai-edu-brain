@@ -1,0 +1,23 @@
+---
+type: concept
+aliases: [Kansengelijkheid, Equity, AI equity, Digital divide]
+tags: [topic/ethics, topic/policy]
+created: 2026-12-09
+updated: 2026-12-09
+---
+# AI and equal opportunity
+
+**Definition.** Whether AI in education narrows or widens differences between students: through access (devices, paid tools, language), bias in data and detectors, digital skills, and personalisation.
+
+## Evidence
+- Without action, AI more likely reduces equal opportunity; access, bias, digital divide, language; make equity an explicit goal. Source: [[Bakker et al. 2024 - AI en kansengelijkheid]]
+- Detectors disadvantage second-language writers. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
+- Equal access to tools is a teacher's responsibility when AI use is expected. Source: [[Npuls 2026 - AI-waaier voor toetsen]]
+- No forced accounts or purchases without a free alternative. Source: [[UMCG - AI guideline, Education and Training chapter]]
+- Orals did not disadvantage particular groups. Sources: [[Huxham, Campbell & Westwood 2012 - Oral versus written assessments]], [[Davey et al. 2025 - Interactive oral assessment as a final assessment in bioscience]]; but see fairness concerns for international graduates in [[Memon, Joughin & Memon 2010 - Oral assessment and postgraduate medical examinations]]
+
+## Tensions and open questions
+- Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].
+
+## Related
+- [[AI detection tools]] · [[ELSA]] · [[Human in the loop]]

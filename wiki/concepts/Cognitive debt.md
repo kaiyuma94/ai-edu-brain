@@ -1,0 +1,16 @@
+---
+type: concept
+aliases: []
+tags: [topic/literacy]
+created: 2026-12-08
+updated: 2026-12-08
+---
+# Cognitive debt
+
+**Definition.** The accumulated cost to one's own thinking skills from repeatedly relying on AI to do cognitive work (term from Kosmyna et al.).
+
+## Evidence
+- Cited as a risk of heavy GenAI reliance. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+
+## Related
+- [[Cognitive surrender]] · [[Outsourcing intellectual work]]

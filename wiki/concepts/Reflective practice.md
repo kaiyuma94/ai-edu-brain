@@ -1,0 +1,24 @@
+---
+type: concept
+aliases: [Reflectie, Reflective questions, Reflectieve vragen]
+tags: [topic/assessment, level/medical-education]
+created: 2026-12-09
+updated: 2026-12-09
+---
+# Reflective practice
+
+**Definition.** Deliberately examining one's own thinking, actions and their consequences to learn from them; in Kai's vision, reflective questions about AI use keep the student's own judgement central.
+
+## Why it matters for AI in education
+The main pedagogical counterweight to cognitive surrender in Kai's vision and student guideline.
+
+## Evidence
+- Reflective capacity seen as essential for professional competence; evidence base reviewed. Source: [[Mann, Gordon & MacLeod 2009 - Reflection and reflective practice in health professions education]]
+- Reflective questions about AI use: why AI here, what did it contribute, what judgement is mine. Sources: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]], [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- Short reflections alongside AI transcripts as assessment. Source: [[Gehringer & Bhandari 2026 - LLM conversation transcripts as homework]]
+
+## Tensions and open questions
+- Reflection can become a performative ritual (and can itself be AI-generated)
+
+## Related
+- [[Epistemic agency]] · [[AI use declaration]] · [[AI interview as reflective assessment]] · [[Self-regulated learning]]

@@ -1,0 +1,34 @@
+filters:
+  and:
+    - type == "source"
+properties:
+  note.authors:
+    displayName: Authors
+  note.status:
+    displayName: Status
+views:
+  - type: table
+    name: To read
+    filters:
+      and:
+        - status == "unread"
+    order:
+      - file.name
+      - authors
+      - year
+      - kind
+      - tags
+  - type: table
+    name: All sources
+    groupBy:
+      property: kind
+      direction: ASC
+    order:
+      - file.name
+      - authors
+      - year
+      - status
+      - rating
+    sort:
+      - property: year
+        direction: DESC

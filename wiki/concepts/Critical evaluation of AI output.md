@@ -1,0 +1,26 @@
+---
+type: concept
+aliases: [Kritische beoordeling van AI-output, Critical AI literacy, AI judgement]
+tags: [topic/ai-judgement, topic/literacy]
+created: 2026-12-09
+updated: 2026-12-09
+---
+# Critical evaluation of AI output
+
+**Definition.** Checking AI output against criteria such as accuracy, completeness, relevance, bias and ethics, and deciding what to accept, adapt or reject, with reasons.
+
+## Why it matters for AI in education
+This is the observable behaviour an assessment of AI judgement can target, through critique tasks, justified accept/adapt choices or logged interactions.
+
+## Evidence
+- Eight lenses for judging AI output; justification shows judgement. Source: [[Lee & Yu - Unpacking critical AI literacy through students' evaluation of AI-generated content]]
+- Critical thinking shifts to verification, integration and stewardship. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
+- Clinical competency: evaluate quality, accuracy, safety, appropriateness and bias of AI tools. Source: [[Russell et al. 2023 - Competencies for the use of AI-based tools by health care professionals]]
+- AI literacy defined around critically evaluating AI. Source: [[Long & Magerko 2020 - What is AI literacy]]
+- Critique of AI output as the first step of a marked task. Source: [[McDermott, Palmer & Norton 2025 - Assessing GenAI process not output]]
+
+## Tensions and open questions
+- Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use
+
+## Related
+- [[Evaluative judgement]] · [[AI literacy]] · [[Automation bias]] · [[Cognitive surrender]] · [[AI interaction logs as evidence]]
