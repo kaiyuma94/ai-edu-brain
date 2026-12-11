@@ -3,7 +3,7 @@ type: concept
 aliases: ["Performance vs learning", "Comfort trap", "Prestatie-leren-dissociatie"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Performance–learning dissociation
 
@@ -24,6 +24,13 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Counterpoint: a well-designed tutor beat active learning. Source: [[Kestin et al. 2025 - AI tutoring outperforms in-class active learning]]
 - Many positive ChatGPT studies are confounded; performance with tool ≠ learning. Source: [[Lawson et al. 2026 - Color me confounded]]
 - Theory: [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]]
+- Theoretical statement: GenAI research conflates performance and learning; use delayed retention and transfer tests. Source: [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]]
+- 'Performance paradox' named early. Source: [[Yan et al. 2024 - Promises and challenges of generative AI for human learning]]
+- ISAR model: AI can invert, substitute, augment or redefine learning. Source: [[Bauer et al. 2025 - Looking beyond the hype]]
+- Evidence review for policy. Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]; vendor review: [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]]
+- Semester-long quasi-experiment: no harm and no extra gain from AI. Source: [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
+- Counterpoint: meta-analysis finds GenAI improves higher-order thinking (g ≈ 0.6), strongest for good self-regulators. Source: [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]]
+- Counterpoint: ChatGPT improves case-solution quality in a 1,053-student RCT (performance with AI, OpenAI co-authored). Source: [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
 
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based

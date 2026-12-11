@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Cognitive offloading
 
@@ -20,6 +20,11 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - AI use linked to lower critical thinking via offloading (correlational survey). Source: [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]
 - Effects-of-AI-on-learning studies: offloading shows up as less study time, lower retention and shallower reasoning. See [[Performance–learning dissociation]], e.g. [[Rismanchian et al. 2026 - Faster completion, less learning]], [[Barcaui 2025 - ChatGPT as a cognitive crutch]], [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]]
 - Google effect: people remember where to find information rather than the information. Source: [[Sparrow, Liu & Wegner 2011 - Google effects on memory]]
+- Beneficial offloading (extraneous work) vs detrimental 'outsourcing' (the intrinsic learning work). Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
+- Three levels: assistive, substitutive, disruptive (opinion). Source: [[Jose et al. 2025 - Outsourcing cognition]]
+- Cognitive-load account: offloading as a response to transient information. Source: [[Chen et al. 2026 - Cognitive offloading and the transient information effect]]
+- Over-reliance on AI dialogue systems linked to weaker critical and analytical thinking (review, mostly pre-ChatGPT). Source: [[Zhai, Wibowo & Li 2024 - Over-reliance on AI dialogue systems and students' cognitive abilities]]
+- Most GenAI use in a tutor is information acquisition, not transformation (preprint). Source: [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

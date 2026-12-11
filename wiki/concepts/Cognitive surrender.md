@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve overgave]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Cognitive surrender
 
@@ -20,6 +20,8 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 - More confidence in GenAI, less critical thinking. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
 - Risk of narrowing perspectives, language and reasoning when many students use the same systems. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
 - Term coined: adopting AI output with minimal scrutiny, overriding intuition and deliberation; confidence rises even after AI errors. Source: [[Shaw & Nave 2026 - Thinking fast, slow, and artificial]]
+- Trust-driven routine GenAI use goes with less reflection and critical thinking in 299 STEM students; experience not protective (preprint, survey). Source: [[Choudhuri et al. 2026 - Thinking less, trusting more]]
+- Term spreading: editorial calling for 'reason first, then AI'. Source: [[Wiederhold 2026 - Cognitive surrender]]
 
 ## Tensions and open questions
 - Old vault note "Overcoming cognitive surrender" not yet ingested.

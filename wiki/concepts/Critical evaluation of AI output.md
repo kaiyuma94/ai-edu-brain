@@ -3,7 +3,7 @@ type: concept
 aliases: [Kritische beoordeling van AI-output, Critical AI literacy, AI judgement]
 tags: [topic/ai-judgement, topic/literacy]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Critical evaluation of AI output
 
@@ -18,6 +18,7 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Clinical competency: evaluate quality, accuracy, safety, appropriateness and bias of AI tools. Source: [[Russell et al. 2023 - Competencies for the use of AI-based tools by health care professionals]]
 - AI literacy defined around critically evaluating AI. Source: [[Long & Magerko 2020 - What is AI literacy]]
 - Critique of AI output as the first step of a marked task. Source: [[McDermott, Palmer & Norton 2025 - Assessing GenAI process not output]]
+- Reflective use of AI linked to stable or better critical thinking. Source: [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

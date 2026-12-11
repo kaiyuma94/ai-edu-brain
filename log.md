@@ -138,3 +138,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Updated: Cognitive offloading, Deskilling, never-skilling and mis-skilling, Productive struggle, Self-regulated learning (Cognitive surrender already cited Lee et al.)
 - New tag: topic/ai-and-learning
 - Not added: Wang & Fan 2025 meta-analysis (retracted April 2026)
+
+## 2026-12-11 ingest | AI and learning, round 2: offloading, surrender, learning process
+- Requested by Kai ('all of them') from a shortlist of 15
+- Papers: [[Zhai, Wibowo & Li 2024 - Over-reliance on AI dialogue systems and students' cognitive abilities]], [[Jose et al. 2025 - Outsourcing cognition]], [[Chen et al. 2026 - Cognitive offloading and the transient information effect]], [[Choudhuri et al. 2026 - Thinking less, trusting more]], [[Wiederhold 2026 - Cognitive surrender]], [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]], [[Bauer et al. 2025 - Looking beyond the hype]], [[Yan et al. 2024 - Promises and challenges of generative AI for human learning]], [[Yang et al. 2025 - Hidden tactics in generative AI-assisted writing]], [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]], [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]], [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]], [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
+- Reports: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]], [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]]
+- New concept: [[ISAR model]]
+- Updated: Cognitive offloading, Cognitive surrender, Cognitive debt, Performance–learning dissociation, Metacognitive laziness, Self-regulated learning, Productive struggle, Critical evaluation of AI output
+- Read levels: abstract or partial (automated summary of open full text); none read closely. Preprints marked in venue

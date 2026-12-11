@@ -3,7 +3,7 @@ type: concept
 aliases: []
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # Cognitive debt
 
@@ -11,6 +11,7 @@ updated: 2026-12-08
 
 ## Evidence
 - Cited as a risk of heavy GenAI reliance. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- Trust, routine use and disengagement may form a self-reinforcing 'cognitive debt' cycle (preprint). Source: [[Choudhuri et al. 2026 - Thinking less, trusting more]]
 
 ## Related
 - [[Cognitive surrender]] · [[Outsourcing intellectual work]]

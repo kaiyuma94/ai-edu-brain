@@ -3,7 +3,7 @@ type: concept
 aliases: [Productieve worsteling]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Productive struggle
 
@@ -19,6 +19,7 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 - Desirable difficulties. Source: [[Bjork 1994 - Memory and metamemory considerations in the training of human beings]]
 - Productive failure: struggling before instruction improves transfer. Source: [[Kapur 2008 - Productive failure]]
 - Removing effort with AI lowers retention and depth. See [[Performance–learning dissociation]], e.g. [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]], [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]]
+- AI as 'answer oracle' bypasses desirable difficulties (retrieval, generation). Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[ISAR model]]: inversion, substitution, augmentation, redefinition of learning by AI
 - [[Performance–learning dissociation]]: AI raises scores while learning stays flat or drops
 - [[Metacognitive laziness]]: handing self-regulation over to AI
 - [[Adaptive expertise]]
@@ -156,6 +157,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Lodge et al. 2023 - Assessment reform for the age of AI]]: TEQSA principles
 - [[Lodge et al. 2025 - Enacting assessment reform in a time of AI]]: TEQSA pathways
 - [[UMCG - AI guideline, Education and Training chapter]]: current UMCG-wide guideline, other team
+- [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]] (report)
+- [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]] (report)
 ### Papers
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]
@@ -252,6 +255,19 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Fan et al. 2025 - Beware of metacognitive laziness]]
 - [[Sparrow, Liu & Wegner 2011 - Google effects on memory]]
 - [[Lawson et al. 2026 - Color me confounded]]
+- [[Zhai, Wibowo & Li 2024 - Over-reliance on AI dialogue systems and students' cognitive abilities]]
+- [[Jose et al. 2025 - Outsourcing cognition]]
+- [[Chen et al. 2026 - Cognitive offloading and the transient information effect]]
+- [[Choudhuri et al. 2026 - Thinking less, trusting more]]
+- [[Wiederhold 2026 - Cognitive surrender]]
+- [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]]
+- [[Bauer et al. 2025 - Looking beyond the hype]]
+- [[Yan et al. 2024 - Promises and challenges of generative AI for human learning]]
+- [[Yang et al. 2025 - Hidden tactics in generative AI-assisted writing]]
+- [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]]
+- [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
+- [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]]
+- [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

@@ -3,7 +3,7 @@ type: concept
 aliases: ["Metacognitive offloading", "Metacognitieve luiheid"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Metacognitive laziness
 
@@ -17,6 +17,8 @@ Self-regulation is what lets students judge whether they have understood somethi
 - Students overestimate learning when substituting with LLMs. Source: [[Lehmann, Cornelius & Sting 2025 - AI meets the classroom]]
 - Students who used unrestricted GPT-4 did not realise they learned less. Source: [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]]
 - Confidence in AI predicts less critical thinking. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
+- Illusion of competence from fluent output; learners skip planning and monitoring. Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
+- Offloading evaluation lowers self-regulation and may lower autonomy. Source: [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]]
 
 ## Tensions and open questions
 - Can AI also scaffold metacognition instead of replacing it?
