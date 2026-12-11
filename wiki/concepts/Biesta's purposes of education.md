@@ -27,6 +27,7 @@ AI touches all three purposes at once, so a response limited to assessment secur
 - Becoming a subject needs relationships and the teacher's example, which AI cannot supply. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 - GenAI pressures qualification, socialisation and subjectification at once; integration should start from these purposes (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - Values card workshop on own AI use framed as subjectification: students take their own position on why they use AI. Source: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
+- SCOPE's PIF approach: students learn to navigate the interplay between socialisation and subjectification. Sources: [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]], [[SCOPE - Professional development of students (open textbook)]]
 
 ## Tensions and open questions
 - Literature reference still to add in the portfolio.
@@ -35,4 +36,4 @@ AI touches all three purposes at once, so a response limited to assessment secur
 ## Related
 - [[Constructive alignment]] (practical counterpart for qualification)
 - [[Hidden curriculum]] (socialisation)
-- [[Epistemic agency]] (subjectification) · [[Values-based reflection on AI use]]
+- [[Epistemic agency]] (subjectification) · [[Values-based reflection on AI use]] · [[Professional identity formation]]

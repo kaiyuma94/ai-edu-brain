@@ -24,6 +24,19 @@ updated: 2026-12-11
 3. They discuss with a neighbour what these values mean to them, how they used AI and why.
 4. The remaining cards, the ones not chosen, are probably values that were lost or traded off by using AI (e.g. efficiency gained, sustainability or creativity lost).
 
+## SCOPE six steps
+Follows the [[SCOPE approach]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]):
+| Step | In this workshop |
+|---|---|
+| 1 Experience | a recent, real use of AI |
+| 2 Observe | what did I do, and why? |
+| 3 Externalise | choose the value cards behind the choice |
+| 4 Share | discuss with a neighbour |
+| 5 Broaden | the leftover deck: values possibly lost; peers' different values |
+| 6 Experiment | try a different AI choice in the coming weeks (follow-up) |
+
+Builds on SCOPE's core values workshop (personal vs medical-context values, [[SCOPE - Professional development of students (open textbook)]]), applied to AI use.
+
 ## Why it might work
 - Makes the implicit values behind an AI choice explicit → [[Values-based reflection on AI use]]
 - The leftover deck makes trade-offs visible, so the choice becomes a weighing → [[Deciding whether to use AI]], [[Four component model of ethical decision-making]]

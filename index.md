@@ -22,6 +22,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Professional identity formation]]: becoming a professional, between socialisation and subjectification (PIF)
+- [[SCOPE approach]]: SCOPE's six-step reflective model for PIF
 - [[Values-based reflection on AI use]]: which values drive an AI choice, and which it trades off
 - [[Value sensitive design]]: accounting for human values in technology design
 - [[Slow AI]]: using AI deliberately slowly, where it supports reflection
@@ -207,6 +209,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]
 - [[Meijerman, Wijsman & Kirschner 2025 - Utrecht Roadmap for SoTL]] (citation only)
 - [[Denyer, Tranfield & van Aken 2008 - Developing design propositions through research synthesis]]
 - [[Friedman & Hendry 2012 - The Envisioning Cards]]
@@ -417,6 +420,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]]
 - [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
 ### Articles and talks
+- [[SCOPE - Professional development of students (open textbook)]] (open textbook, ch. 1)
 - [[Powell 2026 - Values-led GenAI toolkit for design education]] (blog)
 - [[Illingworth 2025 - Slowing down AI in higher education]] (blog)
 - [[University of Twente 2025 - Escaping Plagiarism, the AI escape room]] (project page)

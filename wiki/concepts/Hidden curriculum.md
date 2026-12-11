@@ -22,10 +22,11 @@ If AI use goes undiscussed, students still form norms about it, but teachers los
 - Students rationalise hidden use; teachers suspect it. Source: [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]]
 - Shame and peer-shaming shape what AI use is shown (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
 - MIT: fewer office hours, study groups and mentorship as AI replaces human contact; recommends in-person, AI-free spaces. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Socialisation can pass on harmful as well as helpful norms; subjectification as critical reflection on it. Source: [[SCOPE - Professional development of students (open textbook)]]
 
 ## Tensions and open questions
 - Kai's paper on this is probably {S} (to confirm).
 
 ## Related
 - [[Biesta's purposes of education]] (socialisation)
-- [[Sphere of control and sphere of influence]]
+- [[Sphere of control and sphere of influence]] · [[Professional identity formation]]

@@ -16,9 +16,10 @@ A counterweight to efficiency framing: makes room for [[Productive struggle]] an
 - Efficiency-focused AI can erode reflective practice; slow engagement encouraged reflection. Source: [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]]
 - Slow AI for universities: AI where it supports reflection, equity and care; students justify whether they used AI. Source: [[Illingworth 2025 - Slowing down AI in higher education]]
 - Faster or slower workshop idea: compare unaided and AI-supported work across tasks. Source: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
+- A setting that enables students to slow down is a conducive condition for reflective PIF education. Source: [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]
 
 ## Tensions and open questions
 - Slowness is not a value in itself for mundane tasks; the point is choosing.
 
 ## Related
-- [[Deciding whether to use AI]] · [[Cognitive surrender]] · [[Reflective practice]] · [[Environmental impact of AI]]
+- [[Deciding whether to use AI]] · [[Cognitive surrender]] · [[Reflective practice]] · [[Environmental impact of AI]] · [[SCOPE approach]]

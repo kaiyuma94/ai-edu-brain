@@ -19,10 +19,11 @@ Moves the conversation from rules ('is this allowed?') to judgement ('what matte
 - Students rated AI-mediated values reflection positively but wanted teachers, not AI, to guide moral judgement. Source: [[Ortí Martínez & Puerto Martínez 2026 - AI and training in values in higher education]]
 - Students spot benefits of GenAI more readily than risks; individually they name few implications. Source: [[Quince & Nikolic 2025 - Student identification of the implications of GenAI]]
 - Value-focused discussions raise the number of values people invoke (sensitivity) but not clearly their reasoning (preprint). Source: [[Garcia et al. 2024 - Value-focused discussions and ethical decision making]]
+- SCOPE's core values workshop compares personal values with values in the medical context. Source: [[SCOPE - Professional development of students (open textbook)]]
 
 ## Tensions and open questions
 - Does naming values change behaviour, or only talk about it? Follow-up data on actual AI decisions are rare.
 - Risk of moralising or guilt, and of socially desirable answers.
 
 ## Related
-- [[Value sensitive design]] · [[Deciding whether to use AI]] · [[Reflective practice]] · [[Biesta's purposes of education]] · [[Four component model of ethical decision-making]] · [[Npuls AIDO grant]]
+- [[Value sensitive design]] · [[Deciding whether to use AI]] · [[Reflective practice]] · [[Biesta's purposes of education]] · [[Four component model of ethical decision-making]] · [[Npuls AIDO grant]] · [[SCOPE approach]] · [[Professional identity formation]]

@@ -27,6 +27,7 @@ updated: 2026-12-11
 - What students take away: a personal "when do I use AI" rule → [[Deciding whether to use AI]]
 
 ## Links
+- In [[SCOPE approach]] terms this is a step-1 experience (and a step-6 experiment), followed by observing, sharing and broadening; slowing down is one of SCOPE's conducive conditions ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]])
 - [[Slow AI]]: slowing down as a design choice that invites reflection
 - [[Performance–learning dissociation]], [[Cognitive offloading]], [[Productive struggle]]
 - Kai's own experience of less ownership when AI shaped a text → [[Kai - STQ teaching portfolio (Dec 2026)]]

@@ -19,17 +19,22 @@ updated: 2026-12-11
 - Main accent: 2, *Onderwijsontwerp* (design and study learning activities; AI may be the subject of learning)
 - Criteria (20% each): relevance and links to existing knowledge; question and CIMO rationale; methodological quality; feasibility and support; knowledge sharing, use and sustainability
 
-## Intervention: one reflection cycle on own AI use
+## Pedagogical basis
+The [[SCOPE approach]] for [[Professional identity formation]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]): healthy PIF means students learn to navigate socialisation and subjectification, through six steps (experience, observe, externalise, share, broaden, experiment) under six conducive conditions (slow down, longitudinal, formal curriculum, no grading, interdisciplinary team, teacher training). This gives the proposal an evidence-informed, published, local design and a strong 'existing knowledge' section (criterion 1). Novelty: applying it to AI use as a PIF-related experience.
+
+## Intervention: one reflection cycle on own AI use (SCOPE six steps)
 1. Session 1: [[Values card workshop]] (existing)
 2. Session 2: [[Faster or slower workshop]]
-3. Follow-up (4–6 weeks): each student writes a personal "when do I use AI" rule and logs three AI decisions
+3. Follow-up (4–6 weeks): each student writes a personal "when do I use AI" rule and logs three AI decisions (step 6, experiment)
+
+Mapping: card workshop = steps 1–5 on a past AI use; faster or slower = a new step-1 experience in the room; follow-up = step 6.
 
 [[Tech-detox board game]] and [[AI escape room]] → future formats in the knowledge product.
 
 ## CIMO
-- **Context**: students in [[SCOPE]] personal development education (UG/UMCG), free GenAI use, unclear norms ([[Hidden curriculum]])
+- **Context**: medical students in [[SCOPE]]'s personal and professional development education (UMCG/UG), which presumably already meets SCOPE's conducive conditions (Kai to confirm) (ungraded, part of the formal curriculum, interdisciplinary team, trained teachers); free GenAI use and unclear norms, so AI habits are shaped by socialisation and the [[Hidden curriculum]]
 - **Intervention**: as above
-- **Mechanisms**: making implicit values explicit; the leftover deck makes the loss concrete; peers offer other perspectives; felt effort and ownership ([[Slow AI]]); taking a position (subjectification, [[Biesta's purposes of education]])
+- **Mechanisms** (follow the six steps): externalising makes implicit values behind an AI choice explicit; sharing and broadening (peers, the leftover deck) confront students with other values and with what they trade off; experimenting turns insight into a chosen behaviour; slowing down creates room for this ([[Slow AI]]). Overall: students move from AI habits absorbed through socialisation to a choice they own (subjectification, [[Biesta's purposes of education]]). Boundary-crossing mechanisms (identification, coordination, reflection, transformation) offer a coding frame for focus groups
 - **Outcomes**: ethical awareness, judgement and capacity to act ([[Four component model of ethical decision-making]]); unintended: guilt, socially desirable answers, reinforcing "efficiency always wins"
 
 ## Possible research question

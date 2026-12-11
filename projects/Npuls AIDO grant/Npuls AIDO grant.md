@@ -57,6 +57,7 @@ views:
 ```
 
 ## Key concepts and sources
+- Pedagogical basis: the [[SCOPE approach]] for [[Professional identity formation]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]], [[SCOPE - Professional development of students (open textbook)]]). The workshops follow its six steps; Context and Mechanisms in the proposal build on it.
 - Values and reflection: [[Values-based reflection on AI use]], [[Value sensitive design]], [[Reflective practice]], [[Biesta's purposes of education]] (subjectification), [[Epistemic agency]]
 - What students decide: [[Deciding whether to use AI]], [[Cognitive surrender]], [[Environmental impact of AI]], [[Slow AI]]
 - Outcomes: [[Four component model of ethical decision-making]] (awareness, judgement, acting)
@@ -71,3 +72,4 @@ views:
   - Is Kai a teacher in the setting where the research runs (a call requirement), and which students take the Scope workshops?
   - Who owns the card deck? Needed for open CC BY sharing.
   - Who is the methodological supporter besides the CTL?
+- 2026-12-11 (Kai): ground the workshops in the SCOPE approach as described in [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]. SCOPE is a PIF approach (and the UMCG centre behind it), not only a partner. Outline and workshop notes updated.
