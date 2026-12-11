@@ -188,3 +188,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Kai's question: does judgement resting on domain knowledge link to two lanes in the literature?
 - Papers: [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]], [[Li 2026 - Beyond cognitive offloading: what must remain internal]], [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
 - Updated: Two-lane approach (foundation-first reading extended with the judgement argument), Critical evaluation of AI output, AI hallucination literacy, Cognitive offloading
+
+## 2026-12-11 ingest | Teacher professionalisation for AI
+- Imported automatically
+- Sources: [[UNESCO 2024 - AI competency framework for teachers]], [[Mishra, Warr & Islam 2023 - TPACK in the age of ChatGPT and generative AI]], [[Celik 2023 - Towards intelligent-TPACK]], [[Ayubian et al. 2026 - Teachers and generative AI: a systematic review]], [[Renkema & Theelen 2026 - Teachers' AI literacy professional development in higher education]], [[Khamis et al. 2025 - From AI literacy to leadership: milestones for faculty development in HPE]], [[Khamis & Ungaretti 2025 - A structured faculty development model for AI integration in HPE]]
+- New concept: [[Teacher AI competence]]
+- Updated: Teacher professional development for AI, TPACK, Change agents
+- Not added (could not open): JMIR Med Educ 2026 faculty workshop series; follow-up study of AI workshops for health professional educators (PMC13012173); Teaching and Teacher Education 2026 meta-analysis on GenAI and teacher competence

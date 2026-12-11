@@ -3,7 +3,7 @@ type: concept
 aliases: [Vaandeldragers, Coordinators as change agents]
 tags: [topic/professional-development]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # Change agents
 
@@ -12,6 +12,7 @@ updated: 2026-12-08
 ## Evidence
 - Medicine board chose coordinators and examiners first, teachers in their slipstream. Source: [[Kai - Meetings with Evelyn (DocProf, 2026)]]
 - Tension: risks framing teaching as following orders rather than a profession. Source: [[Kai - Meetings with Evelyn (DocProf, 2026)]]
+- Leadership and institutional support drive teacher adoption. Source: [[Ayubian et al. 2026 - Teachers and generative AI: a systematic review]]
 
 ## Related
 - [[Teacher professional development for AI]] · [[AI training for teachers (pilot)]]

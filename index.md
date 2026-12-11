@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Teacher AI competence]]: what teachers need to know and do with AI; frameworks compared
 - [[AI hallucination literacy]]: spotting plausible but wrong AI output; claim-level verification
 - [[Cognitive forcing functions]]: make people think before or while seeing AI output
 - [[Learning from AI errors]]: students critique flawed AI output to train judgement
@@ -166,6 +167,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[UMCG - AI guideline, Education and Training chapter]]: current UMCG-wide guideline, other team
 - [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]] (report)
 - [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]] (report)
+- [[UNESCO 2024 - AI competency framework for teachers]]: five dimensions for teachers
 ### Papers
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]
@@ -321,6 +323,12 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]
 - [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
 - [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
+- [[Mishra, Warr & Islam 2023 - TPACK in the age of ChatGPT and generative AI]]
+- [[Celik 2023 - Towards intelligent-TPACK]]
+- [[Ayubian et al. 2026 - Teachers and generative AI: a systematic review]]
+- [[Renkema & Theelen 2026 - Teachers' AI literacy professional development in higher education]]
+- [[Khamis et al. 2025 - From AI literacy to leadership: milestones for faculty development in HPE]]
+- [[Khamis & Ungaretti 2025 - A structured faculty development model for AI integration in HPE]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)
