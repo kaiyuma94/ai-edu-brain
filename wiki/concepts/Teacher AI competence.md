@@ -19,6 +19,7 @@ Students' AI literacy and judgement depend on teachers who can model and design 
 - AI literacy, pedagogical knowledge and self-efficacy predict effective integration. Source: [[Ayubian et al. 2026 - Teachers and generative AI: a systematic review]]
 - Milestones for medical faculty, literacy to leadership. Source: [[Khamis et al. 2025 - From AI literacy to leadership: milestones for faculty development in HPE]]
 - Dutch AI literacy framework. Source: [[Renkema et al. 2025 - AI-GO raamwerk voor AI-geletterdheid]]
+- Teacher training on the values behind one's own AI use and on teaching students to reflect on AI. Source: [[Kai - AI values workshop slides (NVMO version)]]
 
 ## Tensions and open questions
 - Frameworks are many, evaluations few; almost no evidence of change in classroom practice
@@ -29,4 +30,4 @@ Students' AI literacy and judgement depend on teachers who can model and design 
 - [[TPACK]]
 - [[AI literacy]]
 - [[Teacher as role model]]
-- [[AI pedagogy]]
+- [[AI pedagogy]] · [[Values card workshop]]

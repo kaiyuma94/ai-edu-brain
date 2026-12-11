@@ -20,6 +20,7 @@ updated: 2026-12-11
 - Teacher as 'epistemic mentor' who models trust audits (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
 - Teacher example and relationship as what AI cannot replace. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 - MIT students see a double standard when instructors use AI for grading or slides. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Values card workshop given as teacher training so teachers reflect on their own AI values before modelling them. Source: [[Kai - AI values workshop slides (NVMO version)]]
 
 ## Related
-- [[Hidden curriculum]] · [[Sphere of control and sphere of influence]]
+- [[Hidden curriculum]] · [[Sphere of control and sphere of influence]] · [[Values card workshop]]
