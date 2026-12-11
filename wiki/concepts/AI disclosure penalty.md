@@ -17,6 +17,7 @@ Declarations and transparency rules ask students and teachers to accept this cos
 - Students rate feedback lower once told it is AI-generated. Source: [[Nazaretsky et al. 2025 - Who gives feedback matters]]
 - Fear of negative perception explains underreporting of AI use. Source: [[Ling, Kale & Imas 2026 - Underreporting of AI use]]
 - Shame and guilt drive hiding and selective disclosure (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
+- Students rate AI feedback higher blind but discount it when labelled; co-produced feedback is spared (preprint). Source: [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
 
 ## Tensions and open questions
 - Does the penalty shrink as AI use becomes normal, or when use is shown to be legitimate and reflective?

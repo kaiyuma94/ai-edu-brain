@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[AI-generated feedback]]: AI feedback on student work, what it does for learning
 - [[Teacher AI competence]]: what teachers need to know and do with AI; frameworks compared
 - [[AI hallucination literacy]]: spotting plausible but wrong AI output; claim-level verification
 - [[Cognitive forcing functions]]: make people think before or while seeing AI output
@@ -168,6 +169,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]] (report)
 - [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]] (report)
 - [[UNESCO 2024 - AI competency framework for teachers]]: five dimensions for teachers
+- [[European Commission - AI Act Service Desk: education and vocational training]]: high-risk education uses, Annex III point 3
 ### Papers
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]
@@ -329,6 +331,22 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Renkema & Theelen 2026 - Teachers' AI literacy professional development in higher education]]
 - [[Khamis et al. 2025 - From AI literacy to leadership: milestones for faculty development in HPE]]
 - [[Khamis & Ungaretti 2025 - A structured faculty development model for AI integration in HPE]]
+- [[Fleckenstein, Liebenow & Meyer 2023 - Automated feedback and writing: a meta-analysis]]
+- [[Meyer et al. 2024 - AI-generated feedback increases text revision and motivation]]
+- [[Steiss et al. 2024 - Comparing human and ChatGPT feedback on students' writing]]
+- [[Tate et al. 2024 - Can AI provide useful holistic essay scoring]]
+- [[Kay et al. 2026 - ChatGPT and human marking of bioscience essays]]
+- [[Warr, Oster & Isaac 2023 - Implicit bias in large language models]]
+- [[Grévisse 2024 - LLM-based automatic short answer grading in medical education]]
+- [[Kuling et al. 2026 - Assessment of short-answer questions by ChatGPT in a medical school course]]
+- [[Bolgova et al. 2025 - Evaluating LLMs as graders of medical short answer questions]]
+- [[Rajan, Alexander & Shenvi 2026 - Can AI grade like a professor]]
+- [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
+- [[Çiçek et al. 2025 - ChatGPT versus expert feedback on clinical reasoning]]
+- [[Brügge et al. 2024 - LLM patient simulation and structured feedback improve clinical decision making]]
+- [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
+- [[Çallı & Er 2026 - Systematic review of AI-generated formative feedback in higher education]]
+- [[Alsaiari et al. 2026 - Making AI-generated feedback matter]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

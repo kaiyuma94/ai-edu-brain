@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-Act, AI-verordening]
 tags: [topic/policy, topic/ethics]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # EU AI Act
 
@@ -15,6 +15,7 @@ updated: 2026-12-09
 - RAISE classifies AI systems by AI Act risk level. Source: [[Npuls 2026 - RAISE raamwerk risicobeoordeling AI]] (page summary)
 - AI used to evaluate learning or monitor cheating is high-risk; DPIA or FRIA may be required. Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
 - The human-oversight vocabulary (in the loop, on the loop, in command) comes from the 2019 ethics guidelines. Source: [[HLEG 2019 - Ethics guidelines for trustworthy AI]]
+- Annex III 3(b): AI evaluating learning outcomes is high-risk; Article 6(3) exceptions for narrow, preparatory or after-the-fact checking tasks, never for profiling. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
 
 ## Related
 - [[ELSA]] · [[Custom AI tool development considerations]]

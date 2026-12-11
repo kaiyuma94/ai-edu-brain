@@ -3,7 +3,7 @@ type: concept
 aliases: [Human in/on/out of the loop, Human-in-command, Levels of automation, Niveaus van menselijke controle]
 tags: [topic/human-control, topic/assessment]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Levels of human control
 
@@ -23,6 +23,8 @@ Kai's preferred lens for AI in assessment. It turns 'should we use AI for gradin
 - AI as 'second grader' flagging scripts: AI analyses, human decides. Source: [[Olivos, Kamelski & Ascui-Gac - Instructor-AI cooperation for grading essay questions]]
 - Policy positions: AI never decides pass/fail; 'AI ondersteunt, mensen beslissen'. Sources: [[Npuls 2025 - Visie op toetsing, examinering en AI]], [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
 - Clinician vigilance is a weak safety net for 'human in the loop'. Source: [[Adler-Milstein, Redelmeier & Wachter 2024 - The limits of clinician vigilance as an AI safety bulwark]]
+- OSPE grading: AI for first-pass ranking and flagging, humans keep pass/fail authority. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
+- AI Act exceptions roughly track control levels: checking after human grading vs grading itself. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
 
 ## Tensions and open questions
 - Being in the loop is not the same as being in control (automation bias, skill erosion)

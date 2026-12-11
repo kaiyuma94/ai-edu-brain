@@ -23,6 +23,8 @@ The concern that started most institutional responses to ChatGPT, and still the 
 - Take-home artefacts no longer reliably show learning; validity survives with better assisted and more purposeful unassisted assessment. Source: [[Pearce & Chiavaroli 2023 - Rethinking assessment in response to generative AI]]
 - Validity must be structural; rules and scales give an 'enforcement illusion'. Source: [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
 - Written reflection as summative assessment is compromised. Source: [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
+- Correlation with human scores does not mean pass/fail agreement. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
+- LLM marking is self-consistent but compresses grades toward the middle. Source: [[Kay et al. 2026 - ChatGPT and human marking of bioscience essays]]
 
 ## Tensions and open questions
 - Role of examination boards when misuse is suspected.

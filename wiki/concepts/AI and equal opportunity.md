@@ -16,6 +16,7 @@ updated: 2026-12-11
 - No forced accounts or purchases without a free alternative. Source: [[UMCG - AI guideline, Education and Training chapter]]
 - Orals did not disadvantage particular groups. Sources: [[Huxham, Campbell & Westwood 2012 - Oral versus written assessments]], [[Davey et al. 2025 - Interactive oral assessment as a final assessment in bioscience]]; but see fairness concerns for international graduates in [[Memon, Joughin & Memon 2010 - Oral assessment and postgraduate medical examinations]]
 - High achievers adopt AI more guardedly and critically. Source: [[Zagami 2026 - Guarded adoption of generative AI in higher education]]
+- Identical student writing scored differently when race was implied (preprint). Source: [[Warr, Oster & Isaac 2023 - Implicit bias in large language models]]
 
 ## Tensions and open questions
 - Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].

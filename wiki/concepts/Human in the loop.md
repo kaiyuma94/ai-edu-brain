@@ -3,7 +3,7 @@ type: concept
 aliases: [Human oversight, Menselijke controle]
 tags: [topic/assessment, topic/ethics]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Human in the loop
 
@@ -17,6 +17,8 @@ updated: 2026-12-09
 - Humans remain the arbiters of quality of AI output. Source: [[Bearman et al. 2024 - Developing evaluative judgement for a time of generative AI]]; accountability as automation-bias mitigator: [[Goddard, Roudsari & Wyatt 2012 - Automation bias]]
 - HITL formally means intervention in every decision cycle; contrast on-the-loop and in-command. Source: [[HLEG 2019 - Ethics guidelines for trustworthy AI]] → [[Levels of human control]]
 - Being in the loop is not enough: teachers deferred to harsh AI grading errors. Source: [[Goulas, Megalokonomou & Sotirakopoulos 2026 - Why do experts miss AI's errors]]; see [[Meaningful human control]]
+- Medical short-answer grading: AI for clear cases, humans for borderline. Source: [[Grévisse 2024 - LLM-based automatic short answer grading in medical education]]
+- Human–AI co-produced feedback keeps students' trust when disclosed (preprint). Source: [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
 
 ## Related
 - [[AI-assisted grading]] · [[Examination board]]
