@@ -174,3 +174,6 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[AI hallucination literacy]]
 - Updated: Critical evaluation of AI output, Cognitive forcing functions, Automation bias, AI pedagogy, Deskilling, never-skilling and mis-skilling
 - Teng et al. 2026 read via a blog summary only (publisher page blocked)
+
+## 2026-12-11 synthesis | Teaching activities that train judgement about AI
+- Written at Kai's request: [[Teaching activities that train judgement about AI]]

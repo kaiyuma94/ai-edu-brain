@@ -326,4 +326,5 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Liu & Bridgeman 2023 - What to do about assessments if we can't out-design or out-run AI]] (blog)
 
 ## Syntheses
+- [[Teaching activities that train judgement about AI]]: seven activities, what they look like, strength of evidence
 - [[How the curriculum redesign papers fit together]]: CA, two lanes, validity, outcomes
