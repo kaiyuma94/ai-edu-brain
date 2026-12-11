@@ -3,7 +3,7 @@ type: concept
 aliases: [Verborgen curriculum]
 tags: [topic/ethics, topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Hidden curriculum
 
@@ -19,6 +19,8 @@ If AI use goes undiscussed, students still form norms about it, but teachers los
 - Fear of fraud makes students calibrate AI use to what seems safe, moving it into the hidden curriculum. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
 - Classic: physician identity is shaped mostly in the hidden curriculum. Source: [[Hafferty & Franks 1994 - The hidden curriculum, ethics teaching, and the structure of medical education]]
 - Applied to AI: students calibrate AI use to what seems safe. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- Students rationalise hidden use; teachers suspect it. Source: [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]]
+- Shame and peer-shaming shape what AI use is shown (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
 
 ## Tensions and open questions
 - Kai's paper on this is probably {S} (to confirm).

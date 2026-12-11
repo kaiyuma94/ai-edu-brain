@@ -3,7 +3,7 @@ type: concept
 aliases: [AIAS, AI-waaier]
 tags: [topic/assessment, topic/policy]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # AI Assessment Scale
 
@@ -17,6 +17,7 @@ Widely adopted because it is easy to communicate; but it is a rule, not a mechan
 - Traffic-light style frameworks are discursive and create an enforcement illusion. Source: [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
 - Sydney rejects scales as unenforceable and prefers a 'menu'. Source: [[Bridgeman, Liu & Weeks 2024 - Program level assessment design and the two-lane approach]]
 - Dutch adaptation, AI-waaier: Geen AI, Plannen, Verbeteren, Samenwerken, Innoveren met AI; explicitly non-normative. Source: [[Npuls 2026 - AI-waaier voor toetsen]]
+- Critique: traffic-light scales are discursive and unenforceable. Source: [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
 
 ## Tensions and open questions
 - Useful for Lane 2 communication even if it can't secure Lane 1?

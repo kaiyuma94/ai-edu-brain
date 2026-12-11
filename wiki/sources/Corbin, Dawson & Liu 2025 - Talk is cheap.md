@@ -1,32 +1,31 @@
 ---
 type: source
 title: "Talk is cheap: why structural assessment changes are needed for a time of GenAI"
-authors: ["Thomas Corbin", "Phillip Dawson", "Danny Liu"]
+authors: ["T. Corbin", "P. Dawson", "D. Liu"]
 year: 2025
 kind: paper
+language: en
 venue: "Assessment & Evaluation in Higher Education 50(7), 1087–1097"
-url: https://doi.org/10.1080/02602938.2025.2503964
+url: https://researchers.mq.edu.au/en/publications/talk-is-cheap-why-structural-assessment-changes-are-needed-for-a-/
 raw: "[[raw/papers/Corbin, Dawson & Liu 2025 - Talk is cheap]]"
 read: abstract
 status: ingested
 tags: [topic/assessment, topic/policy]
-created: 2026-12-08
-updated: 2026-12-08
+created: 2026-12-11
+updated: 2026-12-11
 ---
 # Corbin, Dawson & Liu 2025 - Talk is cheap
 
 > [!summary]
-> Distinguishes *discursive* changes (instructions students are free to ignore, e.g. traffic-light AI rules) from *structural* changes (reshaping how the task works). Discursive frameworks borrow the language of enforcement without its power, creating an 'enforcement illusion'. Validity must be built into the assessment architecture.
+> Highly influential conceptual paper. GenAI undermines validity because students can complete tasks without showing the ability being assessed. Common responses such as traffic-light scales and AI-use rules are 'discursive' changes: instructions students can ignore. Only 'structural' changes to the mechanics of an assessment build validity in. Current frameworks create an 'enforcement illusion'.
 
-**Read from abstract only** (full text paywalled). Treat claims as provisional.
+**Read from abstract only.** Treat claims as provisional.
 
 ## Key claims
-- Discursive vs structural changes → [[Discursive and structural assessment changes]]
-- Traffic-light style rules create an 'enforcement illusion' → [[AI Assessment Scale]]
-- Validity should be designed in, not enforced through rules → [[Assessment validity and AI]]
+- Discursive changes (rules, instructions, declarations) vs structural changes (altering how the assessment works) → [[Structural vs discursive assessment change]]
+- Traffic-light scales borrow the authority of a system without its enforcement: an 'enforcement illusion' → [[AI Assessment Scale]]
+- Validity has to be designed into the assessment, not imposed by unenforceable rules → [[Assessment validity and AI]]
+- Implication for declarations (vault note): a declaration is a discursive measure; useful for transparency and reflection, not as a validity guarantee → [[AI use declaration]]
 
 ## Concepts and entities
-[[Discursive and structural assessment changes]] · [[Two-lane approach]]
-
-## Used in
-- [[How the curriculum redesign papers fit together]]
+[[Structural vs discursive assessment change]] · [[AI Assessment Scale]] · [[Assessment validity and AI]] · [[AI use declaration]]

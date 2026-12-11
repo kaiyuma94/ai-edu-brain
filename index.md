@@ -20,6 +20,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[AI disclosure penalty]]: disclosing AI use costs trust, so people hide it
+- [[Structural vs discursive assessment change]]: rules and declarations vs redesigning how assessment works
 - [[ISAR model]]: inversion, substitution, augmentation, redefinition of learning by AI
 - [[Performance–learning dissociation]]: AI raises scores while learning stays flat or drops
 - [[Metacognitive laziness]]: handing self-regulation over to AI
@@ -268,6 +270,18 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
 - [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]]
 - [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
+- [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
+- [[Luo 2024 - A critical review of GenAI policies in higher education assessment]]
+- [[Ansari 2026 - From policing provenance to designing for evidence]]
+- [[Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]]
+- [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]]
+- [[Liu et al. 2026 - Students' intentions to truthfully declare generative AI use]]
+- [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
+- [[Kirsanov, Kushwah & Selvaretnam 2026 - Beyond detection]]
+- [[Schilke & Reimann 2025 - The transparency dilemma]]
+- [[Nazaretsky et al. 2025 - Who gives feedback matters]]
+- [[Garcia Ramos 2025 - A document disclosing AI use]]
+- [[Micallef & Petrovska 2026 - Structuring transparency]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-transparantie, Disclosure of AI use]
 tags: [topic/policy]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Transparency of AI use
 
@@ -18,6 +18,12 @@ Lets examiners judge the student's own learning without banning AI; also counter
 - Faculty AI use (grading, feedback) needs the same transparency as learners' use; consider opt-out. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
 - 'Onduidelijkheid over AI-gebruik vormt de grootste bedreiging voor toetsintegriteit.' Source: [[Beekman et al. 2025 - Handreiking 3 Ontwerpen van AI-gedreven toetstaken]]
 - Submitting full AI session links with reflections. Source: [[Gehringer & Bhandari 2026 - LLM conversation transcripts as homework]]
+- Policies frame AI as outside help threatening 'originality'. Source: [[Luo 2024 - A critical review of GenAI policies in higher education assessment]]
+- Students underreport AI use (~60% own vs ~90% peers) out of fear of judgement. Source: [[Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]]
+- Students hide use and disguise AI output, justified by likening AI to Grammarly. Source: [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]]
+- Shame regulates visibility of use, not use itself (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
+- Fear of penalties drives hiding (small case study). Source: [[Kirsanov, Kushwah & Selvaretnam 2026 - Beyond detection]]
+- Disclosure lowers trust, even when mandatory. Source: [[Schilke & Reimann 2025 - The transparency dilemma]] → [[AI disclosure penalty]]
 
 ## Tensions and open questions
 - Declare all use, or only substantive use? The two documents differ.

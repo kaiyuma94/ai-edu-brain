@@ -146,3 +146,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[ISAR model]]
 - Updated: Cognitive offloading, Cognitive surrender, Cognitive debt, Performance–learning dissociation, Metacognitive laziness, Self-regulated learning, Productive struggle, Critical evaluation of AI output
 - Read levels: abstract or partial (automated summary of open full text); none read closely. Preprints marked in venue
+
+## 2026-12-11 ingest | Transparency of AI use
+- Requested by Kai ('all of them') from a shortlist of 12
+- Papers: [[Corbin, Dawson & Liu 2025 - Talk is cheap]], [[Luo 2024 - A critical review of GenAI policies in higher education assessment]], [[Ansari 2026 - From policing provenance to designing for evidence]], [[Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]], [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]], [[Liu et al. 2026 - Students' intentions to truthfully declare generative AI use]], [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]], [[Kirsanov, Kushwah & Selvaretnam 2026 - Beyond detection]], [[Schilke & Reimann 2025 - The transparency dilemma]], [[Nazaretsky et al. 2025 - Who gives feedback matters]], [[Garcia Ramos 2025 - A document disclosing AI use]], [[Micallef & Petrovska 2026 - Structuring transparency]]
+- New concepts: [[AI disclosure penalty]], [[Structural vs discursive assessment change]]
+- Updated: Transparency of AI use, AI use declaration, Hidden curriculum, Teacher as role model, Assessment validity and AI, AI Assessment Scale
+- Read levels: abstract or partial; preprints marked in venue
