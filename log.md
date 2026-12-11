@@ -261,3 +261,6 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Sources: [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]] (PubMed abstract), [[SCOPE - Professional development of students (open textbook)]]
 - New concepts: [[Professional identity formation]], [[SCOPE approach]]
 - Updated: SCOPE entity, Biesta's purposes of education, Reflective practice, Slow AI, Values-based reflection on AI use, Hidden curriculum; grant hub, Values card workshop, Faster or slower workshop and the proposal outline now grounded in the six steps
+
+## 2026-12-11 ingest | AI values workshop slides (NVMO)
+- Kai uploaded the NVMO teacher version; pptx in raw/my-docs/AI values workshop/, summary [[Kai - AI values workshop slides (NVMO version)]]; [[Values card workshop]] updated with the flow and the LLM knowledge clip

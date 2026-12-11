@@ -150,6 +150,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - AI values workshop slides (NVMO version)]]
 - [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
 - [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - [[Kai - Exploratory stakeholder interviews (2026)]]

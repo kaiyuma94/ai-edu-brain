@@ -18,6 +18,19 @@ updated: 2026-12-11
 > [!info] Status: worked out
 > Run with [[SCOPE]] as part of their professional and personal development workshops. Written by Claude from Kai's description (2026-12-11). Kai will add the materials (card deck, slides, facilitator notes).
 
+## Slides (NVMO version)
+Source: [[Kai - AI values workshop slides (NVMO version)]] (file: raw/my-docs/AI values workshop/AI-waarden-workshop_NVMO.pptx). Title: *Snel, gemakkelijk of... goed?* by Kai and Evelyn Schaafsma. This deck was for teachers at the NVMO; the student slides are still to be found.
+
+Flow:
+1. Framing: education about and with AI; AI in the [[Hidden curriculum]]; [[Cognitive offloading]] vs [[Cognitive surrender]]; the law of less work; [[Productive struggle]]
+2. Good AI use needs reflection, "not reflection reports"; reflection must be learned (SCOPE six steps)
+3. Why values matter: an inner compass we are often unaware of
+4. **Knowledge clip on what LLMs are**: shared basis (Kai has this clip; to add)
+5. Last LLM use and questions asked (2 min, share with neighbour) → three main reasons for using AI
+6. Pick all value cards that apply → two piles, discuss in pairs (10 min)
+7. Leftover pile: what is lost with too much AI use? (pairs, 10 min)
+8. Plenary insights; teacher version adds effects on student development, own teaching, short vs long term
+
 ## How it works
 1. Each student recalls a recent use of AI.
 2. From a deck of value cards (e.g. efficiency, sustainability, creativity), they select **all** values that sat underneath the choice to use AI there.
@@ -55,6 +68,9 @@ Builds on SCOPE's core values workshop (personal vs medical-context values, [[SC
 - Earlier plan: add "which values underlie designing or integrating an AI tool" → [[2026-09-08 Sophie – workshop programme with value-sensitive design]]
 
 ## Materials
+- [x] NVMO slides (teacher version) → [[Kai - AI values workshop slides (NVMO version)]]
+- [ ] Student version of the slides
+- [ ] Knowledge clip on what LLMs are
 - [ ] Card deck (list of values, source of the list, who owns it)
 - [ ] Facilitator script and timing
 - [ ] Previous runs: group, number of students, observations
