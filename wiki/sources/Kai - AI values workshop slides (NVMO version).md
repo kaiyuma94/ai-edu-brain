@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Snel, gemakkelijk of... goed? Een workshop over AI en waarden (NVMO version)"
-authors: ["[[Kai Yu Ma]]", "Evelyn Schaafsma"]
+authors: ["[[Kai Yu Ma]]", "DocProf colleague"]
 year: 2026
 kind: own-note
 language: nl
@@ -14,7 +14,7 @@ updated: 2026-12-11
 # Kai - AI values workshop slides (NVMO version)
 
 > [!summary] English summary
-> Slides (Dutch, 19) of the values card workshop by Kai and Evelyn Schaafsma ([[DocProf]]), from a teacher training (NVMO); Kai gives the workshops to teachers and students; facilitator notes describe the student version. Argues good AI use needs reflection, not reflection reports, and builds the exercise on the SCOPE six steps. The student slides are not yet found.
+> Slides (Dutch, 19) of the values card workshop by Kai and a [[DocProf]] colleague, from a teacher training (NVMO); Kai gives the workshops to teachers and students; facilitator notes describe the student version. Argues good AI use needs reflection, not reflection reports, and builds the exercise on the SCOPE six steps. The student slides are not yet found.
 
 ## Key claims
 - Education *about* AI and *with* AI both raise the question of how to teach it. AI sits in the [[Hidden curriculum]] (assumptions, unwritten rules, values, habits)

@@ -16,7 +16,7 @@ updated: 2026-12-11
 | Date | What |
 |---|---|
 | 2026-12-11 | Npuls online Q&A (14:00–15:00) |
-| 2027-01-12 | Draft to the CTL (Tom Spits) for coaching |
+| 2027-01-12 | Draft to the CTL for coaching |
 | 2027-01-14 | Npuls online Q&A (13:00–14:00) |
 | 2027-01-19 | CTL proposal coaching (13:00–14:00) |
 | 2027-02-01 | Submission deadline, 23:59 |

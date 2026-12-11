@@ -16,9 +16,9 @@ updated: 2026-12-11
 
 **Working title.** Fast, easy… or good? Values-based reflection on students' own AI use in professional identity formation education
 
-**Main applicant.** Kai Yu Ma, AI lead for education, Faculty of Medical Sciences (University of Groningen / UMCG); teacher in the medicine programme.
-**Co-applicants.** **[TBC: names]**, SCOPE teachers in dentistry, movement sciences and the research master MMIT; Evelyn Schaafsma (DocProf, co-developer of the workshop) **[TBC]**.
-**Support.** Centre for Teaching and Learning (CTL, proposal coaching by Tom Spits) **[TBC: methodological supporter, e.g. an experienced educational researcher from SCOPE or LEARN]**.
+**Main applicant.** **[TBC: name]**, AI lead for education, Faculty of Medical Sciences (University of Groningen / UMCG); teacher in the medicine programme.
+**Co-applicants.** **[TBC: names]**, SCOPE teachers in dentistry, movement sciences and the research master MMIT; **[TBC: co-developer of the workshop (DocProf)]**.
+**Support.** Centre for Teaching and Learning (CTL, proposal coaching) **[TBC: methodological supporter, e.g. an experienced educational researcher from SCOPE or LEARN]**.
 **Main accent.** 2 – Educational design (with elements of 3 – transferability).
 
 ---
@@ -39,7 +39,7 @@ The core study runs in the medicine programme, where the main applicant teaches 
 
 ## 3. Intervention
 
-The intervention is a reflection cycle on students' own AI use, structured by the six steps of the SCOPE approach (experience, observe, externalise, share, broaden, experiment; Fleer et al., 2025). It builds on an existing workshop ("Snel, gemakkelijk of… goed?", Ma & Schaafsma), already run with first-year dentistry students and with teachers.
+The intervention is a reflection cycle on students' own AI use, structured by the six steps of the SCOPE approach (experience, observe, externalise, share, broaden, experiment; Fleer et al., 2025). It builds on an existing workshop ("Snel, gemakkelijk of… goed?"), already run with first-year dentistry students and with teachers.
 
 | Step | Component |
 |---|---|
