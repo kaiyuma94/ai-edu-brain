@@ -153,3 +153,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concepts: [[AI disclosure penalty]], [[Structural vs discursive assessment change]]
 - Updated: Transparency of AI use, AI use declaration, Hidden curriculum, Teacher as role model, Assessment validity and AI, AI Assessment Scale
 - Read levels: abstract or partial; preprints marked in venue
+
+## 2026-12-11 ingest | Epistemic agency and reflective practice
+- Imported automatically under Kai's new standing rule (import what is useful)
+- Papers: [[Wu et al. 2025 - Strengthening human epistemic agency in the symbiotic learning partnership with GenAI]], [[Alvarado 2023 - AI as an epistemic technology]], [[Samuel 2026 - Learning with machines]], [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]], [[Poudyal 2026 - Reclaiming epistemic agency]], [[Zagami 2026 - Guarded adoption of generative AI in higher education]], [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]], [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]], [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
+- New concept: [[Epistemic co-agency]]
+- Updated: Epistemic agency, Reflective practice, AI detection tools, Assessment validity and AI, Cognitive surrender, AI and equal opportunity, Teacher as role model
+- Skipped: Samuel, Soh & Jung 2025 (short pilot, low value); Sapsed et al. 2026 Clinical Teacher (could not verify)

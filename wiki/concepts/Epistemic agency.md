@@ -3,7 +3,7 @@ type: concept
 aliases: [Epistemische autonomie]
 tags: [topic/literacy, topic/ethics]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Epistemic agency
 
@@ -20,6 +20,13 @@ It is the student-level form of subjectification and the direct counter to cogni
 - Shared epistemic agency in groups. Source: [[Damşa et al. 2010 - Shared epistemic agency]]
 - AI as epistemic infrastructure; 'epistemic substitution'. Source: [[Chen 2025 - Generative AI as epistemic infrastructure in education]]
 - Subjectification as existing as a subject rather than an object. Source: [[Biesta 2020 - Risking ourselves in education]]
+- Shared epistemic agency with GenAI; epistemic stances moderate benefit. Source: [[Wu et al. 2025 - Strengthening human epistemic agency in the symbiotic learning partnership with GenAI]]
+- AI is an epistemic technology, so trust and opacity are epistemic questions. Source: [[Alvarado 2023 - AI as an epistemic technology]]
+- Reason with, through and against AI (Epistemic Entanglement Framework). Source: [[Samuel 2026 - Learning with machines]]
+- AI as 'surrogate knower'; teacher as epistemic mentor, trust audits (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
+- Human epistemic accountability: contestability, provenance, no delegation (preprint). Source: [[Poudyal 2026 - Reclaiming epistemic agency]]
+- High achievers show 'guarded adoption': selective, verification-heavy use. Source: [[Zagami 2026 - Guarded adoption of generative AI in higher education]]
+- Independent reflection goes deeper on critical and ethical issues than chatbot-supported reflection. Source: [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
 
 ## Tensions and open questions
 - How to assess it?

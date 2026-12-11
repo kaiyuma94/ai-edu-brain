@@ -3,7 +3,7 @@ type: concept
 aliases: [Kansengelijkheid, Equity, AI equity, Digital divide]
 tags: [topic/ethics, topic/policy]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # AI and equal opportunity
 
@@ -15,6 +15,7 @@ updated: 2026-12-09
 - Equal access to tools is a teacher's responsibility when AI use is expected. Source: [[Npuls 2026 - AI-waaier voor toetsen]]
 - No forced accounts or purchases without a free alternative. Source: [[UMCG - AI guideline, Education and Training chapter]]
 - Orals did not disadvantage particular groups. Sources: [[Huxham, Campbell & Westwood 2012 - Oral versus written assessments]], [[Davey et al. 2025 - Interactive oral assessment as a final assessment in bioscience]]; but see fairness concerns for international graduates in [[Memon, Joughin & Memon 2010 - Oral assessment and postgraduate medical examinations]]
+- High achievers adopt AI more guardedly and critically. Source: [[Zagami 2026 - Guarded adoption of generative AI in higher education]]
 
 ## Tensions and open questions
 - Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].

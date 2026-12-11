@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-detectie, AI detectors]
 tags: [topic/assessment, topic/policy]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 # AI detection tools
 
@@ -21,6 +21,7 @@ Tempting for worried examiners, but unreliable.
 - 'AI-vermoedens vergen menselijk onderzoek en controle.' Source: [[Npuls 2025 - Visie op toetsing, examinering en AI]]
 - 'Een verdenking staven met een hoge score van een detectietool is nooit voldoende bewijs.' Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
 - Some student groups are wrongly flagged for AI misuse. Source: [[Bakker et al. 2024 - AI en kansengelijkheid]]
+- Clinical educators detect AI reflections at near-chance sensitivity. Source: [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
 
 ## Tensions and open questions
 

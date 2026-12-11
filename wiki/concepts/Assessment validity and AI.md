@@ -22,6 +22,7 @@ The concern that started most institutional responses to ChatGPT, and still the 
 - The essay was never the point; AI makes the standard take-home essay mostly irrelevant for gauging learning. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
 - Take-home artefacts no longer reliably show learning; validity survives with better assisted and more purposeful unassisted assessment. Source: [[Pearce & Chiavaroli 2023 - Rethinking assessment in response to generative AI]]
 - Validity must be structural; rules and scales give an 'enforcement illusion'. Source: [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
+- Written reflection as summative assessment is compromised. Source: [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
 
 ## Tensions and open questions
 - Role of examination boards when misuse is suspected.

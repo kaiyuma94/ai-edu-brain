@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Epistemic co-agency]]: learner and AI know together, learner stays accountable
 - [[AI disclosure penalty]]: disclosing AI use costs trust, so people hide it
 - [[Structural vs discursive assessment change]]: rules and declarations vs redesigning how assessment works
 - [[ISAR model]]: inversion, substitution, augmentation, redefinition of learning by AI
@@ -282,6 +283,15 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Nazaretsky et al. 2025 - Who gives feedback matters]]
 - [[Garcia Ramos 2025 - A document disclosing AI use]]
 - [[Micallef & Petrovska 2026 - Structuring transparency]]
+- [[Wu et al. 2025 - Strengthening human epistemic agency in the symbiotic learning partnership with GenAI]]
+- [[Alvarado 2023 - AI as an epistemic technology]]
+- [[Samuel 2026 - Learning with machines]]
+- [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
+- [[Poudyal 2026 - Reclaiming epistemic agency]]
+- [[Zagami 2026 - Guarded adoption of generative AI in higher education]]
+- [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
+- [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
+- [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

@@ -3,7 +3,7 @@ type: concept
 aliases: [Reflectie, Reflective questions, Reflectieve vragen]
 tags: [topic/assessment, level/medical-education]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Reflective practice
 
@@ -16,6 +16,9 @@ The main pedagogical counterweight to cognitive surrender in Kai's vision and st
 - Reflective capacity seen as essential for professional competence; evidence base reviewed. Source: [[Mann, Gordon & MacLeod 2009 - Reflection and reflective practice in health professions education]]
 - Reflective questions about AI use: why AI here, what did it contribute, what judgement is mine. Sources: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]], [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
 - Short reflections alongside AI transcripts as assessment. Source: [[Gehringer & Bhandari 2026 - LLM conversation transcripts as homework]]
+- Educators cannot tell AI-written from student reflections. Source: [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
+- Asynchronous written reflection is no longer a valid summative assessment; AI can scaffold reflection (scoping review). Source: [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
+- Independent vs chatbot-supported reflection differ in depth and focus; complementary. Source: [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
 
 ## Tensions and open questions
 - Reflection can become a performative ritual (and can itself be AI-generated)

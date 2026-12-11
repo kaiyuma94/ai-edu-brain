@@ -22,6 +22,7 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 - Term coined: adopting AI output with minimal scrutiny, overriding intuition and deliberation; confidence rises even after AI errors. Source: [[Shaw & Nave 2026 - Thinking fast, slow, and artificial]]
 - Trust-driven routine GenAI use goes with less reflection and critical thinking in 299 STEM students; experience not protective (preprint, survey). Source: [[Choudhuri et al. 2026 - Thinking less, trusting more]]
 - Term spreading: editorial calling for 'reason first, then AI'. Source: [[Wiederhold 2026 - Cognitive surrender]]
+- AI as 'surrogate knower' trusted too readily (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
 
 ## Tensions and open questions
 - Old vault note "Overcoming cognitive surrender" not yet ingested.
