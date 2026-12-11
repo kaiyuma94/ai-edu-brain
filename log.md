@@ -167,3 +167,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concepts: [[Cognitive forcing functions]], [[Learning from AI errors]], [[Deciding whether to use AI]]
 - Updated: Critical evaluation of AI output, Automation bias, Reflective practice, Metacognitive laziness, AI literacy, Productive struggle
 - Not added (could not verify): npj Digital Medicine 2026 on AI misinformation and novice medical students; Clinical Teacher 2026 programme-level reflective practice
+
+## 2026-12-11 ingest | Teaching judgement about AI, round 2 (medical education, metacognitive prompts)
+- Imported automatically (Kai: 'can you find more?')
+- Papers: [[Waldock et al. 2025 - Which curriculum components help medical students evaluate AI outputs]], [[Zhou et al. 2025 - GP trainees' proficiency in distinguishing AI-generated hallucinations]], [[Teng et al. 2026 - Impact of AI misinformation on diagnostic accuracy in novice medical students]], [[Stephenson et al. 2026 - A 30-minute AI critical appraisal workshop for internal medicine residents]], [[Colson & Ballard 2026 - Teaching hallucination literacy in medical education]], [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]], [[Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts]], [[Xu & Jiang 2026 - Metacognitive prompting, learning anxiety and self-efficacy]]
+- New concept: [[AI hallucination literacy]]
+- Updated: Critical evaluation of AI output, Cognitive forcing functions, Automation bias, AI pedagogy, Deskilling, never-skilling and mis-skilling
+- Teng et al. 2026 read via a blog summary only (publisher page blocked)

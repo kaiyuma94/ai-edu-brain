@@ -17,6 +17,8 @@ A concrete instructional and tool-design lever against [[Automation bias]], [[Co
 - Lead-and-Reveal and Trace-and-Predict balance learning and friction with AI code (preprint). Source: [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
 - A brief reflection prompt reduces acceptance of wrong advice (RCT). Source: [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]]
 - Metacognitive support built into GenAI as a design direction. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
+- Metacognitive prompts during AI search broaden exploration and evaluation (preprint). Source: [[Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts]]
+- Metacognitive prompting in AI-assisted writing lowers anxiety and raises self-efficacy (RCT). Source: [[Xu & Jiang 2026 - Metacognitive prompting, learning anxiety and self-efficacy]]
 
 ## Tensions and open questions
 - Students dislike friction: risk that they route around it with unrestricted tools

@@ -23,6 +23,9 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Evaluating flawed AI solutions matched but did not beat solving for exam results (preprint, randomised). Source: [[Dickey, Mertzanidis & Psomas 2025 - Is solving better than evaluating GenAI solutions]]
 - Medical students cannot tell helpful from harmful AI input; debriefing recommended. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
 - Evaluating output is a core metacognitive demand of GenAI. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
+- Three-domain appraisal in a 30-minute residents' workshop: internal validation, external verification, contextual application. Source: [[Stephenson et al. 2026 - A 30-minute AI critical appraisal workshop for internal medicine residents]]
+- Claim-level verification framework with documented disposition (unevaluated). Source: [[Colson & Ballard 2026 - Teaching hallucination literacy in medical education]]
+- Final-year medical students judged AI answers correctly 61% of the time, drawing on case-based and pathology teaching. Source: [[Waldock et al. 2025 - Which curriculum components help medical students evaluate AI outputs]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

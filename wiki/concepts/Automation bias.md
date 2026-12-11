@@ -23,6 +23,8 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - Cognitive forcing reduces overreliance more than explanations. Source: [[Buçinca, Malaya & Gajos 2021 - To trust or to think]]
 - A brief reflection prompt cut acceptance of wrong ChatGPT advice from 62% to 40%. Source: [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]]
 - Pre-clerkship medical students are swayed by AI in both directions. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- GP trainees detect AI hallucinations at near-chance level. Source: [[Zhou et al. 2025 - GP trainees' proficiency in distinguishing AI-generated hallucinations]]
+- Misleading AI explanations lower novices' diagnostic accuracy; confidence does not flag it (RCT; read via blog). Source: [[Teng et al. 2026 - Impact of AI misinformation on diagnostic accuracy in novice medical students]]
 
 ## Tensions and open questions
 - Can it be assessed directly, e.g. with planted AI errors in cases?

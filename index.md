@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[AI hallucination literacy]]: spotting plausible but wrong AI output; claim-level verification
 - [[Cognitive forcing functions]]: make people think before or while seeing AI output
 - [[Learning from AI errors]]: students critique flawed AI output to train judgement
 - [[Deciding whether to use AI]]: whether AI should have a role at all, and which
@@ -305,6 +306,14 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Willems et al. 2025 - To use or to refuse]]
 - [[Adlakha et al. 2026 - Developing metacognitive knowledge for effective AI-supported studying]]
 - [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- [[Waldock et al. 2025 - Which curriculum components help medical students evaluate AI outputs]]
+- [[Zhou et al. 2025 - GP trainees' proficiency in distinguishing AI-generated hallucinations]]
+- [[Teng et al. 2026 - Impact of AI misinformation on diagnostic accuracy in novice medical students]]
+- [[Stephenson et al. 2026 - A 30-minute AI critical appraisal workshop for internal medicine residents]]
+- [[Colson & Ballard 2026 - Teaching hallucination literacy in medical education]]
+- [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]]
+- [[Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts]]
+- [[Xu & Jiang 2026 - Metacognitive prompting, learning anxiety and self-efficacy]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

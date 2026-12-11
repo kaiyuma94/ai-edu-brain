@@ -3,7 +3,7 @@ type: concept
 aliases: [Deskilling, Never-skilling, Mis-skilling, Ontleren van vaardigheden]
 tags: [topic/learning-outcomes, context/medical]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 # Deskilling, never-skilling and mis-skilling
 
@@ -21,6 +21,7 @@ For learning outcomes this is the case for keeping some competences explicit and
 - Human-AI teams gain only when the human is stronger than the AI. Source: [[Vaccaro, Almaatouq & Malone 2024 - When combinations of humans and AI are useful]]
 - Heavier AI use correlates with lower critical thinking, strongest in young users (correlational). Source: [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]
 - Learners rely on AI rather than learn from it and drop when it is removed. Source: [[Darvishi et al. 2024 - Impact of AI assistance on student agency]]
+- Structured AI use did not deskill; unaided reasoning improved (RCT, residents). Source: [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]]
 
 ## Tensions and open questions
 - Evidence for deskilling is still thin and mostly observational; never-skilling is largely a prediction
