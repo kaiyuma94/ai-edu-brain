@@ -29,6 +29,10 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Kai's faculty vision distinguishes basic AI literacy (what AI is, how it works, limits, risks) from applied AI literacy (judging in context whether AI use fits, what the output is worth, what to verify, what judgement remains one's own). Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
 - Deliberate non-use as part of AI literacy (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
 - Self-rated AI literacy does not match skill at judging AI (preprint). Source: [[Hosseini 2026 - The pedagogy of AI mistakes]]
+- AI Act art. 4 literacy obligation since Feb 2025. Source: [[SURF & Npuls 2025 - AI Act in het kort]]
+- Art. 4 kept but softened by the Digital Omnibus: no required level. Source: [[EU 2026 - Digital Omnibus on AI]]
+- Include ecological footprint in AI literacy. Source: [[Npuls 2026 - AI en duurzaamheid]]
+- Invest in AI and data literacy for all staff. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

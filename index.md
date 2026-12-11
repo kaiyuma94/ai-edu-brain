@@ -20,6 +20,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Algorithm register]]: inventory of algorithms and AI in use
+- [[Environmental impact of AI]]: energy, water and hardware costs of AI
 - [[LLM virtual patients]]: chatbot patients for history taking and clinical reasoning
 - [[AI-generated feedback]]: AI feedback on student work, what it does for learning
 - [[Teacher AI competence]]: what teachers need to know and do with AI; frameworks compared
@@ -172,6 +174,13 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]] (report)
 - [[UNESCO 2024 - AI competency framework for teachers]]: five dimensions for teachers
 - [[European Commission - AI Act Service Desk: education and vocational training]]: high-risk education uses, Annex III point 3
+- [[Npuls 2026 - Verkenning algoritmeregister onderwijs]]
+- [[Npuls 2025 - Referentiekader 2.0 verantwoord gebruik van studiedata en AI]]
+- [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
+- [[Npuls 2023 - Slimmer onderwijs met AI]]
+- [[SURF & Npuls 2025 - AI Act in het kort]]
+- [[Npuls 2026 - AI en duurzaamheid]]
+- [[EU 2026 - Digital Omnibus on AI]]
 ### Papers
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]

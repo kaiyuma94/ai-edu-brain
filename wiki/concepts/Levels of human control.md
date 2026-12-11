@@ -25,6 +25,7 @@ Kai's preferred lens for AI in assessment. It turns 'should we use AI for gradin
 - Clinician vigilance is a weak safety net for 'human in the loop'. Source: [[Adler-Milstein, Redelmeier & Wachter 2024 - The limits of clinician vigilance as an AI safety bulwark]]
 - OSPE grading: AI for first-pass ranking and flagging, humans keep pass/fail authority. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
 - AI Act exceptions roughly track control levels: checking after human grading vs grading itself. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
+- Molenaar's six levels of automation presented to Dutch teachers. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
 
 ## Tensions and open questions
 - Being in the loop is not the same as being in control (automation bias, skill erosion)

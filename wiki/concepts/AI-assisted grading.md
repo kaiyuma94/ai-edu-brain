@@ -30,6 +30,8 @@ One of the opportunities Kai named early on, along with more formative feedback.
 - Clinical reasoning SAQs: equivalent on average, diverges on harder and evaluative questions. Source: [[Rajan, Alexander & Shenvi 2026 - Can AI grade like a professor]]
 - Practical exam (OSPE): strong correlation but pass/fail agreement 52–84%; total failure on a spatial item. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
 - High-risk under the AI Act when it counts toward final evaluation. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
+- AI Act: evaluating learning outcomes is high-risk, also when steering learning. Source: [[SURF & Npuls 2025 - AI Act in het kort]]
+- High-risk obligations for education postponed to Dec 2027. Source: [[EU 2026 - Digital Omnibus on AI]]
 
 ## Tensions and open questions
 - Old vault note "AI UG grader" not yet ingested.

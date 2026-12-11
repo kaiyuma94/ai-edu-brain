@@ -210,3 +210,9 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[LLM virtual patients]]; 'Virtual patients' alias moved there from Intelligent tutoring systems and virtual patients
 - Updated: Intelligent tutoring systems and virtual patients, Socratic questioning, AI-generated feedback, Performance–learning dissociation, AI and equal opportunity, Human in the loop, Critical evaluation of AI output
 - Not added: Socratic AI clinical case tutor (medRxiv 2025; design only, no evaluation, authors not visible)
+
+## 2026-12-11 ingest | Npuls kennisbank: remaining AI items
+- Sources: [[Npuls 2026 - Verkenning algoritmeregister onderwijs]], [[Npuls 2025 - Referentiekader 2.0 verantwoord gebruik van studiedata en AI]], [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]], [[Npuls 2023 - Slimmer onderwijs met AI]], [[SURF & Npuls 2025 - AI Act in het kort]], [[Npuls 2026 - AI en duurzaamheid]], [[EU 2026 - Digital Omnibus on AI]]
+- New concepts: [[Algorithm register]], [[Environmental impact of AI]]
+- Updated: EU AI Act (incl. Digital Omnibus dates), AI literacy, AI risk assessment, AI detection tools, Levels of human control, AI-assisted grading
+- Skipped: AI Act webinar video, off-scope non-AI items. Npuls kennisbank now has 82 items; 'AI en duurzaamheid' (June 2026) is new since the last check

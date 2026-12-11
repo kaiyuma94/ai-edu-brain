@@ -16,6 +16,9 @@ updated: 2026-12-11
 - AI used to evaluate learning or monitor cheating is high-risk; DPIA or FRIA may be required. Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
 - The human-oversight vocabulary (in the loop, on the loop, in command) comes from the 2019 ethics guidelines. Source: [[HLEG 2019 - Ethics guidelines for trustworthy AI]]
 - Annex III 3(b): AI evaluating learning outcomes is high-risk; Article 6(3) exceptions for narrow, preparatory or after-the-fact checking tasks, never for profiling. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
+- Emotion recognition in education banned; high-risk: admission, evaluating learning outcomes, level placement, proctoring; art. 4 literacy duty; inventory, role and risk per system. Source: [[SURF & Npuls 2025 - AI Act in het kort]]
+- Provider vs deployer role to be checked per use case; examples of likely high-risk education uses. Source: [[Npuls 2025 - Referentiekader 2.0 verantwoord gebruik van studiedata en AI]]
+- Digital Omnibus: Annex III (incl. education) high-risk obligations now apply from 2 December 2027. Source: [[EU 2026 - Digital Omnibus on AI]]
 
 ## Related
 - [[ELSA]] · [[Custom AI tool development considerations]]

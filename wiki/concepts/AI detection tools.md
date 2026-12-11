@@ -22,6 +22,8 @@ Tempting for worried examiners, but unreliable.
 - 'Een verdenking staven met een hoge score van een detectietool is nooit voldoende bewijs.' Source: [[Beekman et al. 2025 - Handreiking 4 Aanpakken voor examencommissies]]
 - Some student groups are wrongly flagged for AI misuse. Source: [[Bakker et al. 2024 - AI en kansengelijkheid]]
 - Clinical educators detect AI reflections at near-chance sensitivity. Source: [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
+- Detection is a losing cat-and-mouse game; redesign assessment instead. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
+- Detectors unreliable and may flag honest students. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
 
 ## Tensions and open questions
 
