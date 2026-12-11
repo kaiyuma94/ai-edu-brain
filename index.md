@@ -314,6 +314,10 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]]
 - [[Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts]]
 - [[Xu & Jiang 2026 - Metacognitive prompting, learning anxiety and self-efficacy]]
+- [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]]
+- [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
+- [[Hummel 2025 - Higher education under generative AI]]
+- [[Sparrow & Flenady 2025 - Bullshit universities]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

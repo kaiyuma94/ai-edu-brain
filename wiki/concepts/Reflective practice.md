@@ -22,6 +22,7 @@ The main pedagogical counterweight to cognitive surrender in Kai's vision and st
 - Brief metacognitive reflection reduces acceptance of wrong AI advice (RCT). Source: [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]]
 - Structured reflection makes choices about AI's role assessable (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
 - Faculty-led debriefing after AI-integrated cases. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- Is AI-assisted reflection authentic? Students and coaches disagree; move to dialogue, verbal reflection and coaching. Source: [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
 
 ## Tensions and open questions
 - Reflection can become a performative ritual (and can itself be AI-generated)

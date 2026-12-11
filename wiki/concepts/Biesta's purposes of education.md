@@ -3,7 +3,7 @@ type: concept
 aliases: [Qualification socialisation subjectification, Three domains of educational purpose]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Biesta's purposes of education
 
@@ -21,6 +21,10 @@ AI touches all three purposes at once, so a response limited to assessment secur
 - Revisited: domains of purpose, subjectification as existing as a subject, the risk of education. Source: [[Biesta 2020 - Risking ourselves in education]]
 - Applied to medicine: professional qualification, socialisation, subjectification. Source: [[Biesta & van Braak 2020 - Beyond the medical model]]
 - Socialisation and AI: Kai's paper on AI culture and the hidden curriculum. Source: [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
+- AI cannot decide what education is for; subjectification (freedom to act or refrain) is what AI leaves untouched (editorial with Biesta). Source: [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]]
+- The three functions are reconfigured under GenAI; opacity softens the call into responsibility. Source: [[Hummel 2025 - Higher education under generative AI]]
+- Reflective writing as professional identity formation is where coaches see AI threatening authenticity. Source: [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
+- Becoming a subject needs relationships and the teacher's example, which AI cannot supply. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 
 ## Tensions and open questions
 - Literature reference still to add in the portfolio.

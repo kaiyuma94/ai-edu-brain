@@ -177,3 +177,9 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 
 ## 2026-12-11 synthesis | Teaching activities that train judgement about AI
 - Written at Kai's request: [[Teaching activities that train judgement about AI]]
+
+## 2026-12-11 ingest | AI and subjectification
+- Imported automatically (Kai's question on subjectification, epistemic agency, surrender, reflection, judgement)
+- Papers: [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]], [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]], [[Hummel 2025 - Higher education under generative AI]], [[Sparrow & Flenady 2025 - Bullshit universities]]
+- Updated: Biesta's purposes of education, Epistemic agency, Reflective practice, Teacher as role model
+- Skipped: Huang et al. 2025 meta-analysis (removed earlier at Kai's request); placebo–nocebo paper in Studies in Philosophy and Education (could not open)

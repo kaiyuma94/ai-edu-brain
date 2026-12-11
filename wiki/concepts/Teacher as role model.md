@@ -18,6 +18,7 @@ updated: 2026-12-11
 - Disclosure costs trust, which may deter teachers from modelling transparent use. Source: [[Schilke & Reimann 2025 - The transparency dilemma]]
 - Students rate feedback lower once told it is AI-generated. Source: [[Nazaretsky et al. 2025 - Who gives feedback matters]]
 - Teacher as 'epistemic mentor' who models trust audits (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
+- Teacher example and relationship as what AI cannot replace. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 
 ## Related
 - [[Hidden curriculum]] · [[Sphere of control and sphere of influence]]

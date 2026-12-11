@@ -27,6 +27,9 @@ It is the student-level form of subjectification and the direct counter to cogni
 - Human epistemic accountability: contestability, provenance, no delegation (preprint). Source: [[Poudyal 2026 - Reclaiming epistemic agency]]
 - High achievers show 'guarded adoption': selective, verification-heavy use. Source: [[Zagami 2026 - Guarded adoption of generative AI in higher education]]
 - Independent reflection goes deeper on critical and ethical issues than chatbot-supported reflection. Source: [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
+- Subjectification as freedom to act or refrain (editorial with Biesta). Source: [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]]
+- AI cannot testify, so it cannot be an epistemic authority. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
+- Epistemic opacity weakens accountability. Source: [[Hummel 2025 - Higher education under generative AI]]
 
 ## Tensions and open questions
 - How to assess it?
