@@ -24,6 +24,7 @@ Lets examiners judge the student's own learning without banning AI; also counter
 - Shame regulates visibility of use, not use itself (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
 - Fear of penalties drives hiding (small case study). Source: [[Kirsanov, Kushwah & Selvaretnam 2026 - Beyond detection]]
 - Disclosure lowers trust, even when mandatory. Source: [[Schilke & Reimann 2025 - The transparency dilemma]] → [[AI disclosure penalty]]
+- MIT: per-course AI policy with rationale; instructors should disclose their own AI use. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 - Declare all use, or only substantive use? The two documents differ.

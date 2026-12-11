@@ -181,6 +181,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[SURF & Npuls 2025 - AI Act in het kort]]
 - [[Npuls 2026 - AI en duurzaamheid]]
 - [[EU 2026 - Digital Omnibus on AI]]
+- [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]

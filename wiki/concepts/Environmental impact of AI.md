@@ -16,6 +16,7 @@ Rolling out AI to all students and staff multiplies a small per-use footprint; i
 - Per text prompt ~0.3–5 Wh; footprint mostly hidden in cloud and shadow IT; seven action perspectives for institutions. Source: [[Npuls 2026 - AI en duurzaamheid]]
 - Environmental costs significant and opaque. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 - Named as a concern for teachers. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
+- MIT recommends measuring AI's environmental and financial costs. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 - Rebound effects: efficiency gains lead to more use

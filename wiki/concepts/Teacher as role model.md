@@ -19,6 +19,7 @@ updated: 2026-12-11
 - Students rate feedback lower once told it is AI-generated. Source: [[Nazaretsky et al. 2025 - Who gives feedback matters]]
 - Teacher as 'epistemic mentor' who models trust audits (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
 - Teacher example and relationship as what AI cannot replace. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
+- MIT students see a double standard when instructors use AI for grading or slides. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Related
 - [[Hidden curriculum]] · [[Sphere of control and sphere of influence]]

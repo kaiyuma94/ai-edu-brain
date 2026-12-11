@@ -3,7 +3,7 @@ type: concept
 aliases: [Mondelinge toets, Viva, Mondeling]
 tags: [topic/assessment, topic/oral-assessment]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Oral assessment
 
@@ -17,6 +17,7 @@ A conversation is hard to outsource to AI and lets the examiner probe understand
 - Students scored higher orally with no group disadvantaged. Source: [[Huxham, Campbell & Westwood 2012 - Oral versus written assessments]]
 - Validity, reliability and fairness concerns in medical certification; 15 conditions. Source: [[Memon, Joughin & Memon 2010 - Oral assessment and postgraduate medical examinations]]
 - Argued for again in medical education because of GenAI. Source: [[Pearce & Chiavaroli 2023 - Rethinking assessment in response to generative AI]]
+- MIT recommends oral exams and pairing out-of-class work with in-class discussion. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 - Examiner bias and cueing; reliability with few questions

@@ -216,3 +216,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concepts: [[Algorithm register]], [[Environmental impact of AI]]
 - Updated: EU AI Act (incl. Digital Omnibus dates), AI literacy, AI risk assessment, AI detection tools, Levels of human control, AI-assisted grading
 - Skipped: AI Act webinar video, off-scope non-AI items. Npuls kennisbank now has 82 items; 'AI en duurzaamheid' (June 2026) is new since the last check
+
+## 2026-12-11 ingest | MIT AI committee report (Aug 2026)
+- Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Updated: Assessment validity and AI, Oral assessment, Portfolio assessment, Cognitive surrender, AI detection tools, Hidden curriculum, Transparency of AI use, Teacher as role model, AI literacy, AI and equal opportunity, Change agents, Environmental impact of AI

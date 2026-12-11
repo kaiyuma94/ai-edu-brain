@@ -24,6 +24,7 @@ Tempting for worried examiners, but unreliable.
 - Clinical educators detect AI reflections at near-chance sensitivity. Source: [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
 - Detection is a losing cat-and-mouse game; redesign assessment instead. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 - Detectors unreliable and may flag honest students. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
+- MIT: detectors unreliable for non-native and neurodivergent writers; don't rely on them; define evidence needed for AI cases. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 

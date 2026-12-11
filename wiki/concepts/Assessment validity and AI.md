@@ -25,6 +25,7 @@ The concern that started most institutional responses to ChatGPT, and still the 
 - Written reflection as summative assessment is compromised. Source: [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
 - Correlation with human scores does not mean pass/fail agreement. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
 - LLM marking is self-consistent but compresses grades toward the middle. Source: [[Kay et al. 2026 - ChatGPT and human marking of bioscience essays]]
+- MIT: AI credibly answers almost any written undergraduate assignment; take-home work no longer reliable evidence. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 - Role of examination boards when misuse is suspected.

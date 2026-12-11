@@ -19,6 +19,7 @@ updated: 2026-12-11
 - Identical student writing scored differently when race was implied (preprint). Source: [[Warr, Oster & Isaac 2023 - Implicit bias in large language models]]
 - Nigeria AI tutoring: largest gains for girls and higher-performing students. Source: [[De Simone et al. 2025 - From chalkboards to chatbots]]
 - LLM virtual patient practice helped high-baseline students most. Source: [[He et al. 2026 - LLM virtual standardized patients and history-taking]]
+- MIT: paid AI tiers create inequity; institution provides model-agnostic access. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 
 ## Tensions and open questions
 - Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].
