@@ -19,6 +19,7 @@ updated: 2026-12-11
 - Being in the loop is not enough: teachers deferred to harsh AI grading errors. Source: [[Goulas, Megalokonomou & Sotirakopoulos 2026 - Why do experts miss AI's errors]]; see [[Meaningful human control]]
 - Medical short-answer grading: AI for clear cases, humans for borderline. Source: [[Grévisse 2024 - LLM-based automatic short answer grading in medical education]]
 - Human–AI co-produced feedback keeps students' trust when disclosed (preprint). Source: [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
+- AI supporting the human tutor rather than replacing them improved mastery (preprint). Source: [[Wang, Ribeiro et al. 2024 - Tutor CoPilot]]
 
 ## Related
 - [[AI-assisted grading]] · [[Examination board]]

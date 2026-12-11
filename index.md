@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[LLM virtual patients]]: chatbot patients for history taking and clinical reasoning
 - [[AI-generated feedback]]: AI feedback on student work, what it does for learning
 - [[Teacher AI competence]]: what teachers need to know and do with AI; frameworks compared
 - [[AI hallucination literacy]]: spotting plausible but wrong AI output; claim-level verification
@@ -135,6 +136,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - LEAP troubleshooting chatbots (draft article)]]: LEAP lab troubleshooting chatbots study draft
 - [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]: faculty AI vision draft, AI pedagogy, Biesta
 - [[Kai - STQ teaching portfolio (Dec 2026)]]: STQ portfolio working draft
 - [[Kai - STQ portfolio interview (Nov 2026)]]: raw STQ interview and gap list
@@ -347,6 +349,21 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
 - [[Çallı & Er 2026 - Systematic review of AI-generated formative feedback in higher education]]
 - [[Alsaiari et al. 2026 - Making AI-generated feedback matter]]
+- [[Wu & Yu 2024 - Do AI chatbots improve students' learning outcomes]]
+- [[De Simone et al. 2025 - From chalkboards to chatbots]]
+- [[Wang, Ribeiro et al. 2024 - Tutor CoPilot]]
+- [[Jurenka et al. 2024 - Towards responsible development of generative AI for education]]
+- [[Favero et al. 2024 - Enhancing critical thinking by means of a Socratic chatbot]]
+- [[Güreş et al. 2026 - Structuring versus problematizing in LLM scaffolding of diagnostic reasoning]]
+- [[Kononowicz et al. 2019 - Virtual patient simulations in health professions education]]
+- [[Holderried et al. 2024 - A GPT-powered chatbot as a simulated patient]]
+- [[Holderried et al. 2024 - LLM simulated patient with automated feedback for history taking]]
+- [[Li & Lebai Lutfi 2026 - LLM-based virtual patient systems for history-taking: systematic review]]
+- [[Luo et al. 2025 - LLM digital patient system enhances history-taking skills]]
+- [[He et al. 2026 - LLM virtual standardized patients and history-taking]]
+- [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]]
+- [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]]
+- [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

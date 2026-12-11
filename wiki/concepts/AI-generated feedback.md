@@ -22,6 +22,8 @@ Feedback is one of the strongest levers on learning ([[Hattie & Timperley 2007 -
 - Review of 103 HE studies: positive perceptions, but short, self-reported, weakly theorised studies. Source: [[Çallı & Er 2026 - Systematic review of AI-generated formative feedback in higher education]]
 - Uptake depends on workflow: optional AI help ~0% use; select-and-judge workflow doubles enactment (preprint). Source: [[Alsaiari et al. 2026 - Making AI-generated feedback matter]]
 - Enables frequent low-stakes short-answer testing in medicine. Source: [[Kuling et al. 2026 - Assessment of short-answer questions by ChatGPT in a medical school course]]
+- GPT-4 history-taking feedback agrees closely with a human rater (kappa 0.83). Source: [[Holderried et al. 2024 - LLM simulated patient with automated feedback for history taking]]
+- AI feedback after virtual patient cases raised OSCE scores (d = 0.74) and pass rates. Source: [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]]
 
 ## Tensions and open questions
 - Most studies compare with no feedback, measure the revised text, and stop after weeks: little evidence on lasting learning ([[Performance–learning dissociation]])

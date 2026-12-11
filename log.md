@@ -202,3 +202,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[AI-generated feedback]]
 - Updated: AI-assisted grading, EU AI Act, Feedback levels, AI and equal opportunity, Human in the loop, Levels of human control, Assessment validity and AI, Critical evaluation of AI output, AI disclosure penalty
 - Not added: Gu & Yan 2025 meta-analysis (GenAI interventions generally, not feedback); Huang et al. 2025 stays excluded (Kai, earlier)
+
+## 2026-12-11 ingest | Educational chatbots: AI tutors and virtual patients
+- Imported automatically
+- Sources: [[Wu & Yu 2024 - Do AI chatbots improve students' learning outcomes]], [[De Simone et al. 2025 - From chalkboards to chatbots]], [[Wang, Ribeiro et al. 2024 - Tutor CoPilot]], [[Jurenka et al. 2024 - Towards responsible development of generative AI for education]], [[Favero et al. 2024 - Enhancing critical thinking by means of a Socratic chatbot]], [[Güreş et al. 2026 - Structuring versus problematizing in LLM scaffolding of diagnostic reasoning]], [[Kononowicz et al. 2019 - Virtual patient simulations in health professions education]], [[Holderried et al. 2024 - A GPT-powered chatbot as a simulated patient]], [[Holderried et al. 2024 - LLM simulated patient with automated feedback for history taking]], [[Li & Lebai Lutfi 2026 - LLM-based virtual patient systems for history-taking: systematic review]], [[Luo et al. 2025 - LLM digital patient system enhances history-taking skills]], [[He et al. 2026 - LLM virtual standardized patients and history-taking]], [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]], [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]], [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
+- Kai's own: [[Kai - LEAP troubleshooting chatbots (draft article)]] (from raw/my-archive LEAP draft)
+- New concept: [[LLM virtual patients]]; 'Virtual patients' alias moved there from Intelligent tutoring systems and virtual patients
+- Updated: Intelligent tutoring systems and virtual patients, Socratic questioning, AI-generated feedback, Performance–learning dissociation, AI and equal opportunity, Human in the loop, Critical evaluation of AI output
+- Not added: Socratic AI clinical case tutor (medRxiv 2025; design only, no evaluation, authors not visible)

@@ -31,6 +31,8 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Semester-long quasi-experiment: no harm and no extra gain from AI. Source: [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
 - Counterpoint: meta-analysis finds GenAI improves higher-order thinking (g ≈ 0.6), strongest for good self-regulators. Source: [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]]
 - Counterpoint: ChatGPT improves case-solution quality in a 1,053-student RCT (performance with AI, OpenAI co-authored). Source: [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
+- Chatbot effects fade with longer interventions (novelty). Source: [[Wu & Yu 2024 - Do AI chatbots improve students' learning outcomes]]
+- LEAP: visible reasoning in chats partly reflects chatbot prompting, not independent ability. Source: [[Kai - LEAP troubleshooting chatbots (draft article)]]
 
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based
