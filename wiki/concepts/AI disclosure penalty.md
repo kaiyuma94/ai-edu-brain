@@ -15,7 +15,7 @@ Declarations and transparency rules ask students and teachers to accept this cos
 ## Evidence
 - Disclosure erodes trust across 13 experiments; mandatory disclosure does not remove it. Source: [[Schilke & Reimann 2025 - The transparency dilemma]]
 - Students rate feedback lower once told it is AI-generated. Source: [[Nazaretsky et al. 2025 - Who gives feedback matters]]
-- Fear of negative perception explains underreporting of AI use. Source: [[Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]]
+- Fear of negative perception explains underreporting of AI use. Source: [[Ling, Kale & Imas 2026 - Underreporting of AI use]]
 - Shame and guilt drive hiding and selective disclosure (preprint). Source: [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
 
 ## Tensions and open questions

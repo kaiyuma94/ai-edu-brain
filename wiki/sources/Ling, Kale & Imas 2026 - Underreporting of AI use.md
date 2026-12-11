@@ -7,14 +7,14 @@ kind: paper
 language: en
 venue: "CHI '26, ACM (preprint on SSRN 2025)"
 url: https://doi.org/10.1145/3772318.3791073
-raw: "[[raw/papers/Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]]"
+raw: "[[raw/papers/Ling, Kale & Imas 2026 - Underreporting of AI use]]"
 read: abstract
 status: ingested
 tags: [topic/policy, method/survey]
 created: 2026-12-11
 updated: 2026-12-11
 ---
-# Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use
+# Ling, Kale & Imas 2026 - Underreporting of AI use
 
 > [!summary]
 > Representative survey of university students using indirect questioning (own use vs peers' use), plus an NLP study. About 60% reported using AI themselves versus about 90% estimated for peers. Social desirability bias, driven by fear of negative perceptions, is a key cause of the gap: self-reports of AI use underestimate real use.

@@ -273,7 +273,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Corbin, Dawson & Liu 2025 - Talk is cheap]]
 - [[Luo 2024 - A critical review of GenAI policies in higher education assessment]]
 - [[Ansari 2026 - From policing provenance to designing for evidence]]
-- [[Ling, Kale Ling & Imas 2026 - Underreporting of AI use Imas 2026 - Underreporting of AI use]]
+- [[Ling, Kale & Imas 2026 - Underreporting of AI use]]
 - [[Adnin et al. 2025 - Undisclosed use of generative AI in academic work]]
 - [[Liu et al. 2026 - Students' intentions to truthfully declare generative AI use]]
 - [[Hamilton et al. 2026 - Shame and guilt as social regulators of AI use]]
