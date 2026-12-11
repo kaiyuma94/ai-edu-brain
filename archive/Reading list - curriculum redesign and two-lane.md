@@ -1,10 +1,13 @@
 ---
 type: reading-list
 topic: curriculum redesign, constructive (re)alignment, two-lane approach
-status: ingested
+status: done
 created: 2026-12-08
+updated: 2026-12-11
 ---
 # Reading list: curriculum redesign, constructive realignment, two-lane
+
+> [!done] Archived 2026-12-11. All items are ingested as source pages (see [[index]], topic curriculum redesign / two-lane).
 
 Citations checked against publisher or repository pages on 2026-12-08, except where marked.
 

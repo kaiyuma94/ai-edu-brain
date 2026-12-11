@@ -267,3 +267,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 
 ## 2026-12-11 draft | Npuls AIDO proposal v0.1
 - [[Proposal draft v0.1 (Dec 2026)]] written by Claude at Kai's request; placeholders marked TBC
+
+## 2026-12-11 inbox | cleaned 00 Inbox (Kai's request)
+- Moved to archive/ (status done): Import plan - old vault (import finished), Reading list - curriculum redesign and two-lane (all ingested)
+- Removed empty daily note 2026-12-09.md (0 bytes)
+- Inbox now empty

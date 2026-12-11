@@ -1,9 +1,12 @@
 ---
 type: plan
-status: in-progress
+status: done
 created: 2026-12-08
+updated: 2026-12-11
 ---
 # Import plan: old vault → AI-Edu Brain
+
+> [!done] Archived 2026-12-11. The old vault is fully imported (see [[log]]); the 'needs your call' items were decided: peer review and Wetenschappelijke vorming not imported, Scribbles left out.
 
 Source: `~/Documents/Obsidian Vault` (35 notes, 33 images). Read-only. Nothing there will change.
 
