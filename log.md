@@ -264,3 +264,6 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 
 ## 2026-12-11 ingest | AI values workshop slides (NVMO)
 - Kai uploaded the NVMO teacher version; pptx in raw/my-docs/AI values workshop/, summary [[Kai - AI values workshop slides (NVMO version)]]; [[Values card workshop]] updated with the flow and the LLM knowledge clip
+
+## 2026-12-11 draft | Npuls AIDO proposal v0.1
+- [[Proposal draft v0.1 (Dec 2026)]] written by Claude at Kai's request; placeholders marked TBC

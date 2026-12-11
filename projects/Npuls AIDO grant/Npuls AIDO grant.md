@@ -35,6 +35,7 @@ Call: [[Npuls 2026 - AIDO call for practice-based research]].
 | AI escape room | idea | [[AI escape room]] |
 
 ## Drafts
+- [[Proposal draft v0.1 (Dec 2026)]]: first full draft (Claude, 2026-12-11), for discussion
 - [[Proposal outline – CIMO framing (Dec 2026)]]
 
 ## Notes
