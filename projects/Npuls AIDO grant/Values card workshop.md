@@ -9,6 +9,7 @@ status: worked out
 summary: "Students pick the value cards behind a recent AI use, discuss them with a neighbour, then look at the unused cards as values possibly lost."
 partners: ["[[SCOPE]]"]
 materials: "Kai to supply"
+audience: [students, teachers]
 tags: [topic/ai-values-reflection, topic/ethics, topic/literacy]
 created: 2026-12-11
 updated: 2026-12-11
@@ -19,7 +20,7 @@ updated: 2026-12-11
 > Run with [[SCOPE]] as part of their professional and personal development workshops. Written by Claude from Kai's description (2026-12-11). Kai will add the materials (card deck, slides, facilitator notes).
 
 ## Slides (NVMO version)
-Source: [[Kai - AI values workshop slides (NVMO version)]] (file: raw/my-docs/AI values workshop/AI-waarden-workshop_NVMO.pptx). Title: *Snel, gemakkelijk of... goed?* by Kai and Evelyn Schaafsma. This deck was for teachers at the NVMO; the student slides are still to be found.
+Source: [[Kai - AI values workshop slides (NVMO version)]] (file: raw/my-docs/AI values workshop/AI-waarden-workshop_NVMO.pptx). Title: *Snel, gemakkelijk of... goed?* by Kai and Evelyn Schaafsma. This deck comes from a teacher training (NVMO); Kai also wants to give it as a teacher training; the student slides are still to be found.
 
 Flow:
 1. Framing: education about and with AI; AI in the [[Hidden curriculum]]; [[Cognitive offloading]] vs [[Cognitive surrender]]; the law of less work; [[Productive struggle]]
@@ -74,3 +75,6 @@ Builds on SCOPE's core values workshop (personal vs medical-context values, [[SC
 - [ ] Card deck (list of values, source of the list, who owns it)
 - [ ] Facilitator script and timing
 - [ ] Previous runs: group, number of students, observations
+
+## Audiences
+Can be given to students and to teachers (Kai, 2026-12-11). For teachers it supports [[Teacher AI competence]], [[Teacher professional development for AI]] and [[Teacher as role model]].

@@ -7,6 +7,7 @@ language: en
 project: "[[Npuls AIDO grant]]"
 status: idea
 summary: "Idea: an escape room in which students look at and reflect on their own AI use."
+audience: [students, teachers]
 tags: [topic/ai-values-reflection]
 created: 2026-12-11
 updated: 2026-12-11
@@ -24,3 +25,6 @@ An escape room as another educational form for students to look at and reflect o
 
 ## Links
 - [[Values-based reflection on AI use]], [[Deciding whether to use AI]]
+
+## Audiences
+Can be given to students and to teachers (Kai, 2026-12-11). For teachers it supports [[Teacher AI competence]], [[Teacher professional development for AI]] and [[Teacher as role model]].

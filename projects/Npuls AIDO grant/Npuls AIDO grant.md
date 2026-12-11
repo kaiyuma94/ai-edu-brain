@@ -60,6 +60,7 @@ views:
 - Pedagogical basis: the [[SCOPE approach]] for [[Professional identity formation]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]], [[SCOPE - Professional development of students (open textbook)]]). The workshops follow its six steps; Context and Mechanisms in the proposal build on it.
 - Values and reflection: [[Values-based reflection on AI use]], [[Value sensitive design]], [[Reflective practice]], [[Biesta's purposes of education]] (subjectification), [[Epistemic agency]]
 - What students decide: [[Deciding whether to use AI]], [[Cognitive surrender]], [[Environmental impact of AI]], [[Slow AI]]
+- Teachers: [[Teacher AI competence]], [[Teacher as role model]], [[Teacher professional development for AI]]
 - Outcomes: [[Four component model of ethical decision-making]] (awareness, judgement, acting)
 - Method required by the call: [[Scholarship of teaching and learning]], [[CIMO logic]]
 - Related syntheses: [[Teaching activities that train judgement about AI]]
@@ -71,6 +72,7 @@ views:
   - Does students' own GenAI use count as the "existing AI application"? Ask at the 14 Jan Q&A.
   - Who owns the card deck? Needed for open CC BY sharing.
   - Who is the methodological supporter besides the CTL?
+- 2026-12-11 (Kai): all workshops can be given to students and teachers; the NVMO slides come from a teacher training. Study stays on students (call); teacher version as facilitator training, role modelling and a toolkit track.
 - 2026-12-11 (Kai): Kai teaches in medicine (main applicant); collaborators teach in the other programmes. The card game already has AI questions. Kai will send the slides.
 - 2026-12-11 (Kai): SCOPE education is (or will be) used across the faculty: dentistry (all first-year students already do the card game), medicine, movement sciences, research master MMIT. It is ungraded.
 - 2026-12-11 (Kai): ground the workshops in the SCOPE approach as described in [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]. SCOPE is a PIF approach (and the UMCG centre behind it), not only a partner. Outline and workshop notes updated.

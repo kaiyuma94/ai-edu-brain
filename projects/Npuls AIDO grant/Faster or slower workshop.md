@@ -7,6 +7,7 @@ language: en
 project: "[[Npuls AIDO grant]]"
 status: idea
 summary: "Half the group does tasks unaided, half with AI, from mundane (sorting emails) to personal (a 1-minute pitch); then compare what was gained and lost."
+audience: [students, teachers]
 tags: [topic/ai-values-reflection, topic/ethics, topic/ai-and-learning]
 created: 2026-12-11
 updated: 2026-12-11
@@ -31,3 +32,6 @@ updated: 2026-12-11
 - [[Slow AI]]: slowing down as a design choice that invites reflection
 - [[Performance–learning dissociation]], [[Cognitive offloading]], [[Productive struggle]]
 - Kai's own experience of less ownership when AI shaped a text → [[Kai - STQ teaching portfolio (Dec 2026)]]
+
+## Audiences
+Can be given to students and to teachers (Kai, 2026-12-11). For teachers it supports [[Teacher AI competence]], [[Teacher professional development for AI]] and [[Teacher as role model]].

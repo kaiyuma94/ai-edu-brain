@@ -44,6 +44,12 @@ Mapping: card workshop = steps 1–5 on a past AI use; faster or slower = a new 
 - Team: Kai is main applicant and teaches in medicine; collaborators teach in dentistry, movement sciences and MMIT (co-applicants).
 - Design: the core study runs in medicine (meets the main-applicant rule). Dentistry, where all first-years already play the card game, serves as a second context via a co-applicant. Two iterations or two contexts support accent 2, touch accent 3 (transfer) and strengthen criterion 5 (faculty-wide uptake).
 
+## Teacher version (supports, not studied)
+All workshops can be given to teachers too (Kai, 2026-12-11; the NVMO slides come from a teacher training). The call is about students' learning, so outcomes are measured in students only. The teacher version supports the study:
+- Facilitator training for co-applicants and SCOPE teachers in the other programmes (SCOPE condition: teacher training), possibly via [[DocProf]]
+- Role modelling: teachers who have reflected on their own AI values model this for students ([[Teacher as role model]], [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]])
+- Knowledge product: the open toolkit gets a student and a teacher track, which widens use beyond the faculty (criterion 5)
+
 ## Possible research question
 Which design features of a values-based reflection cycle help students recognise the values at stake in their own AI use, weigh them, and make deliberate choices about using AI, and why?
 

@@ -8,6 +8,7 @@ project: "[[Npuls AIDO grant]]"
 status: existing (colleague's)
 summary: "Board game on technological detox, made by a colleague; candidate format for reflection on own technology and AI use."
 owner: "a colleague (not Kai)"
+audience: [students, teachers]
 tags: [topic/ai-values-reflection]
 created: 2026-12-11
 updated: 2026-12-11
@@ -22,3 +23,6 @@ In Claude's first framing it stays outside the study and appears as a related fo
 
 ## Links
 - [[Values-based reflection on AI use]], [[Slow AI]]
+
+## Audiences
+Can be given to students and to teachers (Kai, 2026-12-11). For teachers it supports [[Teacher AI competence]], [[Teacher professional development for AI]] and [[Teacher as role model]].
