@@ -35,6 +35,9 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Invest in AI and data literacy for all staff. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 - MIT: two-thirds expect AI to matter for careers, a quarter feel prepared; literacy teaching largely missing. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Ecological AI literacy workshop (SCALE). Source: [[Kai - Ecological AI literacy workshop plan]]
+- Every doctor needs to use and appraise clinical AI; only some need to build it (core plus optional tracks). Source: [[McCoy et al. 2020 - What do medical students actually need to know about AI]]
+- Teachers and learners need competences to understand LLM limits and use them critically. Source: [[Kasneci et al. 2023 - ChatGPT for good]]
+- Three dimensions for health sciences: GenAI as general-purpose tool, predictive clinical AI, educator AI literacy; not a checkbox competency (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

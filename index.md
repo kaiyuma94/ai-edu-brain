@@ -139,6 +139,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - [[Kai - Exploratory stakeholder interviews (2026)]]
 - [[Kai - Meetings with Irini (2026)]]
 - [[Kai - Meetings with Bente (2026)]]
@@ -195,6 +196,10 @@ Every wiki page, one line each. Maintained by Claude.
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]]
+- [[McCoy et al. 2020 - What do medical students actually need to know about AI]]
+- [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]
+- [[Kasneci et al. 2023 - ChatGPT for good]]
 - [[Car et al. 2025 - DECODE digital health competencies framework]]
 - [[Tolentino et al. 2024 - Curriculum frameworks and programs in AI for physicians]]
 - [[Pusic et al. 2018 - Learning to balance efficiency and innovation for adaptive expertise]]

@@ -235,3 +235,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - ideas/: 9 ideas, 8 extracted from meetings (to confirm by Kai)
 - New hubs: [[NVMO DLI working group]], [[exquAIro]]; new base: bases/My notes.base; structure and inbox process documented in CLAUDE.md
 - Not imported: Bente 29-7 and 5-8 (not AI), Bente 19 Nov (empty), Wetenschappelijke vorming (not AI, student data), peer review (confidential)
+
+## 2026-12-11 ingest | Kai's position paper draft (AI-inclusive pedagogy)
+- Draft filed: [[Position paper – AI-inclusive pedagogy in health sciences education]] (original docx in raw/my-docs/Position paper/)
+- Summary page: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
+- Cited papers added: [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]], [[McCoy et al. 2020 - What do medical students actually need to know about AI]], [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]], [[Kasneci et al. 2023 - ChatGPT for good]]
+- Evidence added to [[AI detection tools]], [[AI and equal opportunity]], [[AI literacy]], [[Biesta's purposes of education]]
+- Not added (not verified yet): Cotton 2024, Walter 2024, Xiao 2023, Alqahtani & Wafula, Perkins 2024 detector study, Evangelista 2025

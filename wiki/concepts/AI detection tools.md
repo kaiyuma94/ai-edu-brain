@@ -26,6 +26,7 @@ Tempting for worried examiners, but unreliable.
 - Detectors unreliable and may flag honest students. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
 - MIT: detectors unreliable for non-native and neurodivergent writers; don't rely on them; define evidence needed for AI cases. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Faculty interviews: want to check, 'not as a police officer'; no reliable tool. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
+- Seven detectors flagged many non-native English essays as AI-written; light rewording bypassed them. Source: [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]
 
 ## Tensions and open questions
 

@@ -25,6 +25,7 @@ AI touches all three purposes at once, so a response limited to assessment secur
 - The three functions are reconfigured under GenAI; opacity softens the call into responsibility. Source: [[Hummel 2025 - Higher education under generative AI]]
 - Reflective writing as professional identity formation is where coaches see AI threatening authenticity. Source: [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
 - Becoming a subject needs relationships and the teacher's example, which AI cannot supply. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
+- GenAI pressures qualification, socialisation and subjectification at once; integration should start from these purposes (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 
 ## Tensions and open questions
 - Literature reference still to add in the portfolio.
