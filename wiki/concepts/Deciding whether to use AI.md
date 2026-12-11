@@ -18,6 +18,7 @@ Kai's vision asks students to justify why AI is used at all; this is the upstrea
 - Conditional knowledge: when AI helps which study goal (perspective). Source: [[Adlakha et al. 2026 - Developing metacognitive knowledge for effective AI-supported studying]]
 - Reflective question 'why AI here?'. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
 - NVMO DLI guide for teachers on consciously choosing for or against AI. Source: [[Kai - NVMO DLI working group notes (2026)]]
+- Unused value cards show what a choice for AI trades off; faster-or-slower tasks let students feel when AI is worth it. Source: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]; students justify whether they used AI ('Slow AI'): [[Illingworth 2025 - Slowing down AI in higher education]]
 
 ## Tensions and open questions
 - Little empirical work on teaching this decision; mostly frameworks and pilots
@@ -28,4 +29,4 @@ Kai's vision asks students to justify why AI is used at all; this is the upstrea
 - [[Epistemic agency]]
 - [[Reflective practice]]
 - [[Human-AI collaboration patterns]]
-- [[AI pedagogy]]
+- [[AI pedagogy]] · [[Values-based reflection on AI use]] · [[Slow AI]]

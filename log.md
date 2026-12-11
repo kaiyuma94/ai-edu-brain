@@ -248,3 +248,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[Institutional GenAI policies]]
 - Evidence added to [[AI detection tools]], [[AI and equal opportunity]], [[AI literacy]], [[AI-resilient assessment design principles]]
 - Citation notes for the draft: Xiao 2023 is an arXiv preprint (draft says SSRN); Alqahtani & Wafula is vol. 50 (2025), online 2024
+
+## 2026-12-11 new topic | AI values reflection (Npuls AIDO grant)
+- New tag `topic/ai-values-reflection` (listed in CLAUDE.md)
+- New project hub [[Npuls AIDO grant]] with workshop notes [[Values card workshop]] (worked out), [[Faster or slower workshop]] (idea), [[Tech-detox board game]] (existing, a colleague's), [[AI escape room]] (idea), and draft [[Proposal outline – CIMO framing (Dec 2026)]] (by Claude)
+- Kai's note: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
+- Sources: [[Npuls 2026 - AIDO call for practice-based research]], [[Meijerman, Wijsman & Kirschner 2025 - Utrecht Roadmap for SoTL]], [[Denyer, Tranfield & van Aken 2008 - Developing design propositions through research synthesis]], [[Friedman & Hendry 2012 - The Envisioning Cards]], [[Friedman, Kahn & Borning 2006 - Value sensitive design and information systems]], [[Powell 2026 - Values-led GenAI toolkit for design education]], [[Ortí Martínez & Puerto Martínez 2026 - AI and training in values in higher education]], [[Quince & Nikolic 2025 - Student identification of the implications of GenAI]], [[Garcia et al. 2024 - Value-focused discussions and ethical decision making]], [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]], [[Illingworth 2025 - Slowing down AI in higher education]], [[University of Twente 2025 - Escaping Plagiarism, the AI escape room]]
+- New concepts: [[Values-based reflection on AI use]], [[Value sensitive design]], [[Slow AI]], [[CIMO logic]], [[Scholarship of teaching and learning]], [[Four component model of ethical decision-making]]
+- Updated: Biesta's purposes of education, Reflective practice, Deciding whether to use AI, Epistemic agency, Environmental impact of AI, Cognitive surrender, SCOPE, Npuls

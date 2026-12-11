@@ -13,3 +13,4 @@ Brings expertise in personal development education (agency, student development)
 
 ## Shared work and appearances
 - [[Faculty AI in education]] · Source: [[Kai - STQ teaching portfolio (Dec 2026)]]
+- [[Npuls AIDO grant]]: values card workshop on students' own AI use, run with SCOPE · Source: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]

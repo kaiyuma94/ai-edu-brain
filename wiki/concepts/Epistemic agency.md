@@ -30,6 +30,7 @@ It is the student-level form of subjectification and the direct counter to cogni
 - Subjectification as freedom to act or refrain (editorial with Biesta). Source: [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]]
 - AI cannot testify, so it cannot be an epistemic authority. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 - Epistemic opacity weakens accountability. Source: [[Hummel 2025 - Higher education under generative AI]]
+- Students want teachers, not AI, to guide moral judgement in values reflection. Source: [[Ortí Martínez & Puerto Martínez 2026 - AI and training in values in higher education]]
 
 ## Tensions and open questions
 - How to assess it?
@@ -37,4 +38,4 @@ It is the student-level form of subjectification and the direct counter to cogni
 ## Related
 - [[Cognitive surrender]]
 - [[Biesta's purposes of education]]
-- [[Socratic questioning]]
+- [[Socratic questioning]] · [[Values-based reflection on AI use]]

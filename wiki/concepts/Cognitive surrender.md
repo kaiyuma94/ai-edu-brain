@@ -25,6 +25,7 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 - AI as 'surrogate knower' trusted too readily (opinion). Source: [[Jose et al. 2025 - Epistemic authority and generative AI in learning spaces]]
 - MIT committee: students fall back on AI at the first sign of struggle. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Claim ledger and source checklist as exercises against fluent AI output. Source: [[Kai - Overcoming cognitive surrender (claim ledger)]]
+- Efficiency-focused AI tools can erode reflective practice and agency; slowing down is one counter. Source: [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]]
 
 ## Tensions and open questions
 - Old vault note "Overcoming cognitive surrender" not yet ingested.
@@ -32,4 +33,4 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 ## Related
 - [[Epistemic agency]]
 - [[Outsourcing intellectual work]]
-- [[Productive struggle]]
+- [[Productive struggle]] · [[Slow AI]]

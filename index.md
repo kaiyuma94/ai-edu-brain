@@ -15,11 +15,19 @@ Every wiki page, one line each. Maintained by Claude.
 
 - [[Cluster DAT AI education]]: AI education for UMCG employees (handed to DASH and AI office)
 
+- [[Npuls AIDO grant]]: Npuls AIDO grant proposal on values reflection workshops about students' own AI use (deadline 1 Feb 2027)
+
 ## Areas
 - [[AI coordination - medical faculty]]: Kai's role as AI coordinator
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Values-based reflection on AI use]]: which values drive an AI choice, and which it trades off
+- [[Value sensitive design]]: accounting for human values in technology design
+- [[Slow AI]]: using AI deliberately slowly, where it supports reflection
+- [[CIMO logic]]: context, intervention, mechanism, outcome
+- [[Scholarship of teaching and learning]]: teachers researching their own teaching (SoTL)
+- [[Four component model of ethical decision-making]]: sensitivity, judgement, motivation, character
 - [[Institutional GenAI policies]]: how universities wait, ban, permit or integrate GenAI
 - [[Constructive realignment]]: Kai's 8-step method to realign a course for AI
 - [[Algorithm register]]: inventory of algorithms and AI in use
@@ -140,6 +148,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
 - [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - [[Kai - Exploratory stakeholder interviews (2026)]]
 - [[Kai - Meetings with Irini (2026)]]
@@ -161,6 +170,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Kai - Meetings with Anke (2026)]]: faculty AI work with the director
 - [[Kai - Cluster DAT AI education]]: employee AI education and survey paper
 ### Policy documents
+- [[Npuls 2026 - AIDO call for practice-based research]] (call, page)
 - [[EHEA 2005 - QF-EHEA and Dublin descriptors]]: European qualifications framework (page only)
 - [[NLQF 2024 - Nederlands Kwalificatieraamwerk]]: Dutch levels 6–8 (page only)
 - [[NFU 2020 - Raamplan Artsopleiding 2020]]: Dutch medical final qualifications (partly read)
@@ -197,6 +207,14 @@ Every wiki page, one line each. Maintained by Claude.
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Meijerman, Wijsman & Kirschner 2025 - Utrecht Roadmap for SoTL]] (citation only)
+- [[Denyer, Tranfield & van Aken 2008 - Developing design propositions through research synthesis]]
+- [[Friedman & Hendry 2012 - The Envisioning Cards]]
+- [[Friedman, Kahn & Borning 2006 - Value sensitive design and information systems]] (chapter)
+- [[Ortí Martínez & Puerto Martínez 2026 - AI and training in values in higher education]]
+- [[Quince & Nikolic 2025 - Student identification of the implications of GenAI]]
+- [[Garcia et al. 2024 - Value-focused discussions and ethical decision making]] (preprint)
+- [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]]
 - [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]]
 - [[Walter 2024 - AI literacy, prompt engineering and critical thinking]]
 - [[Xiao, Chen & Bao 2023 - Waiting, banning and embracing]]
@@ -399,6 +417,9 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]]
 - [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
 ### Articles and talks
+- [[Powell 2026 - Values-led GenAI toolkit for design education]] (blog)
+- [[Illingworth 2025 - Slowing down AI in higher education]] (blog)
+- [[University of Twente 2025 - Escaping Plagiarism, the AI escape room]] (project page)
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)
 - [[Joughin 2010 - A short guide to oral assessment]] (guide)

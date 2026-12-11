@@ -23,9 +23,10 @@ The main pedagogical counterweight to cognitive surrender in Kai's vision and st
 - Structured reflection makes choices about AI's role assessable (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
 - Faculty-led debriefing after AI-integrated cases. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
 - Is AI-assisted reflection authentic? Students and coaches disagree; move to dialogue, verbal reflection and coaching. Source: [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
+- Peer dialogue about the values behind one's own AI use as a reflection format. Sources: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]], [[Powell 2026 - Values-led GenAI toolkit for design education]]; slow engagement with AI supports reflection: [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]]
 
 ## Tensions and open questions
 - Reflection can become a performative ritual (and can itself be AI-generated)
 
 ## Related
-- [[Epistemic agency]] · [[AI use declaration]] · [[AI interview as reflective assessment]] · [[Self-regulated learning]]
+- [[Epistemic agency]] · [[AI use declaration]] · [[AI interview as reflective assessment]] · [[Self-regulated learning]] · [[Values-based reflection on AI use]] · [[Slow AI]]

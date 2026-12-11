@@ -64,6 +64,6 @@ Report, then fix only with Kai's OK: orphan pages, broken links, concepts mentio
 - **Links**: `[[wikilinks]]` for every mention of something with a page. Links carry the structure, not folders or tags.
 - **Every claim in `wiki/` links a source page.** Opinions go in `ideas/`.
 - **Frontmatter**: every note has `type`, `created`, `updated`. See templates for the rest.
-- **Tags** (faceted, few): `topic/literacy`, `topic/assessment`, `topic/tutoring`, `topic/feedback`, `topic/policy`, `topic/curriculum-design`, `topic/professional-development`, `topic/ethics`, `topic/agents`, `topic/ai-and-learning`, `level/medical-education`, `level/higher-ed`, `level/k12`, `method/rct`, `method/qualitative`, `method/review`, `method/design-based`. Add a new tag only if no existing one fits, and list it here.
+- **Tags** (faceted, few): `topic/literacy`, `topic/assessment`, `topic/tutoring`, `topic/feedback`, `topic/policy`, `topic/curriculum-design`, `topic/professional-development`, `topic/ethics`, `topic/agents`, `topic/ai-and-learning`, `topic/ai-values-reflection` (students reflecting on the values behind their own AI use), `level/medical-education`, `level/higher-ed`, `level/k12`, `method/rct`, `method/qualitative`, `method/review`, `method/design-based`. Add a new tag only if no existing one fits, and list it here.
 - **Privacy**: meeting notes name colleagues. Entity pages for people hold roles and shared work only, nothing personal.
 - **Never** delete, move or rewrite anything outside this vault. Kai's old vault (`~/Documents/Obsidian Vault`) is read-only.
