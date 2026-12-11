@@ -160,3 +160,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[Epistemic co-agency]]
 - Updated: Epistemic agency, Reflective practice, AI detection tools, Assessment validity and AI, Cognitive surrender, AI and equal opportunity, Teacher as role model
 - Skipped: Samuel, Soh & Jung 2025 (short pilot, low value); Sapsed et al. 2026 Clinical Teacher (could not verify)
+
+## 2026-12-11 ingest | Teaching judgement about AI (output and whether to use it)
+- Imported automatically (Kai's standing rule)
+- Papers: [[Buçinca, Malaya & Gajos 2021 - To trust or to think]], [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]], [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]], [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]], [[Joung 2026 - Building critical GenAI literacy through mathematical error analysis]], [[Dickey, Mertzanidis & Psomas 2025 - Is solving better than evaluating GenAI solutions]], [[Hosseini 2026 - The pedagogy of AI mistakes]], [[Willems et al. 2025 - To use or to refuse]], [[Adlakha et al. 2026 - Developing metacognitive knowledge for effective AI-supported studying]], [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- New concepts: [[Cognitive forcing functions]], [[Learning from AI errors]], [[Deciding whether to use AI]]
+- Updated: Critical evaluation of AI output, Automation bias, Reflective practice, Metacognitive laziness, AI literacy, Productive struggle
+- Not added (could not verify): npj Digital Medicine 2026 on AI misinformation and novice medical students; Clinical Teacher 2026 programme-level reflective practice

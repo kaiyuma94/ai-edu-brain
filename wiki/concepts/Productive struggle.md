@@ -20,6 +20,8 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 - Productive failure: struggling before instruction improves transfer. Source: [[Kapur 2008 - Productive failure]]
 - Removing effort with AI lowers retention and depth. See [[Performance–learning dissociation]], e.g. [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]], [[Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost]]
 - AI as 'answer oracle' bypasses desirable difficulties (retrieval, generation). Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
+- 'Friction-induced AI': designed engagement before AI code is revealed (preprint). Source: [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
+- Effective cognitive forcing designs are the least liked. Source: [[Buçinca, Malaya & Gajos 2021 - To trust or to think]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-geletterdheid, Applied AI literacy]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # AI literacy
 
@@ -27,6 +27,8 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - International frameworks: [[UNESCO 2024 - AI competency framework for students]] (4 dimensions, 3 levels), [[EC & OECD 2026 - AILit framework]] (19 competences)
 - Consensus AI competencies for medical graduates. Source: [[Çalışkan, Demir & Karaca 2022 - AI competencies for medical graduates]]
 - Kai's faculty vision distinguishes basic AI literacy (what AI is, how it works, limits, risks) from applied AI literacy (judging in context whether AI use fits, what the output is worth, what to verify, what judgement remains one's own). Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
+- Deliberate non-use as part of AI literacy (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
+- Self-rated AI literacy does not match skill at judging AI (preprint). Source: [[Hosseini 2026 - The pedagogy of AI mistakes]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

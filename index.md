@@ -20,6 +20,9 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Cognitive forcing functions]]: make people think before or while seeing AI output
+- [[Learning from AI errors]]: students critique flawed AI output to train judgement
+- [[Deciding whether to use AI]]: whether AI should have a role at all, and which
 - [[Epistemic co-agency]]: learner and AI know together, learner stays accountable
 - [[AI disclosure penalty]]: disclosing AI use costs trust, so people hide it
 - [[Structural vs discursive assessment change]]: rules and declarations vs redesigning how assessment works
@@ -292,6 +295,16 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
 - [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
 - [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
+- [[Buçinca, Malaya & Gajos 2021 - To trust or to think]]
+- [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
+- [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
+- [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]]
+- [[Joung 2026 - Building critical GenAI literacy through mathematical error analysis]]
+- [[Dickey, Mertzanidis & Psomas 2025 - Is solving better than evaluating GenAI solutions]]
+- [[Hosseini 2026 - The pedagogy of AI mistakes]]
+- [[Willems et al. 2025 - To use or to refuse]]
+- [[Adlakha et al. 2026 - Developing metacognitive knowledge for effective AI-supported studying]]
+- [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)

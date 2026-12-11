@@ -19,6 +19,9 @@ The main pedagogical counterweight to cognitive surrender in Kai's vision and st
 - Educators cannot tell AI-written from student reflections. Source: [[Wraith et al. 2025 - Can educators distinguish between medical student and GenAI-authored reflections]]
 - Asynchronous written reflection is no longer a valid summative assessment; AI can scaffold reflection (scoping review). Source: [[Furzer & Newton 2026 - Is reflective writing a valid summative assessment in the era of GenAI]]
 - Independent vs chatbot-supported reflection differ in depth and focus; complementary. Source: [[Akturan, Paslı & Guraya 2026 - Independent and AI-supported clinical reflections among medical interns]]
+- Brief metacognitive reflection reduces acceptance of wrong AI advice (RCT). Source: [[Ren 2026 - College students' metacognitive awareness of generative-AI reliance]]
+- Structured reflection makes choices about AI's role assessable (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
+- Faculty-led debriefing after AI-integrated cases. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
 
 ## Tensions and open questions
 - Reflection can become a performative ritual (and can itself be AI-generated)

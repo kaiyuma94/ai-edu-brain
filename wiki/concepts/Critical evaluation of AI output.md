@@ -19,6 +19,10 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - AI literacy defined around critically evaluating AI. Source: [[Long & Magerko 2020 - What is AI literacy]]
 - Critique of AI output as the first step of a marked task. Source: [[McDermott, Palmer & Norton 2025 - Assessing GenAI process not output]]
 - Reflective use of AI linked to stable or better critical thinking. Source: [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
+- Teaching methods: analysing AI output with planted errors (uncontrolled gains). Sources: [[Joung 2026 - Building critical GenAI literacy through mathematical error analysis]], [[Hosseini 2026 - The pedagogy of AI mistakes]] → [[Learning from AI errors]]
+- Evaluating flawed AI solutions matched but did not beat solving for exam results (preprint, randomised). Source: [[Dickey, Mertzanidis & Psomas 2025 - Is solving better than evaluating GenAI solutions]]
+- Medical students cannot tell helpful from harmful AI input; debriefing recommended. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- Evaluating output is a core metacognitive demand of GenAI. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

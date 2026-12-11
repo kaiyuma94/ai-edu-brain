@@ -19,6 +19,8 @@ Self-regulation is what lets students judge whether they have understood somethi
 - Confidence in AI predicts less critical thinking. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
 - Illusion of competence from fluent output; learners skip planning and monitoring. Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
 - Offloading evaluation lowers self-regulation and may lower autonomy. Source: [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]]
+- GenAI places high metacognitive demands; support can be built into tools. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
+- Lead-and-Reveal improves calibration of perceived vs actual skill (preprint). Source: [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
 
 ## Tensions and open questions
 - Can AI also scaffold metacognition instead of replacing it?
