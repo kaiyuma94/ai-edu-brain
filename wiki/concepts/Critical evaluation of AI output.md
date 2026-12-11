@@ -26,6 +26,8 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Three-domain appraisal in a 30-minute residents' workshop: internal validation, external verification, contextual application. Source: [[Stephenson et al. 2026 - A 30-minute AI critical appraisal workshop for internal medicine residents]]
 - Claim-level verification framework with documented disposition (unevaluated). Source: [[Colson & Ballard 2026 - Teaching hallucination literacy in medical education]]
 - Final-year medical students judged AI answers correctly 61% of the time, drawing on case-based and pathology teaching. Source: [[Waldock et al. 2025 - Which curriculum components help medical students evaluate AI outputs]]
+- Judging AI output requires domain knowledge (conceptual, preprint). Source: [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]
+- Non-experts miss critical flaws even when warned (preprint). Source: [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

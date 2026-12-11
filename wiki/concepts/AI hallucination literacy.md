@@ -19,6 +19,7 @@ In medical education this is a safety skill. Studies show that students and trai
 - Five-step claim-level verification framework (unevaluated). Source: [[Colson & Ballard 2026 - Teaching hallucination literacy in medical education]]
 - Comparing LLM outputs in small groups as a workshop method. Source: [[Stephenson et al. 2026 - A 30-minute AI critical appraisal workshop for internal medicine residents]]
 - Students cannot tell helpful from harmful AI input in diagnosis. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
+- Domain knowledge is the precondition for catching fabrications (conceptual). Source: [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]
 
 ## Tensions and open questions
 - Can detection be trained, or does it mostly follow domain expertise?

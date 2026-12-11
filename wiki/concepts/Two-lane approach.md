@@ -3,7 +3,7 @@ type: concept
 aliases: [Two lanes, Twee-sporenbeleid, Lane 1, Lane 2]
 tags: [topic/assessment, topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Two-lane approach
 
@@ -19,6 +19,8 @@ Kai's intuition: Lane 1 = key outcomes shown without AI help; Lane 2 = outcomes 
 - [[Klapproth 2026 - Redesigning teaching, learning and assessment in the age of GenAI]]: outcomes are either *independent mastery* (AI prohibited) or *human–AI collaboration* (AI permitted or required). Independent-mastery outcomes ≈ Kai's Lane 1 outcomes.
 - [[Achourioti 2025 - Intended learning outcomes and GenAI]]: GenAI lets students jump to higher-order work while skipping foundations, so foundations need protecting first.
 - [[Perkins et al. 2024 - The AI Assessment Scale]]: lower AIAS levels target foundational knowledge, higher levels critical engagement with AI, which implies a progression.
+
+- **Judgement of AI rests on domain knowledge** (added 2026-12-11). No source links the lanes to judgement explicitly, but several support the step: students judge AI with what they already know ([[Waldock et al. 2025 - Which curriculum components help medical students evaluate AI outputs]]); learners and non-experts detect AI errors near chance ([[Zhou et al. 2025 - GP trainees' proficiency in distinguishing AI-generated hallucinations]], [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]); prior knowledge is needed to evaluate and to learn from AI ([[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]); the learning objective decides what must stay internal, verified with AI removed ([[Li 2026 - Beyond cognitive offloading: what must remain internal]]); high baseline skill makes AI use safe ([[Abdulnour, Gin & Boscardin 2025 - Educational strategies for clinical supervision of AI use]]); introduce GenAI after domain basics ([[Walker & Vorvoreanu 2025 - Learning outcomes with GenAI in the classroom]]). On this reading Lane 1 builds and assures the knowledge that makes Lane 2 judgement possible. See [[Teaching activities that train judgement about AI]].
 
 So two readings coexist: **Sydney's (assessment security, checkpoint)** and **Kai's (outcome type, foundation then extension)**. They are compatible: a Lane 1 checkpoint can assess the independent-mastery outcomes that Lane 2 work then builds on. See [[AI conditions in learning outcomes]].
 
@@ -37,6 +39,7 @@ A structural (not just rule-based) answer to AI: secure what must be assured, op
 - Process-focused evaluation of AI interactions as one way to assess lane 2 work. Source: [[Oliveira et al. 2025 - Assessing students' DRIVE]] → [[Continuous process assessment]]
 - 'Assisted' vs 'unassisted' assessment in medical education, with orals for the unassisted side. Source: [[Pearce & Chiavaroli 2023 - Rethinking assessment in response to generative AI]]
 - Higher self-confidence in a task went with more critical thinking about AI output, which supports building foundations before AI-assisted work. Source: [[Lee et al. 2025 - The impact of generative AI on critical thinking]]
+- Verify learning with AI removed (retention, transfer, independent performance); objective decides what stays internal. Source: [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
 
 ## Tensions and open questions
 - Middle lane: Curtis says essential, Sydney and Corbin et al. say unenforceable.

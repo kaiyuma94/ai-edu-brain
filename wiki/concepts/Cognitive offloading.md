@@ -25,6 +25,7 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Cognitive-load account: offloading as a response to transient information. Source: [[Chen et al. 2026 - Cognitive offloading and the transient information effect]]
 - Over-reliance on AI dialogue systems linked to weaker critical and analytical thinking (review, mostly pre-ChatGPT). Source: [[Zhai, Wibowo & Li 2024 - Over-reliance on AI dialogue systems and students' cognitive abilities]]
 - Most GenAI use in a tutor is information acquisition, not transformation (preprint). Source: [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]]
+- What must remain internal: knowledge, capability, control, set by the learning objective. Source: [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

@@ -183,3 +183,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Papers: [[Heimans et al. 2023 - ChatGPT, subjectification, and the purposes of teacher education]], [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]], [[Hummel 2025 - Higher education under generative AI]], [[Sparrow & Flenady 2025 - Bullshit universities]]
 - Updated: Biesta's purposes of education, Epistemic agency, Reflective practice, Teacher as role model
 - Skipped: Huang et al. 2025 meta-analysis (removed earlier at Kai's request); placebo–nocebo paper in Studies in Philosophy and Education (could not open)
+
+## 2026-12-11 ingest | Judgement, domain knowledge and the two-lane approach
+- Kai's question: does judgement resting on domain knowledge link to two lanes in the literature?
+- Papers: [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]], [[Li 2026 - Beyond cognitive offloading: what must remain internal]], [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
+- Updated: Two-lane approach (foundation-first reading extended with the judgement argument), Critical evaluation of AI output, AI hallucination literacy, Cognitive offloading

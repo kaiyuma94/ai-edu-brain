@@ -318,6 +318,9 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
 - [[Hummel 2025 - Higher education under generative AI]]
 - [[Sparrow & Flenady 2025 - Bullshit universities]]
+- [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]
+- [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
+- [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
 ### Articles and talks
 - [[Oregon State Ecampus 2024 - Bloom's taxonomy revisited]] (guide, page only)
 - [[Monash 2024 - Integrate AI into learning outcomes]] (guide, page only)
