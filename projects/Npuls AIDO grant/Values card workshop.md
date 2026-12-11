@@ -27,6 +27,8 @@ updated: 2026-12-11
 ## Where it runs
 Part of [[SCOPE]] education across the [[Faculty of Medical Sciences]], ungraded: all first-year dentistry students already do the card game; SCOPE education is or will be used in medicine, movement sciences and the research master MMIT (Kai, 2026-12-11).
 
+The card game already includes AI questions (Kai, 2026-12-11).
+
 ## SCOPE six steps
 Follows the [[SCOPE approach]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]):
 | Step | In this workshop |

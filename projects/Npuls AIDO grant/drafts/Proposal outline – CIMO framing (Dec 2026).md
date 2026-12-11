@@ -40,8 +40,9 @@ Mapping: card workshop = steps 1–5 on a past AI use; faster or slower = a new 
 ## Setting and scale (Kai, 2026-12-11)
 - Dentistry: all first-year students already do the card game, so there is an existing cohort and practice (the call wants existing applications studied systematically).
 - Medicine, movement sciences, research master MMIT: SCOPE education is or will be used there, so contexts can be compared.
-- Option: run the AI version in dentistry first, then in a second programme. Supports accent 2 (design, two iterations), touches accent 3 (transfer: what works elsewhere, what needs adapting) and strengthens criterion 5 (faculty-wide uptake).
-- Check: the call requires the research to run in a programme where the main applicant teaches.
+- The card game already includes AI questions (Kai, 2026-12-11), so the AI version is existing practice, not a new design.
+- Team: Kai is main applicant and teaches in medicine; collaborators teach in dentistry, movement sciences and MMIT (co-applicants).
+- Design: the core study runs in medicine (meets the main-applicant rule). Dentistry, where all first-years already play the card game, serves as a second context via a co-applicant. Two iterations or two contexts support accent 2, touch accent 3 (transfer) and strengthen criterion 5 (faculty-wide uptake).
 
 ## Possible research question
 Which design features of a values-based reflection cycle help students recognise the values at stake in their own AI use, weigh them, and make deliberate choices about using AI, and why?
@@ -59,8 +60,8 @@ Open CC BY card deck + facilitator guide + design principles.
 
 ## Open questions
 - Does students' own GenAI use count as the "existing AI application"? (Q&A 14 Jan)
-- Is Kai a teacher in the research setting (dentistry? medicine?) Which cohort, how many students, when in Mar–Jun?
-- Does the dentistry card game already include the AI version, or only general values?
+- Which medicine cohort, how many students, when in Mar–Jun?
+- Check with Npuls (14 Jan Q&A) that co-applicants running the study in their own programmes is fine.
 - Who owns the card deck?
 - Methodological supporter besides the CTL?
 - Budget (hours only): Kai, Scope facilitator, student assistant

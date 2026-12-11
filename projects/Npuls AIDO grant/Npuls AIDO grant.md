@@ -69,8 +69,8 @@ views:
 ## Notes and decisions
 - 2026-12-11: Claude's first view (in the project thread): strong fit with the call's theme; route via accent 2 *Onderwijsontwerp* (AI as subject of learning). Frame the values card workshop + faster or slower + a follow-up as one reflection cycle; board game and escape room as future formats. Open questions:
   - Does students' own GenAI use count as the "existing AI application"? Ask at the 14 Jan Q&A.
-  - Is Kai a teacher in the setting where the research runs (a call requirement), and which students take the Scope workshops?
   - Who owns the card deck? Needed for open CC BY sharing.
   - Who is the methodological supporter besides the CTL?
+- 2026-12-11 (Kai): Kai teaches in medicine (main applicant); collaborators teach in the other programmes. The card game already has AI questions. Kai will send the slides.
 - 2026-12-11 (Kai): SCOPE education is (or will be) used across the faculty: dentistry (all first-year students already do the card game), medicine, movement sciences, research master MMIT. It is ungraded.
 - 2026-12-11 (Kai): ground the workshops in the SCOPE approach as described in [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]. SCOPE is a PIF approach (and the UMCG centre behind it), not only a partner. Outline and workshop notes updated.
