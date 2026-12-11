@@ -15,4 +15,3 @@ One-page Lancet Perspective (Digital medicine) by an endoscopist and Eric Topol.
 
 - Abstract and full text: https://doi.org/10.1016/S0140-6736(25)02075-6
 - Wiki page: [[Berzin & Topol 2025 - Preserving clinical skills in the age of AI assistance]]
-- To store the full text: drop the PDF in this folder with the same name.

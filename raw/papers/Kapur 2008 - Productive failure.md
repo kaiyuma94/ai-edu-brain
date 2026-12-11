@@ -15,4 +15,3 @@ Experimental 'existence proof' for productive failure. 309 eleventh-grade scienc
 
 - Abstract and full text: https://doi.org/10.1080/07370000802212669
 - Wiki page: [[Kapur 2008 - Productive failure]]
-- To store the full text: drop the PDF in this folder with the same name.

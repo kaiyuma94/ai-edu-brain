@@ -15,4 +15,3 @@ NEJM review in the Medical Education series. Argues that off-loading clinical re
 
 - Abstract and full text: https://doi.org/10.1056/NEJMra2503232
 - Wiki page: [[Abdulnour, Gin & Boscardin 2025 - Educational strategies for clinical supervision of AI use]]
-- To store the full text: drop the PDF in this folder with the same name.
