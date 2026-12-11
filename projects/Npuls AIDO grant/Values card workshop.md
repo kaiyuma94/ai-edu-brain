@@ -24,6 +24,9 @@ updated: 2026-12-11
 3. They discuss with a neighbour what these values mean to them, how they used AI and why.
 4. The remaining cards, the ones not chosen, are probably values that were lost or traded off by using AI (e.g. efficiency gained, sustainability or creativity lost).
 
+## Where it runs
+Part of [[SCOPE]] education across the [[Faculty of Medical Sciences]], ungraded: all first-year dentistry students already do the card game; SCOPE education is or will be used in medicine, movement sciences and the research master MMIT (Kai, 2026-12-11).
+
 ## SCOPE six steps
 Follows the [[SCOPE approach]] ([[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]):
 | Step | In this workshop |
