@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Institutional GenAI policies]]: how universities wait, ban, permit or integrate GenAI
 - [[Constructive realignment]]: Kai's 8-step method to realign a course for AI
 - [[Algorithm register]]: inventory of algorithms and AI in use
 - [[Environmental impact of AI]]: energy, water and hardware costs of AI
@@ -196,6 +197,12 @@ Every wiki page, one line each. Maintained by Claude.
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]]
+- [[Walter 2024 - AI literacy, prompt engineering and critical thinking]]
+- [[Xiao, Chen & Bao 2023 - Waiting, banning and embracing]]
+- [[Alqahtani & Wafula 2025 - AI integration at leading universities]]
+- [[Evangelista 2025 - Academic integrity in the age of ChatGPT]]
+- [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
 - [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]]
 - [[McCoy et al. 2020 - What do medical students actually need to know about AI]]
 - [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]

@@ -31,7 +31,7 @@ updated: 2026-12-11
 [[Biesta's purposes of education]] · [[Cognitive offloading]] · [[AI detection tools]] · [[AI literacy]] · [[Teacher AI competence]] · [[Three layers of AI in learning outcomes]]
 
 ## Cited works in the vault
-[[Lee et al. 2025 - The impact of generative AI on critical thinking]] · [[Kosmyna et al. 2025 - Your brain on ChatGPT]] · [[Biesta 2009 - Good education in an age of measurement]] · [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]] · [[McCoy et al. 2020 - What do medical students actually need to know about AI]] · [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]] · [[Kasneci et al. 2023 - ChatGPT for good]]
+[[Lee et al. 2025 - The impact of generative AI on critical thinking]] · [[Kosmyna et al. 2025 - Your brain on ChatGPT]] · [[Biesta 2009 - Good education in an age of measurement]] · [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]] · [[McCoy et al. 2020 - What do medical students actually need to know about AI]] · [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]] · [[Kasneci et al. 2023 - ChatGPT for good]] · [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]] · [[Walter 2024 - AI literacy, prompt engineering and critical thinking]] · [[Xiao, Chen & Bao 2023 - Waiting, banning and embracing]] · [[Alqahtani & Wafula 2025 - AI integration at leading universities]] · [[Evangelista 2025 - Academic integrity in the age of ChatGPT]] · [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
 
 ## Used in
 - [[Faculty AI in education]]

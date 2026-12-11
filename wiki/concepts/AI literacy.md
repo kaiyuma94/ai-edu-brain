@@ -38,6 +38,7 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Every doctor needs to use and appraise clinical AI; only some need to build it (core plus optional tracks). Source: [[McCoy et al. 2020 - What do medical students actually need to know about AI]]
 - Teachers and learners need competences to understand LLM limits and use them critically. Source: [[Kasneci et al. 2023 - ChatGPT for good]]
 - Three dimensions for health sciences: GenAI as general-purpose tool, predictive clinical AI, educator AI literacy; not a checkbox competency (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
+- AI literacy, prompt engineering and critical thinking as the three key student competences. Source: [[Walter 2024 - AI literacy, prompt engineering and critical thinking]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

@@ -21,6 +21,7 @@ updated: 2026-12-11
 - LLM virtual patient practice helped high-baseline students most. Source: [[He et al. 2026 - LLM virtual standardized patients and history-taking]]
 - MIT: paid AI tiers create inequity; institution provides model-agnostic access. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - AI detectors misclassify non-native English writing as AI-generated. Source: [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]
+- Detector false accusations framed as an inclusion problem. Source: [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
 
 ## Tensions and open questions
 - Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].

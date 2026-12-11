@@ -13,7 +13,7 @@ updated: 2026-12-11
 # Position paper – AI-inclusive pedagogy in health sciences education
 
 > [!info] Claude's links (text below is Kai's draft, unchanged)
-> Frame: [[Biesta's purposes of education]] · offloading: [[Cognitive offloading]], [[Performance–learning dissociation]] · integrity: [[AI detection tools]], [[Assessment validity and AI]], [[Oral assessment]], [[Continuous process assessment]], [[Two-lane approach]] · literacy: [[AI literacy]], [[Teacher AI competence]], [[Three layers of AI in learning outcomes]] · still to write (socialisation, subjectification): [[Hidden curriculum]], [[Teacher as role model]], [[Epistemic agency]].
+> Frame: [[Biesta's purposes of education]] · offloading: [[Cognitive offloading]], [[Performance–learning dissociation]] · integrity: [[AI detection tools]], [[Assessment validity and AI]], [[Oral assessment]], [[Continuous process assessment]], [[Two-lane approach]] · literacy: [[AI literacy]], [[Teacher AI competence]], [[Institutional GenAI policies]], [[Three layers of AI in learning outcomes]] · still to write (socialisation, subjectification): [[Hidden curriculum]], [[Teacher as role model]], [[Epistemic agency]].
 > Summary page: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]. Related output: [[Paper on AI culture and socialisation]].
 
 **qToward an AI-Inclusive Pedagogy in Health Sciences Education**

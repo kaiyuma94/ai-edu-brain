@@ -27,6 +27,8 @@ Tempting for worried examiners, but unreliable.
 - MIT: detectors unreliable for non-native and neurodivergent writers; don't rely on them; define evidence needed for AI cases. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Faculty interviews: want to check, 'not as a police officer'; no reliable tool. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
 - Seven detectors flagged many non-native English essays as AI-written; light rewording bypassed them. Source: [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]
+- Six detectors on 805 texts: simple manipulations cut accuracy a further 17.4%; not fit for integrity decisions. Source: [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
+- Early integrity commentary already flagged detection as hard; recommended several methods. Source: [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]]
 
 ## Tensions and open questions
 

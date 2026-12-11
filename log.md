@@ -242,3 +242,9 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Cited papers added: [[Gordon et al. 2024 - Scoping review of AI in medical education (BEME 84)]], [[McCoy et al. 2020 - What do medical students actually need to know about AI]], [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]], [[Kasneci et al. 2023 - ChatGPT for good]]
 - Evidence added to [[AI detection tools]], [[AI and equal opportunity]], [[AI literacy]], [[Biesta's purposes of education]]
 - Not added (not verified yet): Cotton 2024, Walter 2024, Xiao 2023, Alqahtani & Wafula, Perkins 2024 detector study, Evangelista 2025
+
+## 2026-12-11 ingest | remaining position paper references
+- Added: [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]], [[Walter 2024 - AI literacy, prompt engineering and critical thinking]], [[Xiao, Chen & Bao 2023 - Waiting, banning and embracing]], [[Alqahtani & Wafula 2025 - AI integration at leading universities]], [[Evangelista 2025 - Academic integrity in the age of ChatGPT]], [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
+- New concept: [[Institutional GenAI policies]]
+- Evidence added to [[AI detection tools]], [[AI and equal opportunity]], [[AI literacy]], [[AI-resilient assessment design principles]]
+- Citation notes for the draft: Xiao 2023 is an arXiv preprint (draft says SSRN); Alqahtani & Wafula is vol. 50 (2025), online 2024
