@@ -31,3 +31,6 @@ views:
 ## Sources
 - [[Kai - LEAP troubleshooting chatbots (draft article)]]
 - Related literature: [[LLM virtual patients]], [[Socratic questioning]], [[Intelligent tutoring systems and virtual patients]]
+
+## Meetings, drafts and ideas
+![[My notes.base#By project]]

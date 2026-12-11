@@ -17,3 +17,6 @@ updated: 2026-12-08
 
 ## Sources
 - [[Kai - Cluster DAT AI education]]
+
+## Meetings, drafts and ideas
+![[My notes.base#By project]]

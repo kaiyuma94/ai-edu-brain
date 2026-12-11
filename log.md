@@ -227,3 +227,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept: [[Constructive realignment]]
 - Skipped: Onderwijs/Wetenschappelijke vorming (not AI; contains student names and numbers), Research/Peer review (confidential manuscript review), LEAP data inventory and superseded drafts (raw only), exquAIro slide images (raw only)
 - Interview page summarises views without naming interviewees
+
+## 2026-12-11 restructure | Kai's own notes by note type
+- Approved by Kai. raw/my-archive untouched; working copies created.
+- meetings/: 31 notes split from Meetings Anke/Bente/Evelyn/Irini, NVMO DLI notes, exploration interviews, UG grader, exquAIro, Cluster DAT (estimated dates marked)
+- projects/*/drafts/: 23 drafts (STQ, faculty guidelines, realignment, scenarios, DocProf outline, LEAP, Cluster DAT paper plan, ecological workshop)
+- ideas/: 9 ideas, 8 extracted from meetings (to confirm by Kai)
+- New hubs: [[NVMO DLI working group]], [[exquAIro]]; new base: bases/My notes.base; structure and inbox process documented in CLAUDE.md
+- Not imported: Bente 29-7 and 5-8 (not AI), Bente 19 Nov (empty), Wetenschappelijke vorming (not AI, student data), peer review (confidential)

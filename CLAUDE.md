@@ -12,8 +12,9 @@ This vault is Kai's second brain on AI and education. It follows Karpathy's LLM-
 | `wiki/concepts/` | One page per idea, method, framework | Claude |
 | `wiki/entities/` | People, organisations, tools, models, programmes | Claude |
 | `wiki/syntheses/` | Answers to Kai's questions, comparisons, overviews | Claude |
-| `ideas/` | Kai's own thinking | Kai. Claude may add links and suggestions in a callout, never rewrite. |
-| `projects/<name>/` | Active work: hub note (`type: project`) + outputs (`type: output`) | Kai, Claude on request |
+| `meetings/` | One note per meeting, named `YYYY-MM-DD Person or topic – subject` (`YYYY-MM` when the day is unknown) | Kai writes; Claude files and splits |
+| `ideas/` | Kai's own thinking, one idea per note | Kai. Claude may add links and suggestions in a callout, never rewrite. Claude may extract ideas from meetings, marked "Extracted by Claude… Kai to confirm". |
+| `projects/<name>/` | Active work: hub note (`type: project`) + outputs (`type: output`) + `drafts/` (pasted draft texts, `type: draft`) | Kai, Claude on request |
 | `areas/` | Ongoing responsibilities (Teaching, Research, Networks) | Kai |
 | `archive/` | Finished or paused projects | Kai |
 | `maps/` | Maps of content and `.canvas` boards | Claude on request |
@@ -21,6 +22,24 @@ This vault is Kai's second brain on AI and education. It follows Karpathy's LLM-
 | `templates/` | Note templates, one per `type` | Claude on request |
 
 **Papers vs articles (defined 2026-12-09).** `kind: paper` = scholarly publication: peer-reviewed journal or conference paper, academic book or chapter, or a preprint (marked as preprint). Stub goes in `raw/papers/`. Everything else from outside (reports, policy and guidance documents, frameworks, institutional web pages, blogs, news pieces, tools) goes in `raw/articles/` with a more specific `kind` (report, policy, guide, blog, article, tool). In index.md, papers are listed under *Papers*; policy, guidance and frameworks under *Policy documents*; blogs, posters and web pieces under *Articles and talks*.
+
+## Kai's own notes (structure agreed 2026-12-11)
+
+Kai's notes are messy by nature (Dutch and English, some undated, some abandoned after a few lines). They are sorted by **note type**, not polished:
+
+- **Meetings** → `meetings/`. A file with several meetings is split into one note per meeting. Missing dates are inferred from the content and marked `date_estimated: true`.
+- **Ideas** → `ideas/`, one idea per note. Ideas found in meeting scribbles are extracted into their own note and linked back to the meeting.
+- **Draft texts** (pasted versions of documents) → `projects/<project>/drafts/`, `status: draft` (or `superseded` for old versions).
+- **Fragments** (a few lines, never continued) stay short: `status: fragment`. Link them, don't pad them.
+- Original language is kept. Dutch notes get a one-line English summary callout at the top.
+- `raw/my-archive/` keeps the untouched originals; working notes link to them with `raw:`.
+- Non-AI notes are not imported (vault scope). Notes with student data or confidential reviews stay out.
+
+**Frontmatter for meetings, ideas and drafts:** `type` (meeting / idea / draft), `date` (YYYY-MM-DD or empty), `date_estimated`, `language` (nl / en / mixed), `project` (wikilink to the hub), `status` (notes / fragment / draft / superseded / done / seed), `summary` (one line, English), `raw`, `created`, `updated`. Meetings may add `kind: course`.
+
+**Views:** `bases/My notes.base` (all notes, meetings, fragments, undated, drafts, ideas, and a *By project* view embedded in each project hub).
+
+**Inbox process.** Kai drops anything messy in `00 Inbox/` (any language, no frontmatter needed). On "process the inbox", Claude: (1) classifies each note as meeting, idea, draft or fragment; (2) moves it to the right folder with the frontmatter above, splitting multi-meeting files and extracting ideas; (3) links it to its project hub and relevant concepts; (4) if it carries knowledge for the wiki, updates or creates the `wiki/sources/Kai - …` summary; (5) logs it in `log.md` and empties the inbox. Claude asks before deleting anything.
 
 ## Operations
 

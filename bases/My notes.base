@@ -1,0 +1,101 @@
+filters:
+  or:
+    - type == "meeting"
+    - type == "idea"
+    - type == "draft"
+properties:
+  note.type:
+    displayName: Type
+  note.date:
+    displayName: Date
+  note.project:
+    displayName: Project
+  note.status:
+    displayName: Status
+  note.language:
+    displayName: Language
+  note.summary:
+    displayName: Summary
+views:
+  - type: table
+    name: All notes
+    order:
+      - file.name
+      - type
+      - date
+      - project
+      - status
+      - language
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Meetings
+    filters:
+      and:
+        - type == "meeting"
+    order:
+      - date
+      - file.name
+      - project
+      - status
+      - summary
+    sort:
+      - property: date
+        direction: DESC
+  - type: table
+    name: Fragments
+    filters:
+      and:
+        - status == "fragment"
+    order:
+      - file.name
+      - type
+      - project
+      - summary
+  - type: table
+    name: Undated or estimated date
+    filters:
+      or:
+        - date_estimated == true
+        - date == ""
+        - date.isEmpty()
+    order:
+      - file.name
+      - type
+      - date
+      - project
+  - type: table
+    name: Drafts
+    filters:
+      and:
+        - type == "draft"
+    order:
+      - file.name
+      - project
+      - status
+      - summary
+  - type: cards
+    name: Ideas
+    filters:
+      and:
+        - type == "idea"
+    order:
+      - file.name
+      - status
+      - summary
+  - type: table
+    name: By project
+    filters:
+      and:
+        - file.hasLink(this.file)
+    order:
+      - date
+      - file.name
+      - type
+      - status
+      - summary
+    sort:
+      - property: date
+        direction: DESC

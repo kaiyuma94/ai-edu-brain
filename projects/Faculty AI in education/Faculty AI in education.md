@@ -66,3 +66,6 @@ views:
 - [[Kai - NVMO DLI working group notes (2026)]]
 - [[Kai - Ecological AI literacy workshop plan]]
 - [[Kai - AI writing workshop plan (GSMS)]]
+
+## Meetings, drafts and ideas
+![[My notes.base#By project]]

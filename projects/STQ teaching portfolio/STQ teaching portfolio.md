@@ -51,3 +51,6 @@ views:
 ## Sources
 - [[Kai - STQ teaching portfolio (Dec 2026)]] (current draft)
 - [[Kai - STQ portfolio interview (Nov 2026)]] (raw interview)
+
+## Meetings, drafts and ideas
+![[My notes.base#By project]]
