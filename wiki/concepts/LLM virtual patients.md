@@ -22,6 +22,7 @@ Standardized patients are expensive and scarce; LLM patients allow unlimited, lo
 - Simulation plus AI feedback beats simulation alone. Sources: [[Brügge et al. 2024 - LLM patient simulation and structured feedback improve clinical decision making]], [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]]
 - Dental RCT: AI patients beat peer role-play for communication. Source: [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
 - Don't replicate real patients; best for foundational skills. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
+- Scenario A1 in Kai's tool: AI patient as extra practice, embedded in human feedback. Source: [[Kai - AI Onderwijs Herontwerp scenario collection]]
 
 ## Tensions and open questions
 - Most outcomes are immediate; long-term clinical transfer unknown

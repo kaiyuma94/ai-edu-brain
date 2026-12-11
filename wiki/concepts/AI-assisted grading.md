@@ -32,6 +32,7 @@ One of the opportunities Kai named early on, along with more formative feedback.
 - High-risk under the AI Act when it counts toward final evaluation. Source: [[European Commission - AI Act Service Desk: education and vocational training]]
 - AI Act: evaluating learning outcomes is high-risk, also when steering learning. Source: [[SURF & Npuls 2025 - AI Act in het kort]]
 - High-risk obligations for education postponed to Dec 2027. Source: [[EU 2026 - Digital Omnibus on AI]]
+- Legal briefing: GDPR art. 22 requires meaningful oversight by someone other than the student; two UG tools already grade restrained-format answers. Source: [[Kai - UG AI grader project meeting (Nov 2026)]]
 
 ## Tensions and open questions
 - Old vault note "AI UG grader" not yet ingested.

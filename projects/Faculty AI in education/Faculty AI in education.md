@@ -57,6 +57,12 @@ views:
 - [[Kai - Student AI guideline draft (v0.1-0.2)]]
 - [[Kai - STQ teaching portfolio (Dec 2026)]]
 - [[Kai - STQ portfolio interview (Nov 2026)]]
-
-## Still to ingest from the old vault
-Verkenning Interviews, Meetings Bente, Meetings Irini.
+- [[Kai - Exploratory stakeholder interviews (2026)]]
+- [[Kai - Meetings with Irini (2026)]]
+- [[Kai - Meetings with Bente (2026)]]
+- [[Kai - Constructive realignment cycle (8 steps)]]
+- [[Kai - AI Onderwijs Herontwerp scenario collection]]
+- [[Kai - Overcoming cognitive surrender (claim ledger)]]
+- [[Kai - NVMO DLI working group notes (2026)]]
+- [[Kai - Ecological AI literacy workshop plan]]
+- [[Kai - AI writing workshop plan (GSMS)]]

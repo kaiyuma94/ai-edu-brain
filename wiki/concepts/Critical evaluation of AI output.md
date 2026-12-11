@@ -30,6 +30,9 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Non-experts miss critical flaws even when warned (preprint). Source: [[Virk & Liu 2025 - Non-programmers assessing AI-generated code]]
 - Students who received (flawed) ChatGPT feedback became more critical of AI after disclosure. Source: [[Çiçek et al. 2025 - ChatGPT versus expert feedback on clinical reasoning]]
 - LEAP: students rarely used chatbot-provided evidence explicitly when troubleshooting. Source: [[Kai - LEAP troubleshooting chatbots (draft article)]]
+- Claim ledger exercise. Source: [[Kai - Overcoming cognitive surrender (claim ledger)]]
+- Faculty interviews: a critical attitude is the most important thing to teach. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
+- Writing workshop: compare original and AI-polished text; did the content stay the same? Source: [[Kai - AI writing workshop plan (GSMS)]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

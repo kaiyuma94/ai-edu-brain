@@ -20,6 +20,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Constructive realignment]]: Kai's 8-step method to realign a course for AI
 - [[Algorithm register]]: inventory of algorithms and AI in use
 - [[Environmental impact of AI]]: energy, water and hardware costs of AI
 - [[LLM virtual patients]]: chatbot patients for history taking and clinical reasoning
@@ -138,6 +139,17 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - Exploratory stakeholder interviews (2026)]]
+- [[Kai - Meetings with Irini (2026)]]
+- [[Kai - Meetings with Bente (2026)]]
+- [[Kai - Constructive realignment cycle (8 steps)]]
+- [[Kai - AI Onderwijs Herontwerp scenario collection]]
+- [[Kai - Overcoming cognitive surrender (claim ledger)]]
+- [[Kai - UG AI grader project meeting (Nov 2026)]]
+- [[Kai - NVMO DLI working group notes (2026)]]
+- [[Kai - Ecological AI literacy workshop plan]]
+- [[Kai - AI writing workshop plan (GSMS)]]
+- [[Kai - exquAIro notes (2026)]]
 - [[Kai - LEAP troubleshooting chatbots (draft article)]]: LEAP lab troubleshooting chatbots study draft
 - [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]: faculty AI vision draft, AI pedagogy, Biesta
 - [[Kai - STQ teaching portfolio (Dec 2026)]]: STQ portfolio working draft

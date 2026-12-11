@@ -3,7 +3,7 @@ type: concept
 aliases: [Constructieve afstemming]
 tags: [topic/curriculum-design, topic/assessment]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 # Constructive alignment
 
@@ -21,9 +21,10 @@ AI can break each link: a product may no longer evidence learning, an activity m
 - Synthesis of all curriculum-redesign papers: [[How the curriculum redesign papers fit together]]
 - Dutch national vision uses CA and backward design as the foundation for AI-era assessment. Source: [[Npuls 2025 - Visie op toetsing, examinering en AI]]
 - Outcome frameworks above the course: [[Qualification frameworks]]; revising outcomes for AI: [[Revising learning outcomes for AI]]
+- Kai's 8-step realignment cycle: [[Constructive realignment]]. Source: [[Kai - Constructive realignment cycle (8 steps)]]
 
 ## Tensions and open questions
-- Old vault has a fuller treatment ("Constructive-realignment cycle", 8 steps) not yet ingested.
+- Kai's 8-step realignment cycle now ingested: [[Constructive realignment]].
 - Reference (Biggs) still to add.
 
 ## Related

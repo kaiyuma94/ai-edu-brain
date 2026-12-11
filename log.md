@@ -220,3 +220,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 ## 2026-12-11 ingest | MIT AI committee report (Aug 2026)
 - Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Updated: Assessment validity and AI, Oral assessment, Portfolio assessment, Cognitive surrender, AI detection tools, Hidden curriculum, Transparency of AI use, Teacher as role model, AI literacy, AI and equal opportunity, Change agents, Environmental impact of AI
+
+## 2026-12-11 ingest | Rest of old vault
+- Kai's notes: [[Kai - Exploratory stakeholder interviews (2026)]], [[Kai - Meetings with Irini (2026)]], [[Kai - Meetings with Bente (2026)]], [[Kai - Constructive realignment cycle (8 steps)]], [[Kai - AI Onderwijs Herontwerp scenario collection]], [[Kai - Overcoming cognitive surrender (claim ledger)]], [[Kai - UG AI grader project meeting (Nov 2026)]], [[Kai - NVMO DLI working group notes (2026)]], [[Kai - Ecological AI literacy workshop plan]], [[Kai - AI writing workshop plan (GSMS)]], [[Kai - exquAIro notes (2026)]]
+- LEAP page extended (misattributions, validation, analysis plan); new project hub [[LEAP troubleshooting chatbots]]
+- New concept: [[Constructive realignment]]
+- Skipped: Onderwijs/Wetenschappelijke vorming (not AI; contains student names and numbers), Research/Peer review (confidential manuscript review), LEAP data inventory and superseded drafts (raw only), exquAIro slide images (raw only)
+- Interview page summarises views without naming interviewees

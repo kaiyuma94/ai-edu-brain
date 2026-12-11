@@ -34,6 +34,7 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Include ecological footprint in AI literacy. Source: [[Npuls 2026 - AI en duurzaamheid]]
 - Invest in AI and data literacy for all staff. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 - MIT: two-thirds expect AI to matter for careers, a quarter feel prepared; literacy teaching largely missing. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Ecological AI literacy workshop (SCALE). Source: [[Kai - Ecological AI literacy workshop plan]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

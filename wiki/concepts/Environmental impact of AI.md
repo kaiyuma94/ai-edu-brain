@@ -17,6 +17,7 @@ Rolling out AI to all students and staff multiplies a small per-use footprint; i
 - Environmental costs significant and opaque. Source: [[Baten, Laneuville & Van Deyzen 2023 - The state of AI and the modern educational institution]]
 - Named as a concern for teachers. Source: [[Npuls 2023 - Slimmer onderwijs met AI]]
 - MIT recommends measuring AI's environmental and financial costs. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Kai's SCALE check for proportionate use; no fixed per-prompt figure. Source: [[Kai - Ecological AI literacy workshop plan]]
 
 ## Tensions and open questions
 - Rebound effects: efficiency gains lead to more use

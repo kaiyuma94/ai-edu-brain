@@ -26,4 +26,4 @@ Interviews and a focus group (6 students, 10 teachers) across medicine, dentistr
 
 **Consequence.** The guidelines gained a student-facing part, not only educational design guidance.
 
-Source: [[Kai - STQ teaching portfolio (Dec 2026)]]. Related raw note: [[raw/my-archive/AI onderwijs/Verkenning Interviews|Verkenning Interviews]] (not yet ingested).
+Source: [[Kai - STQ teaching portfolio (Dec 2026)]]. Interview notes: [[Kai - Exploratory stakeholder interviews (2026)]].

@@ -23,5 +23,11 @@ updated: 2026-12-11
 - Chatbot guidance varied between conversations despite one prompt; more questions are not always better, scaffolding should be contingent → [[Socratic questioning]]
 - Recommends prompting the chatbot to ask which observation supports a proposed cause
 
+## Other LEAP notes
+- [[raw/my-archive/Research/LEAP/Misattributions]]: misconceptions visible in the chats, e.g. low annealing temperature thought to stop primer binding (it allows less specific binding), DNA described as positively charged, degraded ampicillin said to cause resistance. Chats expose students' conceptual errors, useful for teaching → [[Learning from AI errors]]
+- [[raw/my-archive/Research/LEAP/Validation]]: 18 conversations hand-coded to validate AI-assisted coding (agreement ~93%)
+- [[raw/my-archive/Research/LEAP/research_analysis_plan-2]]: analysis plan; unit = student turn, interpretation at conversation level; moves Probe, Propose, Evaluate, Explain
+- Data inventory, supplement table and older drafts (OLD, DEPRICATED) kept in raw only
+
 ## Related
 - [[LLM virtual patients]] (similar scenario-simulation design in medicine)

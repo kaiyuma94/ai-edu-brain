@@ -17,6 +17,7 @@ Kai's vision asks students to justify why AI is used at all; this is the upstrea
 - Tool / teammate / neither taxonomy; deliberate non-use as AI literacy (preprint). Source: [[Willems et al. 2025 - To use or to refuse]]
 - Conditional knowledge: when AI helps which study goal (perspective). Source: [[Adlakha et al. 2026 - Developing metacognitive knowledge for effective AI-supported studying]]
 - Reflective question 'why AI here?'. Source: [[Kai - Faculty AI education vision v1.1 (Jun 2026)]]
+- NVMO DLI guide for teachers on consciously choosing for or against AI. Source: [[Kai - NVMO DLI working group notes (2026)]]
 
 ## Tensions and open questions
 - Little empirical work on teaching this decision; mostly frameworks and pilots

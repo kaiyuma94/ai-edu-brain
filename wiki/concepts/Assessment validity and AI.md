@@ -26,6 +26,7 @@ The concern that started most institutional responses to ChatGPT, and still the 
 - Correlation with human scores does not mean pass/fail agreement. Source: [[Akhund et al. 2026 - Three LLMs as high-stakes multimodal OSPE graders]]
 - LLM marking is self-consistent but compresses grades toward the middle. Source: [[Kay et al. 2026 - ChatGPT and human marking of bioscience essays]]
 - MIT: AI credibly answers almost any written undergraduate assignment; take-home work no longer reliable evidence. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
+- Faculty interviews: report and competency assessments are the weak spot; validity is the core concern. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
 
 ## Tensions and open questions
 - Role of examination boards when misuse is suspected.
