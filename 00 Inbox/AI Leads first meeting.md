@@ -25,4 +25,13 @@ April–May: Test and refine instruments, move to more structural/broader policy
 June–July: Evaluate impact and agree on priorities, and Faculty commitments for 2027–2028
 6. Conclusion (5 minutes)
 
-My personal note
+Meeting notes will be made. Below my personal notes.
+
+Senka is the academic lead
+Pauline is the project lead
+
+Strategic assignment of CTL (centre of teaching and learning) and AI
+
+FSE (A): Something in place for students but not for lecturers
+
+
