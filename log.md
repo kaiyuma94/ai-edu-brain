@@ -311,3 +311,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - First version of the slides for the 5 January session: [[Blueprint group AI session slides (Jan 2027)]] (pptx in UMCG template, 21 slides, Dutch), linked from [[2026-12-08 Medicine blueprint group – AI session on 5 January]]
 - Placeholders left for Kai: own faculty figures, UMCNL guideline on critical AI use (not in vault yet), learning units per cluster
 - Slide to-do in the meeting note left open for Kai to tick off
+
+## 2026-12-15 ingest | UMCNL core set of baseline AI competencies
+- Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]] (guide, read in full; PDFs shared by Kai, stored in raw/articles/)
+- Updated concepts: [[AI literacy]], [[AI-GO framework]], [[Critical evaluation of AI output]]; listed under Policy documents in index
+- Slide 10 of [[Blueprint group AI session slides (Jan 2027)]] now shows the five competencies (placeholder removed); slide 3 and assignment 1 mention the core set

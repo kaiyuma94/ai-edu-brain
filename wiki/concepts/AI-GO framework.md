@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-GO, AI-GO raamwerk]
 tags: [topic/literacy]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 # AI-GO framework
 
@@ -12,6 +12,7 @@ updated: 2026-12-09
 ## Evidence
 - Components, clusters and indicators; teacher-specific section; little on students. Source: [[Renkema et al. 2025 - AI-GO raamwerk voor AI-geletterdheid]]
 - Eight-step implementation guide in four phases. Source: [[Theelen et al. 2026 - AI-GO in Actie]]
+- Used as a basis for the UMCNL core set of baseline AI competencies for healthcare staff. Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]]
 
 ## Tensions and open questions
 - No levels and no measurement: how to set expectations per programme year?

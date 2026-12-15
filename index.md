@@ -184,6 +184,7 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Kai - Meetings with Anke (2026)]]: faculty AI work with the director
 - [[Kai - Cluster DAT AI education]]: employee AI education and survey paper
 ### Policy documents
+- [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]]: five baseline AI competencies for all umc staff (full)
 - [[Npuls 2026 - AIDO call for practice-based research]] (call, page)
 - [[EHEA 2005 - QF-EHEA and Dublin descriptors]]: European qualifications framework (page only)
 - [[NLQF 2024 - Nederlands Kwalificatieraamwerk]]: Dutch levels 6–8 (page only)

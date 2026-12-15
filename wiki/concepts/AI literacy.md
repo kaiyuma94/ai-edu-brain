@@ -37,6 +37,7 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Ecological AI literacy workshop (SCALE). Source: [[Kai - Ecological AI literacy workshop plan]]
 - Every doctor needs to use and appraise clinical AI; only some need to build it (core plus optional tracks). Source: [[McCoy et al. 2020 - What do medical students actually need to know about AI]]
 - Teachers and learners need competences to understand LLM limits and use them critically. Source: [[Kasneci et al. 2023 - ChatGPT for good]]
+- Dutch umc baseline for all healthcare staff: five competencies (understand, judge critically, use safely, collaborate, improve), each as knowledge, skills and behaviour. Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]]
 - Three dimensions for health sciences: GenAI as general-purpose tool, predictive clinical AI, educator AI literacy; not a checkbox competency (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - AI literacy, prompt engineering and critical thinking as the three key student competences. Source: [[Walter 2024 - AI literacy, prompt engineering and critical thinking]]
 
