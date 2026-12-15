@@ -32,6 +32,16 @@ Pauline is the project lead
 
 Strategic assignment of CTL (centre of teaching and learning) and AI
 
-FSE (A): Something in place for students but not for lecturers
+- Faculty of Science and Engineering (FSE) - Andrea: Something in place for students but not for lecturers. Assessment of AI use is unclear.
+- Spatial Sciences - Gunnar: hesitance from staff because of lack of guidelines
+-Faculty of Law - Tim: Policy since August. Focus on collaboratory mastery, model from Faculty of economics of business (FEB). First goal is focus on learning objectives. Teach students to work responsible with AI. Teacher professionalization is another goal. Need for evidence informed.
+FEB - Zsombor: Collaboratory mastery, set up programme learning outcomes regarding AI. AI statement for students. Four sets of competencies: what ai is and how it works, good use, cognitive independence, responsible use ... 5 AI experts in faculty for implementation and coordination. Serve as liason. They get hours and student assistants. 
+
+
+
+
+
+
+
 
 
