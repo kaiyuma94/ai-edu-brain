@@ -302,3 +302,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Meeting: [[2026-12-15 COC training afternoon – AI in healthcare (4 June)]] (nl; original in raw/my-archive/Inbox 2026-12-15/), linked to the three workshop pages of [[Npuls AIDO grant]]
 - To-dos: Kai's COC to-do moved from the To-do inbox into the meeting note; one new to-do added from the note (put workshop ideas and comments in the Teams environment). Organiser's actions kept as text
 - Inbox now holds only the permanent To-do inbox
+
+## 2026-12-15 inbox | blueprint group note + To-do inbox
+- Meeting: [[2026-12-08 Medicine blueprint group – AI session on 5 January]] (nl; G2035 bachelor revision session led by Kai), with Kai's to-do (slides due 16 Dec)
+- To-do inbox: "Examencommissie mailen" moved to [[Practical AI guidelines]] (kept "januari" as text: no date given); "Mail naar opleidingsdirecteuren over AI-aanspreekpunt" moved to [[Faculty AI in education]] with due 2026-12-17 ("voor donderdag"). Kai's priority markers kept

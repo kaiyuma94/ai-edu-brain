@@ -26,3 +26,6 @@ Guidance for students' AI use, teachers' practice and educational redesign. Plan
 - Kai started writing the policy rules after the 3 Nov 2026 meeting with [[Anke]]: [[Kai - Meetings with Anke (2026)]].
 
 Sources: [[Kai - STQ teaching portfolio (Dec 2026)]], [[UMCG - AI guideline, Education and Training chapter]], [[Kai - Student AI guideline draft (v0.1-0.2)]].
+
+## To-do
+- [ ] Examencommissie mailen over eerste versie richtlijnen (januari) 🔼

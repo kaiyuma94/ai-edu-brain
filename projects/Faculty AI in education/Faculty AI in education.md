@@ -72,3 +72,6 @@ views:
 
 ## Meetings, drafts and ideas
 ![[My notes.base#By project]]
+
+## To-do
+- [ ] Mail naar opleidingsdirecteuren over AI-aanspreekpunt ⏫ 📅 2026-12-17
