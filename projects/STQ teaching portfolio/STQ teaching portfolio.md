@@ -40,12 +40,12 @@ views:
 | Symposium presentation | Separate component |
 
 ## To do (from the draft)
-- [ ] Define and describe the evaluation approach
-- [ ] Add milestones with dates and status
-- [ ] Verify registration and waiting-list numbers
+- [-] Define and describe the evaluation approach ❌ 2026-12-15
+- [-] Add milestones with dates and status ❌ 2026-12-15
+- [-] Verify registration and waiting-list numbers ❌ 2026-12-15
 - [ ] Add references: [[Gert Biesta]], constructive alignment, CLT, SDT
 - [x] AI culture paper (Appendix 2) = [[Ma & Smit 2026 - Responsible GenAI use starts with the teacher]]
-- [ ] Find workshop materials (6), tool link (7), evidence (8)
+- [-] Find workshop materials (6), tool link (7), evidence (8) ❌ 2026-12-15
 - [ ] 360° reflection once feedback arrives; teaching CV
 
 ## Sources

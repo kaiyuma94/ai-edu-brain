@@ -36,8 +36,8 @@ Reminder: voor OER moeten toetsen veranderingen voor jan [check?] dus daarvoor w
 
 **To-do:**
 - [ ] Inplannen voor bachelor- en master-onderwijsontwikkelaars geneeskunde. 
-- [ ] Plannen van data voor docenten (faculteitbreed)
-- [ ] Lucy uitnodigen voor kennismaking
+- [-] Plannen van data voor docenten (faculteitbreed) ❌ 2026-12-15
+- [-] Lucy uitnodigen voor kennismaking ❌ 2026-12-15
 
 
 

@@ -24,7 +24,7 @@ Workshop 1: Kaarten
 Workshop 2: Steijn van der Craats - value sensitive design (VSD) > KRITIKOS
 
 
-- [ ] Add to workshop: which values would be underlying in designing an AI tool / integrating AI in your education
+- [-] Add to workshop: which values would be underlying in designing an AI tool / integrating AI in your education ❌ 2026-12-15
 
 
 

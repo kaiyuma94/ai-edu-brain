@@ -41,9 +41,9 @@ Vlag WIOO onderwijsdagen gebruiken, maar voor domein academische opleidingen
 
 
 to-do:
-- [ ] A4-tje uitwerken over DocProf idee (2, 5, 9 12 nov lunch bijeenkomst)
-- [ ] Anke vragen of regelen via bij- en nascholing + lunch
-- [ ] SCOPE vragen voor AI workshop
+- [-] A4-tje uitwerken over DocProf idee (2, 5, 9 12 nov lunch bijeenkomst) ❌ 2026-12-15
+- [-] Anke vragen of regelen via bij- en nascholing + lunch ❌ 2026-12-15
+- [-] SCOPE vragen voor AI workshop ❌ 2026-12-15
 
 
 

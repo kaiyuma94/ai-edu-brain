@@ -39,8 +39,8 @@ ik overweeg mijn toets aan te passen
 ik overweeg mijn studenten verantwoord met AI om te gaan
 
 ## to-do
-- [ ] Wegwijzer voor docenten vormgeven waarin beide tools onderdeel zijn
-- [ ] ELSA aspecten van de AI scenarios (aanpassingen 3) bekijken
+- [-] Wegwijzer voor docenten vormgeven waarin beide tools onderdeel zijn ❌ 2026-12-15
+- [-] ELSA aspecten van de AI scenarios (aanpassingen 3) bekijken ❌ 2026-12-15
 
 ## ideeën 
 **Scenario's koppelen aan consult**

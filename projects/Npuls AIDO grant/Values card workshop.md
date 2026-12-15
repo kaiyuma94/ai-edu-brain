@@ -71,7 +71,7 @@ Builds on SCOPE's core values workshop (personal vs medical-context values, [[SC
 ## Materials
 - [x] NVMO slides (teacher version) → [[Kai - AI values workshop slides (NVMO version)]]
 - [ ] Student version of the slides
-- [ ] Knowledge clip on what LLMs are
+- [-] Knowledge clip on what LLMs are ❌ 2026-12-15
 - [ ] Card deck (list of values, source of the list, who owns it)
 - [ ] Facilitator script and timing
 - [ ] Previous runs: group, number of students, observations

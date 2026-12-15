@@ -46,7 +46,7 @@ Scope interventie:
 - Niveau 3: Constructive Realignment
 
 To-do Kai
-- [ ] Richtlijnen AI gebruik UMCG opvragen
+- [-] Richtlijnen AI gebruik UMCG opvragen ❌ 2026-12-15
 
 
 
