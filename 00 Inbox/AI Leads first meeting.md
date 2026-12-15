@@ -33,11 +33,15 @@ Pauline is the project lead
 Strategic assignment of CTL (centre of teaching and learning) and AI
 
 - Faculty of Science and Engineering (FSE) - Andrea: Something in place for students but not for lecturers. Assessment of AI use is unclear.
-- Spatial Sciences - Gunnar: hesitance from staff because of lack of guidelines
+- Spatial Sciences - Gunnar: hesitance from staff because of lack of guidelines. Focus on constructive alignment. It's fragmented with different AI use policy per course. 
 - Faculty of Law - Tim: Policy since August. Focus on collaboratory mastery, model fromFaculty of economics of business (FEB). First goal is focus on learning objectives. Teach students to work responsible with AI. Teacher professionalization is another goal. Need for evidence informed.
 - FEB - Zsombor: Collaboratory mastery, set up programme learning outcomes regarding AI. AI statement for students. Four sets of competencies: what ai is and how it works, good use, cognitive independence, responsible use ... 5 AI experts in faculty for implementation and coordination. Serve as liason. They get hours and student assistants. Mentions need for tech stack
 - Philosophy - Andrea: Document from board with first line "We do not use AI". They go for the strictest rule possible (with some exceptions). Board sees danger in cognitive offloading and cognitive development. Examinations in exam halls or written. However, still written assessments. Students are extremely self-aware and critical on AI.
 - University college groningen (UCG) - Ben: Safeguard thesis. Policy is starting. Needs are very diverse because of the variety of courses the UCG offers. Assessment is another priority. 
+- Religion - Maruf: A network for religion, science and technology. This faculty has a friction to let "new things" in, so a resistance against AI lives as well. At the same time, also many who use it a lot. Assessment remains a problem as there is a lot of written exam forms.
+- Arts - Mark: Writing assessment problems. A basic policy that every lecturer has to put in course guide. AI officer. Coherent guidelines in the making. Awareness of teaching staff in ongoing developments in AI. AI literacy is not a one-time course. 
+
+
 
 
 
