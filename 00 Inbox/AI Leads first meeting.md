@@ -54,10 +54,15 @@ Future-ready education: educators, programme directors and teams are supported a
 - modular professional development pathways 
 - knowledgeable skilled pool of educators
 
-AI in education = wicked problem > see pdf in inbox
+AI in education = wicked problem > see pdfs (00 Inbox/bearman-wickedsolutions-2020.pdf + 00 Inbox/The wicked problem of AI and assessment.pdf) in inbox
+The framework CTL will develop is not a policy. Framework done end of January. They have 5 principles:
+- acknowledge the complex context
+- Take away the taboo
+- Teach humans, not content
+- Design with intention > backwards design
+- No plan is perfect
 
-
-
-
+Governance
+We are positioned to move the university in a joint direction 
 
 
