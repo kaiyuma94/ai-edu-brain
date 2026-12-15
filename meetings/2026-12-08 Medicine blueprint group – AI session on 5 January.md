@@ -53,4 +53,4 @@ pauze 15 minuten
 to-do: zie hieronder.
 
 ## To-do
-- [ ] Eerste versie van de slides voor de bijeenkomst maken 📅 2026-12-16
+- [x] Eerste versie van de slides voor de bijeenkomst maken 📅 2026-12-16 ✅ 2026-12-15
