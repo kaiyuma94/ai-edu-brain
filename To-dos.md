@@ -6,6 +6,9 @@ updated: 2026-12-15
 ---
 # To-dos
 
+> [!warning] Seeing code blocks instead of lists?
+> The **Tasks** plugin is not on yet. Settings → Community plugins → Browse → search "Tasks" → Install → Enable. If Obsidian says community plugins are restricted, click *Turn on community plugins* first.
+
 > [!tip] How to add a to-do
 > - **Quick:** write it in [[To-do inbox]], or anywhere with the *Tasks: Create or edit task* command (give it a hotkey).
 > - **Where it comes up:** a checkbox in the meeting note or project hub, e.g. `- [ ] Send the draft to the programme director 📅 2026-12-19`.
