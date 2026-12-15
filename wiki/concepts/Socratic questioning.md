@@ -3,7 +3,7 @@ type: concept
 aliases: [Socratisch vragen, Socratic tutor]
 tags: [topic/tutoring]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Socratic questioning
 
@@ -20,6 +20,10 @@ A design pattern for AI tutors and a role for teachers in questioning AI-generat
 - Problematising (Socratic) vs structuring agent: more constructive engagement, no transfer difference. Source: [[Güreş et al. 2026 - Structuring versus problematizing in LLM scaffolding of diagnostic reasoning]]
 - Clinical reasoning tutors should emulate good preceptors. Source: [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]]
 - LEAP: chatbot questioning varied in practice; contingent scaffolding needed. Source: [[Kai - LEAP troubleshooting chatbots (draft article)]]
+
+### From the cognition study watch (Dec 2026)
+- Deeper follow-up questioning associated with better performance; accepting answers with worse (unverified). Source: [[Dietrich et al. 2026 - What makes learning with GenAI effective]]
+- Question chains increased monitoring and project performance (unverified). Source: [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]]
 
 ## Tensions and open questions
 

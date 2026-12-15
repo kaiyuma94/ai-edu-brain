@@ -3,7 +3,7 @@ type: concept
 aliases: ["Performance vs learning", "Comfort trap", "Prestatie-leren-dissociatie"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Performance–learning dissociation
 
@@ -33,6 +33,22 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Counterpoint: ChatGPT improves case-solution quality in a 1,053-student RCT (performance with AI, OpenAI co-authored). Source: [[Asirvatham et al. 2026 - Training novices to think, or giving them LLMs]]
 - Chatbot effects fade with longer interventions (novelty). Source: [[Wu & Yu 2024 - Do AI chatbots improve students' learning outcomes]]
 - LEAP: visible reasoning in chats partly reflects chatbot prompting, not independent ability. Source: [[Kai - LEAP troubleshooting chatbots (draft article)]]
+
+### From the cognition study watch (Dec 2026)
+- Open AI collaboration gave the best assisted writing (M = 4.02) but not the best independent writing. Source: [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
+- AI access raised unaided knowledge by 0.27 SD, persisting after one week: a positive learning effect. Source: [[Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI]]
+- Comparable retention but worse transfer after ChatGPT instruction (unverified). Source: [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]]
+- Homework +18%, time −30%, closed-book exams −20% within six months; entrance exams −18% and −24%, full penalty after ~2 years. Source: [[Strömberg, Lei & Wu 2026 - The generative AI learning penalty]]
+- Early AI access: homework +2.56 points, no detectable exam difference. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
+- AI-only learning scored below text-only on an independent test (unverified). Source: [[Dietrich et al. 2026 - What makes learning with GenAI effective]]
+- Small independent-performance gain with teacher-regulated AI (B = 0.506, p = .013; d = 0.196). Source: [[Zhang et al. 2026 - Teacher-regulated generative AI in structured group tasks]]
+- Same assisted performance, different independent outcome: the difference is in the process. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+- Independent reproduction showed reduced lexical diversity and syntactic complexity (unverified). Source: [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]]
+- GPT group higher at 3 and 6 months, but baseline imbalance and unadjusted analysis. Source: [[Ribeiro da Silva Junior et al. 2026 - PhysioExercise GPT 6-month follow-up]]
+- High-fluency explanations tripled calibration bias (10.95 vs ~2–3). Source: [[Zhang 2026 - When AI makes learning feel effortless]]
+- Better three-day topic recall (watch: 64.6% vs 45.6%). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
+- No effect on exam performance: skill does not automatically change learning. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
+- AI tutor access: grades −0.37 SD, LMS participation −0.90 SD. Source: [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]
 
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based

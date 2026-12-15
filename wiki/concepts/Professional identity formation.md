@@ -3,7 +3,7 @@ type: concept
 aliases: ["PIF", "Professionele identiteitsvorming"]
 tags: [topic/ai-values-reflection, level/medical-education]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Professional identity formation
 
@@ -17,6 +17,10 @@ AI changes what it means to be a doctor or professional, and how students use AI
 - PIF as internalising the profession's values; subjectification as critical reflection on socialisation. Source: [[SCOPE - Professional development of students (open textbook)]]
 - Reflective writing as identity formation is where coaches see AI threatening authenticity. Source: [[Maher, Byszewski & Lochnan 2026 - Whose voice is it anyway]]
 - Values card workshop on own AI use with SCOPE, framed as subjectification. Source: [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
+
+### From the cognition study watch (Dec 2026)
+- Future identities motivate present effort when salient and actionable (theory). Source: [[Oyserman 2015 - Pathways to success through identity-based motivation]]
+- Effort rises when schoolwork is seen as an investment in a future identity (theory). Source: [[Destin & Oyserman 2010 - Incentivizing education]]
 
 ## Tensions and open questions
 - PIF fits best where the professional community is clearly defined (medicine); transfer to broader programmes needs adaptation.

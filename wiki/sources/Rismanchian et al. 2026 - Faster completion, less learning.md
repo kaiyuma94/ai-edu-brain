@@ -12,7 +12,7 @@ read: abstract
 status: ingested
 tags: [topic/ai-and-learning, method/quasi-experiment]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 # Rismanchian et al. 2026 - Faster completion, less learning
 
@@ -28,3 +28,6 @@ updated: 2026-12-10
 
 ## Concepts and entities
 [[Performance–learning dissociation]] · [[Cognitive offloading]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]

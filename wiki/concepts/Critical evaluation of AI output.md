@@ -3,7 +3,7 @@ type: concept
 aliases: [Kritische beoordeling van AI-output, Critical AI literacy, AI judgement]
 tags: [topic/ai-judgement, topic/literacy]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Critical evaluation of AI output
 
@@ -33,6 +33,11 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Claim ledger exercise. Source: [[Kai - Overcoming cognitive surrender (claim ledger)]]
 - Faculty interviews: a critical attitude is the most important thing to teach. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
 - Writing workshop: compare original and AI-polished text; did the content stay the same? Source: [[Kai - AI writing workshop plan (GSMS)]]
+
+### From the cognition study watch (Dec 2026)
+- Structured users showed more monitoring and fewer unverified AI adoptions. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+- Students judging AI output outperformed AI-evaluates and no-AI on unaided transfer (d ≈ 0.35–0.36). Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
+- AI revision removed many errors but introduced new, sometimes meaning-changing ones. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

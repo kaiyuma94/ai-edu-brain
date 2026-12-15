@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve overgave]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Cognitive surrender
 
@@ -26,6 +26,9 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 - MIT committee: students fall back on AI at the first sign of struggle. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Claim ledger and source checklist as exercises against fluent AI output. Source: [[Kai - Overcoming cognitive surrender (claim ledger)]]
 - Efficiency-focused AI tools can erode reflective practice and agency; slowing down is one counter. Source: [[van der Burg et al. 2026 - Reflective AI, a slow technology approach for design education]]
+
+### From the cognition study watch (Dec 2026)
+- Benefit concentrated in students with low dependent-offloading tendency; high-tendency students re-delegated the evaluation despite instructions. Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
 
 ## Tensions and open questions
 - Old vault note "Overcoming cognitive surrender" not yet ingested.

@@ -7,6 +7,7 @@ updated: 2026-12-08
 Every wiki page, one line each. Maintained by Claude.
 
 ## Ideas
+- [[Goal-driven allocation of cognitive labour between learner and AI]]: framework, synthesis and evidence gaps from the cognition study watch (researcher-generated, seed)
 - [[Three layers of AI in learning outcomes]]: AI as content, AI changing outcomes, AI as generic skill (Kai, seed)
 
 ## Projects
@@ -22,6 +23,10 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Offloading regulation]]: which thinking to hand to AI, set by the learning goal (peripheral vs constitutive)
+- [[Metacognitive calibration]]: whether felt learning matches real learning; fluency illusions
+- [[Cognitive effort allocation]]: why people invest or avoid mental effort (theory)
+- [[Expertise reversal effect]]: help that aids novices can hinder experts
 - [[Professional identity formation]]: becoming a professional, between socialisation and subjectification (PIF)
 - [[SCOPE approach]]: SCOPE's six-step reflective model for PIF
 - [[Values-based reflection on AI use]]: which values drive an AI choice, and which it trades off
@@ -150,6 +155,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - Cognition study watch 2026-12-15]]: weekly ChatGPT literature watch on GenAI and cognition (view: bases/Cognition study watch.base)
 - [[Kai - AI values workshop slides (NVMO version)]]
 - [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
 - [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
@@ -420,6 +426,45 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]]
 - [[Wang, Ruparel et al. 2025 - An AI tutor for clinical reasoning]]
 - [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
+- [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
+- [[Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI]] (working paper)
+- [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]] (unverified)
+- [[Strömberg, Lei & Wu 2026 - The generative AI learning penalty]] (working paper)
+- [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]] (preprint)
+- [[Dietrich et al. 2026 - What makes learning with GenAI effective]] (unverified)
+- [[Zhang et al. 2026 - Teacher-regulated generative AI in structured group tasks]]
+- [[Trattner et al. 2026 - Deciding before AI advice]] (preprint)
+- [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+- [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]] (unverified)
+- [[Ribeiro da Silva Junior et al. 2026 - PhysioExercise GPT 6-month follow-up]]
+- [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
+- [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
+- [[Zhang 2026 - When AI makes learning feel effortless]]
+- [[Xing et al. 2026 - Source transparency and accuracy warnings]] (unverified)
+- [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
+- [[Huang et al. 2026 - From answer machine to collaborative partner]] (unverified)
+- [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]] (preprint)
+- [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]] (unverified)
+- [[Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring]] (unverified)
+- [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]] (unverified)
+- [[Liu et al. 2026 - GenAI-assisted design problem exploration]] (unverified)
+- [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
+- [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]] (preprint)
+- [[Yusuf et al. 2026 - When GenAI helps and when it hurts]] (unverified)
+- [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]] (unverified)
+- [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]] (unverified)
+- [[Wang et al. 2026 - iLN, a DeepSeek-based platform for teaching lupus nephritis]] (unverified)
+- [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]] (working paper)
+- [[Song et al. 2026 - GenAI-supported creative design and fNIRS]] (unverified)
+- [[Rao, Wu & Cai 2026 - A funny companion]]
+- [[Nakamura 2026 - Augmentation or erosion]] (unverified, theory)
+- [[Shenhav, Botvinick & Cohen 2013 - The expected value of control]] (theory)
+- [[Kool et al. 2010 - Decision making and the avoidance of cognitive demand]] (theory)
+- [[Eccles & Wigfield 2020 - Situated expectancy-value theory]] (theory)
+- [[Steel & König 2006 - Integrating theories of motivation]] (theory)
+- [[Oyserman 2015 - Pathways to success through identity-based motivation]] (theory)
+- [[Destin & Oyserman 2010 - Incentivizing education]] (theory)
+- [[Ariel, Dunlosky & Bailey 2009 - Agenda-based regulation of study-time allocation]] (theory)
 ### Articles and talks
 - [[SCOPE - Professional development of students (open textbook)]] (open textbook, ch. 1)
 - [[Powell 2026 - Values-led GenAI toolkit for design education]] (blog)

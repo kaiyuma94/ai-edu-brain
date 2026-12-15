@@ -3,7 +3,7 @@ type: concept
 aliases: [Productieve worsteling]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Productive struggle
 
@@ -22,6 +22,11 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 - AI as 'answer oracle' bypasses desirable difficulties (retrieval, generation). Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
 - 'Friction-induced AI': designed engagement before AI code is revealed (preprint). Source: [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
 - Effective cognitive forcing designs are the least liked. Source: [[Buçinca, Malaya & Gajos 2021 - To trust or to think]]
+
+### From the cognition study watch (Dec 2026)
+- An attempt-first feedback tool was not negatively associated with exams; authors advise against chatbot-style tutoring. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
+- A null result for 'think first' friction on transfer, at least with brief practice. Source: [[Trattner et al. 2026 - Deciding before AI advice]]
+- Lower perceived helpfulness and higher load: subjective ease understates value. Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

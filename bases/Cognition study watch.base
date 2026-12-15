@@ -1,0 +1,53 @@
+filters:
+  and:
+    - type == "source"
+    - '!found_via.isEmpty()'
+properties:
+  note.design:
+    displayName: Design
+  note.sample:
+    displayName: Sample
+  note.publication_status:
+    displayName: Publication status
+  note.verified:
+    displayName: Verified
+  note.evidence:
+    displayName: Evidence
+  note.found_via:
+    displayName: Found via
+views:
+  - type: table
+    name: Empirical evidence
+    filters:
+      and:
+        - evidence != "theory"
+    order:
+      - file.name
+      - year
+      - design
+      - sample
+      - publication_status
+      - verified
+      - found_via
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Theory
+    filters:
+      and:
+        - evidence == "theory"
+    order:
+      - file.name
+      - year
+      - verified
+  - type: table
+    name: Still to verify
+    filters:
+      and:
+        - verified == false
+    order:
+      - file.name
+      - venue
+      - doi
+      - found_via

@@ -12,7 +12,7 @@ read: abstract
 status: ingested
 tags: [topic/ai-and-learning, method/experimental]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 # Kosmyna et al. 2025 - Your brain on ChatGPT
 
@@ -29,3 +29,6 @@ updated: 2026-12-10
 
 ## Concepts and entities
 [[Cognitive offloading]] · [[Performance–learning dissociation]] · [[Writing as a process]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]. Watch caveat: small sample (18 in crossover), exploratory EEG; does not show brain damage or lasting decline

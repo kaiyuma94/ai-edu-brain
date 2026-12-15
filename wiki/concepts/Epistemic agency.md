@@ -3,7 +3,7 @@ type: concept
 aliases: [Epistemische autonomie]
 tags: [topic/literacy, topic/ethics]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Epistemic agency
 
@@ -31,6 +31,10 @@ It is the student-level form of subjectification and the direct counter to cogni
 - AI cannot testify, so it cannot be an epistemic authority. Source: [[Sparrow & Flenady 2025 - Bullshit universities]]
 - Epistemic opacity weakens accountability. Source: [[Hummel 2025 - Higher education under generative AI]]
 - Students want teachers, not AI, to guide moral judgement in values reflection. Source: [[Ortí Martínez & Puerto Martínez 2026 - AI and training in values in higher education]]
+
+### From the cognition study watch (Dec 2026)
+- Own-judgement-first raised perceived ownership but not delayed independent accuracy (OR = 0.791, 95% CI 0.624–1.002, p = .052). Source: [[Trattner et al. 2026 - Deciding before AI advice]]
+- Scaffolds shifted prompting from completion requests to critique and comparison. Source: [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
 
 ## Tensions and open questions
 - How to assess it?

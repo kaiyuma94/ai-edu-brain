@@ -3,7 +3,7 @@ type: concept
 aliases: ["Cognitive forcing", "Designed friction", "Friction-induced AI"]
 tags: [topic/ai-judgement, topic/theory]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Cognitive forcing functions
 
@@ -19,6 +19,12 @@ A concrete instructional and tool-design lever against [[Automation bias]], [[Co
 - Metacognitive support built into GenAI as a design direction. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
 - Metacognitive prompts during AI search broaden exploration and evaluation (preprint). Source: [[Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts]]
 - Metacognitive prompting in AI-assisted writing lowers anxiety and raises self-efficacy (RCT). Source: [[Xu & Jiang 2026 - Metacognitive prompting, learning anxiety and self-efficacy]]
+
+### From the cognition study watch (Dec 2026)
+- An attempt-first feedback tool was not negatively associated with exams; authors advise against chatbot-style tutoring. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
+- Own-judgement-first raised perceived ownership but not delayed independent accuracy (OR = 0.791, 95% CI 0.624–1.002, p = .052). Source: [[Trattner et al. 2026 - Deciding before AI advice]]
+- A short no-AI retrieval attempt reduced positive calibration bias. Source: [[Zhang 2026 - When AI makes learning feel effortless]]
+- Scaffolds improved essay quality (watch: g = 0.29) and short-lag transfer after removal (g = 0.21). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 
 ## Tensions and open questions
 - Students dislike friction: risk that they route around it with unrestricted tools

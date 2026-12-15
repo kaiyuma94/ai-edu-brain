@@ -1,0 +1,34 @@
+---
+type: concept
+aliases: ["Regulating cognitive offloading", "Peripheral vs constitutive offloading", "Augmentation vs automation"]
+tags: [topic/ai-and-learning, topic/theory]
+created: 2026-12-15
+updated: 2026-12-15
+---
+# Offloading regulation
+
+**Definition.** Deciding, per task and per learning goal, which cognitive operations may be handed to AI and which the learner must do personally. Offloading *peripheral* work (language barriers, formatting, extraneous load) can help learning; offloading the operations that *constitute* the learning goal (generating ideas, reasoning, evaluating) removes the practice that builds competence. Term used by Nakamura (2026, unverified).
+
+## Why it matters for AI in education
+Turns the 'support vs outsourcing' line in the faculty vision into something teachable and designable: tasks, tools and assessments can bound what is offloaded (bounded AI, attempt-first tools, structured packages), and students can learn to judge it themselves. The watch evidence suggests instructions alone are not enough: students with a dependent offloading tendency re-delegate even when told to evaluate.
+
+## Evidence
+- Beneficial vs detrimental offloading (extraneous vs intrinsic work). Source: [[Lodge & Loble 2026 - AI, cognitive offloading and implications for education]]
+- What must remain internal is set by the learning objective. Source: [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
+- Bounded AI + reflection beat open AI on the week-8 no-AI task: quality +0.27, higher-order thinking +0.35, argument depth +0.42, revision +0.39 (wild-cluster p .050–.063). Source: [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
+- Augmentation users (explanations) gained on delayed essays; automation users' quality gains vanished without AI. Source: [[Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI]]
+- Delayed AI-free transfer: structured +6.63 (95% CI 4.36–8.89) vs unstructured AI, +4.96 (3.32–6.60) vs conventional. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+- Benefit concentrated in students with low dependent-offloading tendency; high-tendency students re-delegated the evaluation despite instructions. Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
+- Higher team product scores with scaffolded AI. Source: [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
+- Argues for adaptive scaffolding that fades (unverified). Source: [[Yusuf et al. 2026 - When GenAI helps and when it hurts]]
+- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains (unverified). Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
+- Scaffolded AI in PBL improved application and case reasoning (unverified). Source: [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]]
+- Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
+- Components: partition discernment, calibrated monitoring, disciplinary verification, re-internalisation (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
+
+## Tensions and open questions
+- Most evidence is from bundled interventions (structure + reflection + verification); which component does the work is unknown
+- Does teaching offloading regulation change voluntary use outside class? (open gap in the watch)
+
+## Related
+[[Cognitive offloading]] · [[Outsourcing intellectual work]] · [[Cognitive surrender]] · [[Productive struggle]] · [[Cognitive effort allocation]] · [[Expertise reversal effect]] · [[Performance–learning dissociation]]

@@ -3,7 +3,7 @@ type: concept
 aliases: ["Metacognitive offloading", "Metacognitieve luiheid"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Metacognitive laziness
 
@@ -21,6 +21,9 @@ Self-regulation is what lets students judge whether they have understood somethi
 - Offloading evaluation lowers self-regulation and may lower autonomy. Source: [[Yan et al. 2025 - Distinguishing performance gains from learning when using generative AI]]
 - GenAI places high metacognitive demands; support can be built into tools. Source: [[Tankelevitch et al. 2024 - The metacognitive demands and opportunities of generative AI]]
 - Lead-and-Reveal improves calibration of perceived vs actual skill (preprint). Source: [[Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code]]
+
+### From the cognition study watch (Dec 2026)
+- High AI assistance increased metacognitive disengagement (d = 0.67), partly via offloading. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
 
 ## Tensions and open questions
 - Can AI also scaffold metacognition instead of replacing it?

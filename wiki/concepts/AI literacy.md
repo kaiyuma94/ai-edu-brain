@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-geletterdheid, Applied AI literacy]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # AI literacy
 
@@ -39,6 +39,11 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Teachers and learners need competences to understand LLM limits and use them critically. Source: [[Kasneci et al. 2023 - ChatGPT for good]]
 - Three dimensions for health sciences: GenAI as general-purpose tool, predictive clinical AI, educator AI literacy; not a checkbox competency (draft). Source: [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
 - AI literacy, prompt engineering and critical thinking as the three key student competences. Source: [[Walter 2024 - AI literacy, prompt engineering and critical thinking]]
+
+### From the cognition study watch (Dec 2026)
+- Complexity strengthens, AI literacy weakens the negative path. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
+- Brief structured AI training improved error correction (d = 0.81) (unverified). Source: [[Huang et al. 2026 - From answer machine to collaborative partner]]
+- Instruction improved prompting skill durably, scaling with ICAP engagement level. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
 
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.

@@ -12,7 +12,7 @@ read: abstract
 status: ingested
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-15
 ---
 # Risko & Gilbert 2016 - Cognitive offloading
 
@@ -29,3 +29,6 @@ updated: 2026-12-09
 
 ## Concepts and entities
 [[Cognitive offloading]] · [[Outsourcing intellectual work]] · [[Cognitive surrender]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]

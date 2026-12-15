@@ -3,7 +3,7 @@ type: concept
 aliases: [SRL, Zelfregulerend leren]
 tags: [topic/feedback]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Self-regulated learning
 
@@ -22,6 +22,15 @@ Working well with AI needs self-regulation: deciding when to use it, checking ou
 - Timing and frequency of GenAI use within the SRL cycle distinguish learners (preprint). Source: [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]]
 - Strong self-regulators gain about three times as much from GenAI. Source: [[Zhao et al. 2025 - Does generative AI improve students' higher-order thinking]]
 - Reflective AI use linked to better critical thinking over a semester. Source: [[Melanou, Beege & Kimmig 2026 - Generative AI and learning dynamics in higher education]]
+
+### From the cognition study watch (Dec 2026)
+- Offloading at the idea and reasoning 'layer' mediated lower independent higher-order thinking (indirect −0.34, 95% CI −0.48 to −0.21); self-regulated writing weakened but did not remove this. Source: [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
+- Structured users showed more monitoring and fewer unverified AI adoptions. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+- Brief structured AI training improved error correction (d = 0.81) (unverified). Source: [[Huang et al. 2026 - From answer machine to collaborative partner]]
+- Scaffolds improved essay quality (watch: g = 0.29) and short-lag transfer after removal (g = 0.21). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
+- Question chains increased monitoring and project performance (unverified). Source: [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]]
+- Sustained monitoring associated with substantive conversational engagement (OR = 5.78, p = .001) (unverified). Source: [[Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring]]
+- Study effort follows goal-based agendas (theory). Source: [[Ariel, Dunlosky & Bailey 2009 - Agenda-based regulation of study-time allocation]]
 
 ## Tensions and open questions
 - Strongly linked to part 3 of this topic (assessing AI judgement / evaluative judgement).

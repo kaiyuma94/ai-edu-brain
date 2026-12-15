@@ -3,7 +3,7 @@ type: concept
 aliases: [Automatiseringsbias, Over-reliance on AI, Automation complacency]
 tags: [topic/ai-judgement, level/medical-education]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Automation bias
 
@@ -25,6 +25,11 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - Pre-clerkship medical students are swayed by AI in both directions. Source: [[Hayden et al. 2026 - Diagnostic reasoning with and without AI]]
 - GP trainees detect AI hallucinations at near-chance level. Source: [[Zhou et al. 2025 - GP trainees' proficiency in distinguishing AI-generated hallucinations]]
 - Misleading AI explanations lower novices' diagnostic accuracy; confidence does not flag it (RCT; read via blog). Source: [[Teng et al. 2026 - Impact of AI misinformation on diagnostic accuracy in novice medical students]]
+
+### From the cognition study watch (Dec 2026)
+- Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (unverified). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
+- Mostly acceptance of AI suggestions; reliance postures mostly 'high' in reflections. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
+- Perceived AI trustworthiness linked to easier semantic integration of AI language. Source: [[Rao, Wu & Cai 2026 - A funny companion]]
 
 ## Tensions and open questions
 - Can it be assessed directly, e.g. with planted AI errors in cases?

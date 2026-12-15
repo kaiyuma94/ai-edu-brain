@@ -12,7 +12,7 @@ read: abstract
 status: ingested
 tags: [topic/ai-and-learning, method/rct]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 # Bastani et al. 2025 - Generative AI without guardrails can harm learning
 
@@ -28,3 +28,6 @@ updated: 2026-12-10
 
 ## Concepts and entities
 [[Performance–learning dissociation]] · [[Metacognitive laziness]] · [[AI pedagogy]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]

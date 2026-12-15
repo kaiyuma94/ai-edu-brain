@@ -272,3 +272,12 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Moved to archive/ (status done): Import plan - old vault (import finished), Reading list - curriculum redesign and two-lane (all ingested)
 - Removed empty daily note 2026-12-09.md (0 bytes)
 - Inbox now empty
+
+## 2026-12-15 ingest | cognition study watch (Kai's weekly ChatGPT workflow)
+- Original kept in raw/my-archive/Cognition study watch/2026-12-15; summary page [[Kai - Cognition study watch 2026-12-15]]
+- 39 new sources (31 empirical, 8 theory tagged `topic/theory`, `evidence: theory`); 7 already in vault, merged with a "Found via" note (Bastani, Barcaui, Bassner, Rismanchian, Ren, Kosmyna, Risko & Gilbert). One candidate (tmb0000249) not imported: no record found
+- Metadata checked against publisher pages, arXiv, IZA, CEPR/RePEc, EdWorkingPapers and PubMed. 15 sources could not be checked (Springer, Nature, Elsevier, Wiley unreachable): `verified: false` with a warning callout. Corrections listed on the summary page
+- New frontmatter on these sources: `doi`, `publication_status`, `evidence` (empirical/theory), `design`, `sample`, `verified`, `found_via`; view in bases/Cognition study watch.base
+- New concepts: [[Offloading regulation]], [[Metacognitive calibration]], [[Cognitive effort allocation]], [[Expertise reversal effect]]
+- Evidence added to 23 existing concepts under "From the cognition study watch (Dec 2026)"
+- Watch sections 7–9 (synthesis, framework, gaps) filed as idea [[Goal-driven allocation of cognitive labour between learner and AI]] (researcher-generated, Kai to confirm)

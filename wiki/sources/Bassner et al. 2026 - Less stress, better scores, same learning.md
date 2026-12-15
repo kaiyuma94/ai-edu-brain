@@ -12,7 +12,7 @@ read: page
 status: ingested
 tags: [topic/ai-and-learning, method/experimental]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-15
 ---
 # Bassner et al. 2026 - Less stress, better scores, same learning
 
@@ -29,3 +29,6 @@ updated: 2026-12-10
 
 ## Concepts and entities
 [[Performance–learning dissociation]] · [[Cognitive offloading]] · [[Human-AI collaboration patterns]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]. Watch adds: germane cognitive load was reduced

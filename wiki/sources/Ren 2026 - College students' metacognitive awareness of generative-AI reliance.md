@@ -1,7 +1,7 @@
 ---
 type: source
 title: "College students' metacognitive awareness of generative-AI reliance: an experimental study of decision confidence and attribution bias"
-authors: ["Ren"]
+authors: ["Shaowei Ren"]
 year: 2026
 kind: paper
 language: en
@@ -12,7 +12,7 @@ read: abstract
 status: ingested
 tags: [topic/ai-judgement, method/rct]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Ren 2026 - College students' metacognitive awareness of generative-AI reliance
 
@@ -28,3 +28,6 @@ updated: 2026-12-11
 
 ## Concepts and entities
 [[Cognitive forcing functions]] · [[Reflective practice]] · [[Automation bias]] · [[Cognitive surrender]]
+
+## Found via
+- Also listed in [[Kai - Cognition study watch 2026-12-15]]. Author: Shaowei Ren; published 15 Sep 2026 (checked on publisher page 2026-12-15)

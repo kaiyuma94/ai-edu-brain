@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Cognitive offloading
 
@@ -26,6 +26,16 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Over-reliance on AI dialogue systems linked to weaker critical and analytical thinking (review, mostly pre-ChatGPT). Source: [[Zhai, Wibowo & Li 2024 - Over-reliance on AI dialogue systems and students' cognitive abilities]]
 - Most GenAI use in a tutor is information acquisition, not transformation (preprint). Source: [[Gao et al. 2026 - Self-regulated learning sequences in a GenAI tutoring system]]
 - What must remain internal: knowledge, capability, control, set by the learning objective. Source: [[Li 2026 - Beyond cognitive offloading: what must remain internal]]
+
+### From the cognition study watch (Dec 2026)
+- Offloading at the idea and reasoning 'layer' mediated lower independent higher-order thinking (indirect −0.34, 95% CI −0.48 to −0.21); self-regulated writing weakened but did not remove this. Source: [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
+- Proposed mechanism: less time drafting, more time reading and searching, more enjoyment. Source: [[Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI]]
+- Losses concentrated among students whose completion times suggest outsourcing; users who kept normal completion times lost little. Source: [[Strömberg, Lei & Wu 2026 - The generative AI learning penalty]]
+- +100 chatbot messages ≈ −3.02 exam points; lower self-efficacy predicted more chatbot use. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
+- High AI assistance increased metacognitive disengagement (d = 0.67), partly via offloading. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
+- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains (unverified). Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
+- Mixed: some creative gains, shallower design thinking in one condition (unverified). Source: [[Song et al. 2026 - GenAI-supported creative design and fNIRS]]
+- Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])
