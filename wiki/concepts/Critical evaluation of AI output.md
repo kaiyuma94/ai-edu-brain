@@ -38,8 +38,8 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Structured users showed more monitoring and fewer unverified AI adoptions. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
 - Students judging AI output outperformed AI-evaluates and no-AI on unaided transfer (d ≈ 0.35–0.36). Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
 - AI revision removed many errors but introduced new, sometimes meaning-changing ones. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
-
 - Baseline for all Dutch umc staff: judge AI results critically (input quality, errors and bias, own responsibility). Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]]
+
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use
 
