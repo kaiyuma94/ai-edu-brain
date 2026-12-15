@@ -13,7 +13,7 @@ updated: 2026-12-15
 > - **Quick:** write it in [[To-do inbox]], or anywhere with the *Tasks: Create or edit task* command (give it a hotkey).
 > - **Where it comes up:** a checkbox in the meeting note or project hub, e.g. `- [ ] Send the draft to the programme director 📅 2026-12-19`.
 > - **Today** = a deadline (📅 due) that has arrived, a day you planned it for (⏳ scheduled), or tagged `#quick` (little work, just do it).
-> - **Later** = everything else, grouped by the note's `project`.
+> - **Later** = everything else, grouped by folder: each project folder on its own, meeting to-dos under `meetings/` (the meeting name shows next to each).
 > - Tick items off right here; the checkbox in the original note is ticked too.
 
 ## Today
@@ -24,7 +24,7 @@ not done
 path does not include raw/
 path does not include templates/
 path does not include archive/
-filter by function String(task.file.property('todos')) !== 'false'
+path does not include Constructive realignment
 sort by due
 ```
 
@@ -39,7 +39,7 @@ tags do not include #quick
 path does not include raw/
 path does not include templates/
 path does not include archive/
-filter by function String(task.file.property('todos')) !== 'false'
+path does not include Constructive realignment
 sort by due
 ```
 
@@ -53,8 +53,8 @@ tags do not include #quick
 path does not include raw/
 path does not include templates/
 path does not include archive/
-filter by function String(task.file.property('todos')) !== 'false'
-group by function task.file.property('type') === 'project' ? '[[' + task.file.filenameWithoutExtension + ']]' : (task.file.property('project') ?? 'Other')
+path does not include Constructive realignment
+group by folder
 sort by due
 ```
 
@@ -65,6 +65,6 @@ done after 7 days ago
 path does not include raw/
 path does not include templates/
 path does not include archive/
-filter by function String(task.file.property('todos')) !== 'false'
+path does not include Constructive realignment
 sort by done reverse
 ```

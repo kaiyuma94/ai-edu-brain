@@ -50,10 +50,11 @@ Kai's to-dos use the **Tasks** community plugin. The overview is `To-dos.md` (va
   - `📅 YYYY-MM-DD` = hard deadline (due). Use only when there is a real deadline; never invent one.
   - `⏳ YYYY-MM-DD` = the day Kai plans to do it (scheduled).
   - `#quick` = little work, do it soon (minutes, not hours).
-- **Categories on the overview:** *Today* = due or scheduled today or earlier, or `#quick`. *This week* = due in the next 7 days. *Later* = the rest, grouped by the note's `project` property (project hubs group under themselves; notes without a project go under *Other*). So a to-do lands in the right project only if its note has `project` in its frontmatter.
+- **Categories on the overview:** *Today* = due or scheduled today or earlier, or `#quick`. *This week* = due in the next 7 days. *Later* = the rest, grouped by folder (each `projects/<name>/` folder, `meetings/`, `00 Inbox/` and so on).
 - **Only Kai's own actions.** Actions assigned to colleagues stay as text in the meeting note, not checkboxes. Colleagues' input is not turned into to-dos (Kai, 2026-12-15). Use roles, not names, in to-dos Claude writes.
 - **Claude never ticks a to-do off or deletes one** without Kai saying it is done. When processing the inbox, Claude adds a checkbox for each action of Kai's it finds, and moves project to-dos from the To-do inbox into the right meeting note or hub.
-- `raw/`, `templates/` and `archive/` are excluded from the overview. A note whose checkboxes are content, not to-dos (e.g. a checklist for teachers inside a draft), gets `todos: false` in its frontmatter and is excluded too.
+- `raw/`, `templates/` and `archive/` are excluded from the overview. A note whose checkboxes are content, not to-dos (e.g. a checklist for teachers inside a draft), is excluded with a `path does not include <note name>` line in every query of `To-dos.md`.
+- **No JavaScript in queries.** Tasks 8+ disables `filter/sort/group by function` by default (Kai, 2026-12-15). Use only plain filters, `group by folder`/`filename`, and `sort by`.
 
 ## Operations
 
