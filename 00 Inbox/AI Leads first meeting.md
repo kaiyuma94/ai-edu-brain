@@ -30,7 +30,7 @@ Meeting notes will be made. Below my personal notes.
 Senka is the academic lead
 Pauline is the project lead
 
-Strategic assignment of CTL (centre of teaching and learning) and AI
+Strategic assignment of CTL (centre for teaching and learning) and AI
 
 - Faculty of Science and Engineering (FSE) - Andrea: Something in place for students but not for lecturers. Assessment of AI use is unclear.
 - Spatial Sciences - Gunnar: hesitance from staff because of lack of guidelines. Focus on constructive alignment. It's fragmented with different AI use policy per course. 
@@ -41,10 +41,20 @@ Strategic assignment of CTL (centre of teaching and learning) and AI
 - Religion - Maruf: A network for religion, science and technology. This faculty has a friction to let "new things" in, so a resistance against AI lives as well. At the same time, also many who use it a lot. Assessment remains a problem as there is a lot of written exam forms.
 - Arts - Mark: Writing assessment problems. A basic policy that every lecturer has to put in course guide. AI officer. Coherent guidelines in the making. Awareness of teaching staff in ongoing developments in AI. AI literacy is not a one-time course. 
 
+To do: fill in map https://docs.google.com/document/d/1wdHsNbUEFLj-SgbnDo8OU_oL_pCWLlup7CV8B0H6F7A/edit?pli=1&tab=t.0
 
+In this project, we try to create a common strategy but also act as rapid response unit when things change.
 
+CTL: Project team consists of Jellina, Tracy, Tom, Wytze and Pauline
 
+Future-ready education: educators, programme directors and teams are supported and equipped to lead curriculum assessment (re)design, based on constructive alignment. 
 
+3 goals: 
+- Create an education framework providing instruments
+- modular professional development pathways 
+- knowledgeable skilled pool of educators
+
+AI in education = wicked problem > see pdf in inbox
 
 
 
