@@ -297,3 +297,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Scheme documented in CLAUDE.md (*To-dos*): checkbox where the to-do arises, 📅 deadline, ⏳ planned day, `#quick` for small things
 - Converted: priorities map for the UG AI Education Leads network, as a checkbox in [[2026-12-15 UG AI Education Leads network – first meeting]] (#quick, no deadline known)
 - Existing open checkboxes (meetings Aug–Nov, STQ hub, survey-paper plan) left as they are; they now show on the overview for Kai to tick off or keep
+
+## 2026-12-15 inbox | COC training afternoon note + To-do inbox
+- Meeting: [[2026-12-15 COC training afternoon – AI in healthcare (4 June)]] (nl; original in raw/my-archive/Inbox 2026-12-15/), linked to the three workshop pages of [[Npuls AIDO grant]]
+- To-dos: Kai's COC to-do moved from the To-do inbox into the meeting note; one new to-do added from the note (put workshop ideas and comments in the Teams environment). Organiser's actions kept as text
+- Inbox now holds only the permanent To-do inbox
