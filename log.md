@@ -286,7 +286,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Originals kept in raw/my-archive/Inbox 2026-12-15/
 - Meetings: [[2026-12-15 UG AI Education Leads network – first meeting]] (summary page [[Kai - UG AI Education Leads network (Dec 2026)]]), [[2026-12-14 UMCG AI governance – education in the cross-cutting line]] (nl), [[2026-12 DocProf – online environment for workshops]] (nl, fragment, undated: date estimated)
 - Draft: [[Executive bootcamp GenAI workshop – clinician input (Dec 2026)]] in projects/exquAIro/drafts (nl; Google AI-overview citation links stripped from the working copy, not checked)
-- Idea extracted: [[Consult preparation with and without an LLM]] (Kai to confirm)
+- Idea "Consult preparation with and without an LLM" extracted, then removed at Kai's request (colleague input for later, stays in the draft only)
 - Papers from the AI Leads meeting, read in full: [[Corbin et al. 2025 - The wicked problem of AI and assessment]] (image-only PDF, OCR), [[Corbin et al. 2026 - Wicked solutions]] (book chapter; repository date 2020 is wrong)
 - New concept [[Wicked problems]]; new entity [[UG Centre for Teaching and Learning]]
 - Evidence added to Institutional GenAI policies, AI detection tools, Structural vs discursive assessment change, Interactive oral assessment, Teacher professional development for AI, Assessment validity and AI; hub [[Faculty AI in education]] and entity University of Groningen linked

@@ -15,7 +15,7 @@ updated: 2026-12-15
 > [!summary] English summary
 > Kai and a co-trainer design a workshop on GenAI and LLMs for the [[exquAIro]] executive bootcamp and the 1 April workshop (brief in an email of 13 December). A clinician colleague sketched the outpatient care pathway now vs with AI support:
 > 1. **Triage of referrals**: AI proposes accept/reject, urgency and extra tests; doctor approves (estimated 5–10 min per referral, about 50% saved).
-> 2. **Consult preparation**: LLM summarises the record, what changed since the last contact, and points for the consult (10–15 min, about 50% saved). Workshop format: prepare a consult from a (simulated) EPIC record with and without an LLM → idea [[Consult preparation with and without an LLM]].
+> 2. **Consult preparation**: LLM summarises the record, what changed since the last contact, and points for the consult (10–15 min, about 50% saved). Workshop format: prepare a consult from a (simulated) EPIC record with and without an LLM (kept as input for later; no action point).
 > 3. **Consult**: ambient listening writes the note; AI suggests differential diagnosis and tests.
 > 4. **Treatment plan**: decision support (generics, expensive drugs, guideline citations, interaction checks).
 > 5. **Shared decision-making summary** and app instructions for the patient.
