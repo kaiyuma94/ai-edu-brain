@@ -16,6 +16,8 @@ updated: 2026-12-15
 > [!summary] English summary
 > Kai, as AI coordinator, will lead a 3-hour morning on AI and education for the blueprint group revising the medicine bachelor (G2035) on 5 January 2027. Plan: background (no decisions yet, a first exploration); learning outcomes in three groups ("what should a bachelor student be able to do with AI by the end of year 3?", using the national UMC guidelines and the [[AI-GO framework]]; the gamechanger follows up on 26 January); learning activities and assessment per learning unit cluster (academic and communication skills, clinical reasoning: opportunities for the outcomes vs problems AI creates); tooling (post-its on what an AI tool should do); plenary wrap-up.
 >
+> Slides (first version): [[Blueprint group AI session slides (Jan 2027)]]
+>
 > Related: [[Revising learning outcomes for AI]], [[AI conditions in learning outcomes]], [[Constructive alignment]], [[Assessment validity and AI]], idea [[Three layers of AI in learning outcomes]].
 
 

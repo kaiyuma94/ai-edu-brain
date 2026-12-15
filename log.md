@@ -306,3 +306,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 ## 2026-12-15 inbox | blueprint group note + To-do inbox
 - Meeting: [[2026-12-08 Medicine blueprint group – AI session on 5 January]] (nl; G2035 bachelor revision session led by Kai), with Kai's to-do (slides due 16 Dec)
 - To-do inbox: "Examencommissie mailen" moved to [[Practical AI guidelines]] (kept "januari" as text: no date given); "Mail naar opleidingsdirecteuren over AI-aanspreekpunt" moved to [[Faculty AI in education]] with due 2026-12-17 ("voor donderdag"). Kai's priority markers kept
+
+## 2026-12-15 output | blueprint group slides (Kai's request)
+- First version of the slides for the 5 January session: [[Blueprint group AI session slides (Jan 2027)]] (pptx in UMCG template, 21 slides, Dutch), linked from [[2026-12-08 Medicine blueprint group – AI session on 5 January]]
+- Placeholders left for Kai: own faculty figures, UMCNL guideline on critical AI use (not in vault yet), learning units per cluster
+- Slide to-do in the meeting note left open for Kai to tick off
