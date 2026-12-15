@@ -39,7 +39,21 @@ Kai's notes are messy by nature (Dutch and English, some undated, some abandoned
 
 **Views:** `bases/My notes.base` (all notes, meetings, fragments, undated, drafts, ideas, and a *By project* view embedded in each project hub).
 
-**Inbox process.** Kai drops anything messy in `00 Inbox/` (any language, no frontmatter needed). On "process the inbox", Claude: (1) classifies each note as meeting, idea, draft or fragment; (2) moves it to the right folder with the frontmatter above, splitting multi-meeting files and extracting ideas; (3) links it to its project hub and relevant concepts; (4) if it carries knowledge for the wiki, updates or creates the `wiki/sources/Kai - …` summary; (5) logs it in `log.md` and empties the inbox. Claude asks before deleting anything.
+**Inbox process.** Kai drops anything messy in `00 Inbox/` (any language, no frontmatter needed). On "process the inbox", Claude: (1) classifies each note as meeting, idea, draft or fragment; (2) moves it to the right folder with the frontmatter above, splitting multi-meeting files and extracting ideas; (3) links it to its project hub and relevant concepts; (4) if it carries knowledge for the wiki, updates or creates the `wiki/sources/Kai - …` summary; (5) logs it in `log.md` and empties the inbox. Claude asks before deleting anything. `00 Inbox/To-do inbox.md` is permanent and is never emptied: see *To-dos* below.
+
+## To-dos (agreed 2026-12-15)
+
+Kai's to-dos use the **Tasks** community plugin. The overview is `To-dos.md` (vault root); quick capture is `00 Inbox/To-do inbox.md`.
+
+- **Where a to-do lives:** as a checkbox in the note where it comes up (meeting note, project hub, draft), under a `## To-do` heading at the end. Never copy a to-do into a second note: the overview collects them.
+- **Syntax:** `- [ ] Verb-first description 📅 2026-12-19`. Keep it one line, in the note's language.
+  - `📅 YYYY-MM-DD` = hard deadline (due). Use only when there is a real deadline; never invent one.
+  - `⏳ YYYY-MM-DD` = the day Kai plans to do it (scheduled).
+  - `#quick` = little work, do it soon (minutes, not hours).
+- **Categories on the overview:** *Today* = due or scheduled today or earlier, or `#quick`. *This week* = due in the next 7 days. *Later* = the rest, grouped by the note's `project` property (project hubs group under themselves; notes without a project go under *Other*). So a to-do lands in the right project only if its note has `project` in its frontmatter.
+- **Only Kai's own actions.** Actions assigned to colleagues stay as text in the meeting note, not checkboxes. Colleagues' input is not turned into to-dos (Kai, 2026-12-15). Use roles, not names, in to-dos Claude writes.
+- **Claude never ticks a to-do off or deletes one** without Kai saying it is done. When processing the inbox, Claude adds a checkbox for each action of Kai's it finds, and moves project to-dos from the To-do inbox into the right meeting note or hub.
+- `raw/`, `templates/` and `archive/` are excluded from the overview. A note whose checkboxes are content, not to-dos (e.g. a checklist for teachers inside a draft), gets `todos: false` in its frontmatter and is excluded too.
 
 ## Operations
 
@@ -64,6 +78,6 @@ Report, then fix only with Kai's OK: orphan pages, broken links, concepts mentio
 - **Links**: `[[wikilinks]]` for every mention of something with a page. Links carry the structure, not folders or tags.
 - **Every claim in `wiki/` links a source page.** Opinions go in `ideas/`.
 - **Frontmatter**: every note has `type`, `created`, `updated`. See templates for the rest.
-- **Tags** (faceted, few): `topic/literacy`, `topic/assessment`, `topic/tutoring`, `topic/feedback`, `topic/policy`, `topic/curriculum-design`, `topic/professional-development`, `topic/ethics`, `topic/agents`, `topic/ai-and-learning`, `topic/ai-values-reflection` (students reflecting on the values behind their own AI use), `level/medical-education`, `level/higher-ed`, `level/k12`, `method/rct`, `method/qualitative`, `method/review`, `method/design-based`. Add a new tag only if no existing one fits, and list it here.
+- **Tags** (faceted, few): `topic/literacy`, `topic/assessment`, `topic/tutoring`, `topic/feedback`, `topic/policy`, `topic/curriculum-design`, `topic/professional-development`, `topic/ethics`, `topic/agents`, `topic/ai-and-learning`, `topic/ai-values-reflection` (students reflecting on the values behind their own AI use), `level/medical-education`, `level/higher-ed`, `level/k12`, `method/rct`, `method/qualitative`, `method/review`, `method/design-based`, and `#quick` on to-dos only (see *To-dos*). Add a new tag only if no existing one fits, and list it here.
 - **Privacy**: meeting notes name colleagues. Entity pages for people hold roles and shared work only, nothing personal.
 - **Never** delete, move or rewrite anything outside this vault. Kai's old vault (`~/Documents/Obsidian Vault`) is read-only.

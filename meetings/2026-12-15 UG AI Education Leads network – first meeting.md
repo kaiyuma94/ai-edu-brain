@@ -17,7 +17,7 @@ updated: 2026-12-15
 > - **What it is:** first meeting of the university-wide network of faculty AI Education Leads, convened by the UG [[UG Centre for Teaching and Learning|Centre for Teaching and Learning (CTL)]]. Kai attends as AI lead of the [[Faculty of Medical Sciences]].
 > - **Shared themes across faculties:** assessment of written work is the most common pain point; policies range from "we do not use AI" to programme learning outcomes on AI; [[AI literacy]] is seen as ongoing, not a one-off course; several faculties ask for evidence-informed guidance. See [[Institutional GenAI policies]].
 > - **CTL framing:** AI in education as a [[Wicked problems|wicked problem]], with the two papers from the meeting ingested as [[Corbin et al. 2025 - The wicked problem of AI and assessment]] and [[Corbin et al. 2026 - Wicked solutions]]. The CTL framework is explicitly *not a policy*; five principles; built on [[Constructive alignment]].
-> - **Kai's to-do:** fill in the faculty priorities map (link below) for the medical faculty.
+> - **Kai's to-do:** fill in the faculty priorities map for the medical faculty (see To-do below).
 > - Wiki summary: [[Kai - UG AI Education Leads network (Dec 2026)]]
 
 15 dec 
@@ -89,6 +89,9 @@ We are positioned to move the university in a joint direction
 
 
 
+
+## To-do
+- [ ] Fill in the faculty priorities map for the medical faculty (network roadmap: priorities mapped December–January) #quick
 
 ---
 Wiki summary: [[Kai - UG AI Education Leads network (Dec 2026)]]

@@ -291,3 +291,9 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New concept [[Wicked problems]]; new entity [[UG Centre for Teaching and Learning]]
 - Evidence added to Institutional GenAI policies, AI detection tools, Structural vs discursive assessment change, Interactive oral assessment, Teacher professional development for AI, Assessment validity and AI; hub [[Faculty AI in education]] and entity University of Groningen linked
 - Inbox now empty
+
+## 2026-12-15 setup | to-do system (Kai's request)
+- New overview [[To-dos]] (Tasks plugin queries: Today, This week, Later by project, Done last 7 days) and quick capture [[To-do inbox]]
+- Scheme documented in CLAUDE.md (*To-dos*): checkbox where the to-do arises, 📅 deadline, ⏳ planned day, `#quick` for small things
+- Converted: priorities map for the UG AI Education Leads network, as a checkbox in [[2026-12-15 UG AI Education Leads network – first meeting]] (#quick, no deadline known)
+- Existing open checkboxes (meetings Aug–Nov, STQ hub, survey-paper plan) left as they are; they now show on the overview for Kai to tick off or keep

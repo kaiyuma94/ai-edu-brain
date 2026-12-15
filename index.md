@@ -6,6 +6,8 @@ updated: 2026-12-08
 
 Every wiki page, one line each. Maintained by Claude.
 
+To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
+
 ## Ideas
 - [[Goal-driven allocation of cognitive labour between learner and AI]]: framework, synthesis and evidence gaps from the cognition study watch (researcher-generated, seed)
 - [[Three layers of AI in learning outcomes]]: AI as content, AI changing outcomes, AI as generic skill (Kai, seed)
