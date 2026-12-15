@@ -31,6 +31,7 @@ views:
 ```
 
 ## Educational foundation
+- Framing: AI and assessment as one of the [[Wicked problems]] ([[Corbin et al. 2025 - The wicked problem of AI and assessment]]); Kai's advisory role: [[Corbin et al. 2026 - Wicked solutions]]
 - Purposes: [[Biesta's purposes of education]] (qualification, socialisation, subjectification)
 - Design: [[Constructive alignment]], [[AI-resilient assessment design principles]]
 - Learning and motivation (for the guidelines): [[Cognitive load theory]], [[Self-determination theory]]
@@ -51,6 +52,7 @@ views:
 - Teachers' starting points are more basic than expected: be concrete.
 
 ## Sources
+- [[Kai - UG AI Education Leads network (Dec 2026)]]: university-wide AI leads network (CTL), faculty landscape; to-do: fill in the priorities map
 - [[Kai - Meetings with Evelyn (DocProf, 2026)]]
 - [[Kai - Meetings with Anke (2026)]]
 - [[UMCG - AI guideline, Education and Training chapter]]

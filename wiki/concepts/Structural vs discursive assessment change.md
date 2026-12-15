@@ -3,7 +3,7 @@ type: concept
 aliases: ["Discursive vs structural change", "Enforcement illusion"]
 tags: [topic/assessment]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Structural vs discursive assessment change
 
@@ -19,6 +19,7 @@ Explains why policies built on permission levels and declarations cannot by them
 
 ## Tensions and open questions
 - Where do declarations fit: discursive, or structural when the AI log is itself assessed ([[AI interaction logs as evidence]])?
+- Even structural redesign is a provisional, local trade-off when the problem is wicked; see [[Wicked problems]] and [[Corbin et al. 2025 - The wicked problem of AI and assessment]].
 
 ## Related
 - [[AI Assessment Scale]]

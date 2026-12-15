@@ -7,6 +7,7 @@ updated: 2026-12-08
 Every wiki page, one line each. Maintained by Claude.
 
 ## Ideas
+- [[Consult preparation with and without an LLM]]: exquAIro workshop format (extracted, Kai to confirm)
 - [[Goal-driven allocation of cognitive labour between learner and AI]]: framework, synthesis and evidence gaps from the cognition study watch (researcher-generated, seed)
 - [[Three layers of AI in learning outcomes]]: AI as content, AI changing outcomes, AI as generic skill (Kai, seed)
 
@@ -23,6 +24,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Teaching]]: Kai's own teaching (genetics)
 
 ## Concepts
+- [[Wicked problems]]: AI and assessment has no correct solution; permissions to compromise, diverge, iterate; wicked solutions
 - [[Offloading regulation]]: which thinking to hand to AI, set by the learning goal (peripheral vs constitutive)
 - [[Metacognitive calibration]]: whether felt learning matches real learning; fluency illusions
 - [[Cognitive effort allocation]]: why people invest or avoid mental effort (theory)
@@ -132,6 +134,7 @@ Every wiki page, one line each. Maintained by Claude.
 - [[Anke]]: director, Faculty of Medical Sciences
 - [[Evelyn]]: DocProf colleague
 ### Organisations and programmes
+- [[UG Centre for Teaching and Learning]]: CTL, convenes the UG AI Education Leads network
 - [[Faculty of Medical Sciences]]: medical faculty, Groningen
 - [[UMCG]]: University Medical Center Groningen
 - [[University of Groningen]]: RUG, AI policy owner
@@ -155,6 +158,7 @@ Every wiki page, one line each. Maintained by Claude.
 
 ## Sources
 ### Kai's own notes
+- [[Kai - UG AI Education Leads network (Dec 2026)]]: UG faculties' AI priorities, CTL framework and roadmap
 - [[Kai - Cognition study watch 2026-12-15]]: weekly ChatGPT literature watch on GenAI and cognition (view: bases/Cognition study watch.base)
 - [[Kai - AI values workshop slides (NVMO version)]]
 - [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
@@ -216,6 +220,8 @@ Every wiki page, one line each. Maintained by Claude.
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Corbin et al. 2025 - The wicked problem of AI and assessment]]: AI and assessment as a wicked problem; permissions to compromise, diverge, iterate
+- [[Corbin et al. 2026 - Wicked solutions]]: why advice on AI and assessment always feels incomplete (book chapter)
 - [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]
 - [[Meijerman, Wijsman & Kirschner 2025 - Utrecht Roadmap for SoTL]] (citation only)
 - [[Denyer, Tranfield & van Aken 2008 - Developing design propositions through research synthesis]]

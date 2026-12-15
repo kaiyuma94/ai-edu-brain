@@ -3,7 +3,7 @@ type: concept
 aliases: [Docentprofessionalisering AI, DocProf]
 tags: [topic/professional-development]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Teacher professional development for AI
 
@@ -22,6 +22,8 @@ The fastest lever: the faculty started training before the vision and guidelines
 - Medical faculty: milestone levels from AI literacy to leadership. Source: [[Khamis et al. 2025 - From AI literacy to leadership: milestones for faculty development in HPE]]
 - Medical faculty: six-week pedagogy-first elective incl. building custom GPTs. Source: [[Khamis & Ungaretti 2025 - A structured faculty development model for AI integration in HPE]]
 - International framework with progression from awareness to creation. Source: [[UNESCO 2024 - AI competency framework for teachers]]
+- Advising teachers on AI and assessment yields "wicked solutions": useful yet incomplete; advisors should support judgement and clarify trade-offs rather than promise closure. Source: [[Corbin et al. 2026 - Wicked solutions]]
+- UG CTL plans modular professional development pathways and a pool of skilled educators for (re)design based on constructive alignment. Source: [[Kai - UG AI Education Leads network (Dec 2026)]]
 
 ## Tensions and open questions
 - How to evaluate impact beyond attendance?

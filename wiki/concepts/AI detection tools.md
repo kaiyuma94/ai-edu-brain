@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-detectie, AI detectors]
 tags: [topic/assessment, topic/policy]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # AI detection tools
 
@@ -29,6 +29,7 @@ Tempting for worried examiners, but unreliable.
 - Seven detectors flagged many non-native English essays as AI-written; light rewording bypassed them. Source: [[Liang et al. 2023 - GPT detectors are biased against non-native English writers]]
 - Six detectors on 805 texts: simple manipulations cut accuracy a further 17.4%; not fit for integrity decisions. Source: [[Perkins et al. 2024 - Simple techniques to bypass GenAI text detectors]]
 - Early integrity commentary already flagged detection as hard; recommended several methods. Source: [[Cotton, Cotton & Shipway 2024 - Chatting and cheating]]
+- Detection is the clearest example of treating AI in assessment as a tame problem with a technical fix. Source: [[Corbin et al. 2025 - The wicked problem of AI and assessment]]
 
 ## Tensions and open questions
 

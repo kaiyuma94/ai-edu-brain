@@ -3,7 +3,7 @@ type: concept
 aliases: [Validity of assessment, Toetsvaliditeit]
 tags: [topic/assessment]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-15
 ---
 # Assessment validity and AI
 
@@ -27,6 +27,7 @@ The concern that started most institutional responses to ChatGPT, and still the 
 - LLM marking is self-consistent but compresses grades toward the middle. Source: [[Kay et al. 2026 - ChatGPT and human marking of bioscience essays]]
 - MIT: AI credibly answers almost any written undergraduate assignment; take-home work no longer reliable evidence. Source: [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]
 - Faculty interviews: report and competency assessments are the weak spot; validity is the core concern. Source: [[Kai - Exploratory stakeholder interviews (2026)]]
+- Teachers cannot tell whether their GenAI adaptations worked: the problem has no stopping rule or test of success. Source: [[Corbin et al. 2025 - The wicked problem of AI and assessment]]
 
 ## Tensions and open questions
 - Role of examination boards when misuse is suspected.
