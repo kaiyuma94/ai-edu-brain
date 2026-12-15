@@ -1,0 +1,28 @@
+15 dec 
+
+Agenda
+
+1. Welcome and introductions (10 minutes)
+ Brief round of introductions
+ Purpose and ambitions of the AI Education Leads network
+2. Faculty priorities and needs - mapping  (25 minutes)
+ What are your Faculty's three main priorities for GenAI in education over the next 12 months?
+ What are the main challenges and barriers?
+ What support, AI literacy and professional development do staff need?
+3. Strategic context and CTL project (15 minutes)
+ Presentation of the existing CTL project 
+4. Framework (20 minutes)
+What is an AI Lead
+What do you need to fulfil your role as AI Education Lead?
+What are your expectations of CTL?
+Where can university-wide collaboration add value?
+How can we ensure Faculty ownership and engagement?
+5. Roadmap (15 minutes)
+December–January: Map priorities, establish ways of working and frameworks for shared challenges/processes either in plenary or small working groups
+February: Launch joint actions and identify suitable contexts for testing the frameworks
+March: Review first results and communicate tangible outcomes to the Faculties
+April–May: Test and refine instruments, move to more structural/broader policy, curricular and pedagogical interventions 
+June–July: Evaluate impact and agree on priorities, and Faculty commitments for 2027–2028
+6. Conclusion (5 minutes)
+
+My personal note
