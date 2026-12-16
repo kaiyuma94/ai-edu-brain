@@ -17,3 +17,7 @@ updated: 2026-12-11
 
 ## Sources
 - [[Kai - exquAIro notes (2026)]]
+
+## To-do
+- [ ] look slides Arko for exquairo first week of jan
+- [ ] factuur exquairo naar martin

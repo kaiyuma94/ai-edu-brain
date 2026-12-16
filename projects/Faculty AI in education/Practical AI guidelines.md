@@ -27,5 +27,7 @@ Guidance for students' AI use, teachers' practice and educational redesign. Plan
 
 Sources: [[Kai - STQ teaching portfolio (Dec 2026)]], [[UMCG - AI guideline, Education and Training chapter]], [[Kai - Student AI guideline draft (v0.1-0.2)]].
 
+Latest full version: [[Student AI guideline v0.1 (1 Dec 2026)]] (sent to the education council for feedback).
+
 ## To-do
 - [ ] Examencommissie mailen over eerste versie richtlijnen (januari) 🔼

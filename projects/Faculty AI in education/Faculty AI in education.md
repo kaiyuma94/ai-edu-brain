@@ -52,6 +52,7 @@ views:
 - Teachers' starting points are more basic than expected: be concrete.
 
 ## Sources
+- [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]: closed AI feedback tool pilot; lessons
 - [[Kai - UG AI Education Leads network (Dec 2026)]]: university-wide AI leads network (CTL), faculty landscape; to-do: fill in the priorities map
 - [[Kai - Meetings with Evelyn (DocProf, 2026)]]
 - [[Kai - Meetings with Anke (2026)]]

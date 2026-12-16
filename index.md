@@ -13,6 +13,7 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Three layers of AI in learning outcomes]]: AI as content, AI changing outcomes, AI as generic skill (Kai, seed)
 
 ## Projects
+- [[Bachelor thesis proposal screener]]: Copilot agent that screens bachelor project proposals; teacher pilot (Dec 2026)
 - [[Faculty AI in education]]: faculty-wide approach to AI in education (vision, guidelines, teacher training); Kai's STQ project
 - [[STQ teaching portfolio]]: Senior Teaching Qualification portfolio, AI-interview format
 
@@ -135,6 +136,7 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Anke]]: director, Faculty of Medical Sciences
 - [[Evelyn]]: DocProf colleague
 ### Organisations and programmes
+- [[Eduface]]: EdTech vendor, AI feedback pilot
 - [[UG Centre for Teaching and Learning]]: CTL, convenes the UG AI Education Leads network
 - [[Faculty of Medical Sciences]]: medical faculty, Groningen
 - [[UMCG]]: University Medical Center Groningen
@@ -154,11 +156,13 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Maastricht University]]: redesign tool partner
 - [[Senior Teaching Qualification]]: STQ track
 ### Tools and models
+- [[Scorion]]: assessment and feedback platform
 - [[ChatGPT]]
 - [[ASReview]]: abstract screening
 
 ## Sources
 ### Kai's own notes
+- [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]: closed pilot of an AI feedback tool; lessons on teacher demand and workflow fit
 - [[Kai - UG AI Education Leads network (Dec 2026)]]: UG faculties' AI priorities, CTL framework and roadmap
 - [[Kai - Cognition study watch 2026-12-15]]: weekly ChatGPT literature watch on GenAI and cognition (view: bases/Cognition study watch.base)
 - [[Kai - AI values workshop slides (NVMO version)]]

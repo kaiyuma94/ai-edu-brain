@@ -320,3 +320,11 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 ## 2026-12-16 output | AI contact points network (Kai's request)
 - New output: [[AI contact points network]] in [[Faculty AI in education]]: role of the AI-aanspreekpunt per programme (BW, THK, GNK, GSMS), monthly sounding board, 0.1 FTE, and a shorter request mail for each programme director (nl), with placeholders for candidate, reason and reply date
 - The existing to-do in the hub (mail due 2026-12-17) stays where it is
+
+## 2026-12-16 inbox | three notes, guideline docx, To-do inbox
+- Originals in raw/my-archive/Inbox 2026-12-16/; guideline .docx in raw/my-docs/Student AI guideline/
+- New project [[Bachelor thesis proposal screener]] (Kai: "verwerken als lopend project") with draft [[Proposal Screener – instructions and pilot questions for teachers]]
+- Meetings: [[2026-12 Education council – AI vision and student guideline]], [[2026-12 Scorion and Eduface – closing the AI feedback tool pilot]] (both undated, date estimated; Kai's to-do: finish and send the report). Summary page [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]; entities [[Scorion]], [[Eduface]]; evidence added to AI-generated feedback, Custom AI tool development considerations, Teacher professional development for AI
+- Draft: [[Student AI guideline v0.1 (1 Dec 2026)]] (full text from the .docx), linked from Practical AI guidelines
+- To-do inbox: two exquAIro to-dos moved to the [[exquAIro]] hub; O2G2 invoice stays in the inbox, "vandaag" set as ⏳ 2026-12-16
+- No duplicate note found in the synced vault

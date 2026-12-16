@@ -3,7 +3,7 @@ type: concept
 aliases: ["AI feedback", "LLM feedback", "Automated feedback", "AI-feedback"]
 tags: [topic/feedback]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-16
 ---
 # AI-generated feedback
 
@@ -24,6 +24,7 @@ Feedback is one of the strongest levers on learning ([[Hattie & Timperley 2007 -
 - Enables frequent low-stakes short-answer testing in medicine. Source: [[Kuling et al. 2026 - Assessment of short-answer questions by ChatGPT in a medical school course]]
 - GPT-4 history-taking feedback agrees closely with a human rater (kappa 0.83). Source: [[Holderried et al. 2024 - LLM simulated patient with automated feedback for history taking]]
 - AI feedback after virtual patient cases raised OSCE scores (d = 0.74) and pass rates. Source: [[Borg et al. 2026 - AI-generated feedback after social robotic virtual patient interactions]]
+- Faculty pilot (fine-tuned self-hosted model, written feedback on consultation skills): feedback lacked nuance and did not separate main from side issues; low uptake. Source: [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]
 
 ## Tensions and open questions
 - Most studies compare with no feedback, measure the revised text, and stop after weeks: little evidence on lasting learning ([[Performance–learning dissociation]])
