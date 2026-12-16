@@ -4,7 +4,9 @@ Afrondende meeting wat betreft de AI feedback tool voor docenten in het kader va
 Eduface heeft een model gefinetuned mbv data die wij hebben aangeleverd en zelf gehost (op basis van gpt-oss) op europese servers.
 
 Project is afgerond en we hebben verschillende dingen geleerd:
-- AI roept weerstand op bij docenten die er niet om vragen
+- AI roept weerstand op bij docenten die er niet om vragen. Daarnaast zijn er veel uiterst kritische docenten die haast op zoek gaan naar het zoeken van fouten om te bewijzen dat AI niet het werk kan doen wat zij kunnen (gechargeerd omschreven)
+- Docenten verschillen in hun opvattingen over AI: er zijn docenten die het breed omarmen en veel inzetten in hun eigen werk, maar er zijn ook docenten die er van wegblijven. 
+- De vraag is of er ook weerstand is van de docent omdat zij zich bedreigd voelen over AI.
 - De technologie moet vloeiend in het proces passen, anders zijn er barrieres voor gebruik
 - Er moet een vraag vanuit de docenten komen. Die was er niet voor dit project, waardoor het animo voor gebruik uiteindelijk laag was. Het koste ons veel moeite om docenten te krijgen om mee te doen
 - Er waren technische tekortkomingen in het product van Eduface, waaronder:
