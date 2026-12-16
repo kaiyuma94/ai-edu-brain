@@ -1,6 +1,8 @@
 
 Afrondende meeting wat betreft de AI feedback tool voor docenten in het kader van geschreven feedback voor consult gesprekken aanvullen met als doel het versnellen van het feedback proces. 
 
+project is afgerond en we hebben verschillende dingen geleerd
+
 
 
 

@@ -7,3 +7,7 @@ updated: 2026-12-15
 # To-do inbox
 
 Type a checkbox below. Add `#quick` for small things, or `📅 YYYY-MM-DD` for a deadline. All of them show on [[To-dos]]. When the inbox is processed, Claude moves project to-dos into the right meeting note or project hub; the rest stay here.
+
+- [ ] look slides Arko for exquairo first week of jan
+- [ ] factuur sturen naar Koen voor O2G2 scholing vandaag
+- [ ] factuur exquairo naar martin 
