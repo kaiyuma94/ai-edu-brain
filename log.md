@@ -327,4 +327,4 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Meetings: [[2026-12 Education council – AI vision and student guideline]], [[2026-12 Scorion and Eduface – closing the AI feedback tool pilot]] (both undated, date estimated; Kai's to-do: finish and send the report). Summary page [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]; entities [[Scorion]], [[Eduface]]; evidence added to AI-generated feedback, Custom AI tool development considerations, Teacher professional development for AI
 - Draft: [[Student AI guideline v0.1 (1 Dec 2026)]] (full text from the .docx), linked from Practical AI guidelines
 - To-do inbox: two exquAIro to-dos moved to the [[exquAIro]] hub; O2G2 invoice stays in the inbox, "vandaag" set as ⏳ 2026-12-16
-- No duplicate note found in the synced vault
+- Kai renamed and expanded the screener note during processing ("…binnen geneeskunde", now with the agent prompt) and added lessons to the Scorion note: the newer versions are used, both originals kept in raw/my-archive/Inbox 2026-12-16/
