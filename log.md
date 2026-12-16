@@ -316,3 +316,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]] (guide, read in full; PDFs shared by Kai, stored in raw/articles/)
 - Updated concepts: [[AI literacy]], [[AI-GO framework]], [[Critical evaluation of AI output]]; listed under Policy documents in index
 - Slide 10 of [[Blueprint group AI session slides (Jan 2027)]] now shows the five competencies (placeholder removed); slide 3 and assignment 1 mention the core set
+
+## 2026-12-16 output | AI contact points network (Kai's request)
+- New output: [[AI contact points network]] in [[Faculty AI in education]]: role of the AI-aanspreekpunt per programme (BW, THK, GNK, GSMS), monthly sounding board, 0.1 FTE, and a shorter request mail for each programme director (nl), with placeholders for candidate, reason and reply date
+- The existing to-do in the hub (mail due 2026-12-17) stays where it is
