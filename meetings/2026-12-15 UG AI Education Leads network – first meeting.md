@@ -91,7 +91,7 @@ We are positioned to move the university in a joint direction
 
 
 ## To-do
-- [ ] Fill in the faculty priorities map for the medical faculty (network roadmap: priorities mapped December–January) #quick
+- [x] Fill in the faculty priorities map for the medical faculty (network roadmap: priorities mapped December–January) #quick ✅ 2026-12-16
 
 ---
 Wiki summary: [[Kai - UG AI Education Leads network (Dec 2026)]]
