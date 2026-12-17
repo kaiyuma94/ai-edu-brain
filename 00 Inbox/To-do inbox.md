@@ -8,4 +8,4 @@ updated: 2026-12-15
 
 Type a checkbox below. Add `#quick` for small things, or `📅 YYYY-MM-DD` for a deadline. All of them show on [[To-dos]]. When the inbox is processed, Claude moves project to-dos into the right meeting note or project hub; the rest stay here.
 
-- [ ] factuur sturen naar Koen voor O2G2 scholing vandaag ⏳ 2026-12-16
+- [x] factuur sturen naar Koen voor O2G2 scholing vandaag ⏳ 2026-12-16 ✅ 2026-12-17
