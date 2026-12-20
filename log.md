@@ -328,3 +328,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - Draft: [[Student AI guideline v0.1 (1 Dec 2026)]] (full text from the .docx), linked from Practical AI guidelines
 - To-do inbox: two exquAIro to-dos moved to the [[exquAIro]] hub; O2G2 invoice stays in the inbox, "vandaag" set as ⏳ 2026-12-16
 - Kai renamed and expanded the screener note during processing ("…binnen geneeskunde", now with the agent prompt) and added lessons to the Scorion note: the newer versions are used, both originals kept in raw/my-archive/Inbox 2026-12-16/
+
+## 2026-12-19 idea | living literature database (Kai's request)
+- New idea from a chat: [[Agent-curated living literature database for medical education]] (seed): why STORM doesn't fit, evidence on LLM screening and extraction, the proposed pipeline, sources (PubMed, medRxiv/bioRxiv, ERIC, Consensus) and how to build it as a skill plus a scheduled task
+- Research notes kept in a callout with external links; not ingested as wiki sources (otto-SR, AgentSLR, RAISE position statement, PRISMA-LSR are ingest candidates)
+- Linked to [[ASReview]] and [[Automation bias]]; added under Ideas in index
