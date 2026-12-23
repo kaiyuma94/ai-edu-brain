@@ -337,3 +337,6 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 ## 2026-12-23 idea | Rosa's constellations (Kai's request)
 - New idea in Kai's words: [[Paradox van constellaties – van handelen naar uitvoeren]] (seed, nl). Source context and possible AI links are in callouts, marked as Claude's
 - Rosa's book is not ingested as a source (only an excerpt and a review were consulted); added under Ideas in index
+
+## 2026-12-23 idea | AI links added to Rosa's constellations (Kai's request)
+- [[Paradox van constellaties – van handelen naar uitvoeren]]: Kai's three links to AI (predictive AI and digital twins, GenAI doing student tasks, fairness of AI fraud rules), lightly edited for language; Claude's earlier suggestions replaced by pointers to vault pages
