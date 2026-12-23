@@ -37,7 +37,7 @@ Paradox van de laatmoderniteit: constellaties zijn er om ogenschijnlijk meer han
 > **Bij 1:** [[Automation bias]], [[Meaningful human control]].
 > **Bij 2:** [[Cognitive offloading]], [[Offloading regulation]] (welk denkwerk hoort bij het leerdoel?), [[Epistemic agency]], [[Slow AI]].
 > **Bij 3:**
-> - De UMCG-richtlijn noemt een foute referentie op zich geen fraude. Fraude is het als de leeruitkomsten niet meer te beoordelen zijn, of als het AI-gebruik niet correct is vermeld. Opzet komt in die passage niet voor. De examencommissie beslist per geval. Bron: [[UMCG - AI guideline, Education and Training chapter]] §4.1.3. De OER-definitie geldt ook, maar staat niet in de vault.
+> - De UMCG-richtlijn noemt foute referenties niet apart in de fraudebepaling. Fraude is het als de leeruitkomsten niet meer te beoordelen zijn, of als het AI-gebruik niet correct is vermeld. Opzet komt in die passage niet voor. De examencommissie beslist per geval. Bron: [[UMCG - AI guideline, Education and Training chapter]] §4.1.3. De OER-definitie geldt ook, maar staat niet in de vault.
 > - In een casus met ongeveer 30 studenten hadden de meesten zelf bronnen verzameld en die lijst door AI laten omzetten. Ze wisten niet goed wat mocht. Bron: [[Kai - Exploratory stakeholder interviews (2026)]].
 > - Spanning met het idee: vanuit de examencommissie klonk in dat interview juist dat *onduidelijke* kaders het lastig maken om passend te sanctioneren. Minder regels geeft dus niet vanzelf meer handelingsruimte.
 > - Verder: [[Wicked problems]], [[Hidden curriculum]] (angst voor fraude), [[Process evidence of own work]], [[Examination board]].
