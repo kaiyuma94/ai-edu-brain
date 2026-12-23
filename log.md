@@ -333,3 +333,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New idea from a chat: [[Agent-curated living literature database for medical education]] (seed): why STORM doesn't fit, evidence on LLM screening and extraction, the proposed pipeline, sources (PubMed, medRxiv/bioRxiv, ERIC, Consensus) and how to build it as a skill plus a scheduled task
 - Research notes kept in a callout with external links; not ingested as wiki sources (otto-SR, AgentSLR, RAISE position statement, PRISMA-LSR are ingest candidates)
 - Linked to [[ASReview]] and [[Automation bias]]; added under Ideas in index
+
+## 2026-12-23 idea | Rosa's constellations (Kai's request)
+- New idea in Kai's words: [[Paradox van constellaties – van handelen naar uitvoeren]] (seed, nl). Source context and possible AI links are in callouts, marked as Claude's
+- Rosa's book is not ingested as a source (only an excerpt and a review were consulted); added under Ideas in index

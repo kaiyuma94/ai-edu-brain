@@ -9,6 +9,7 @@ Every wiki page, one line each. Maintained by Claude.
 To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 
 ## Ideas
+- [[Paradox van constellaties – van handelen naar uitvoeren]]: after Hartmut Rosa, constellations promise room to act but can reduce acting to executing (Kai, seed, nl)
 - [[Agent-curated living literature database for medical education]]: agents keep a live database of peer-reviewed med ed papers (PubMed, medRxiv, ERIC, Consensus) as a skill plus a scheduled task (Kai, seed)
 - [[Goal-driven allocation of cognitive labour between learner and AI]]: framework, synthesis and evidence gaps from the cognition study watch (researcher-generated, seed)
 - [[Three layers of AI in learning outcomes]]: AI as content, AI changing outcomes, AI as generic skill (Kai, seed)
