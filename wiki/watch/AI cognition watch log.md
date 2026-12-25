@@ -50,4 +50,4 @@ Newest at the top. Keep 30 daily entries, then one summary line per month.
 ### 2026-12-25 setup (no search)
 - 68 papers imported from the ChatGPT handoff: 37 already had a note in the vault, 31 are in the register only.
 - Routes tested: PubMed connector works; Consensus works (covers Semantic Scholar, OpenAlex and PubMed); arXiv pages and web search work.
-- Not reachable from here: the OpenAlex, Crossref, Semantic Scholar, Europe PMC and arXiv search APIs. So citation tracking has to go through related-paper searches for now.
+- Search APIs opened by Kai the same day and tested: OpenAlex (including who cites a paper), Crossref, Europe PMC and arXiv search work. Semantic Scholar answered "too many requests" (429); retry later, use OpenAlex for citations meanwhile.

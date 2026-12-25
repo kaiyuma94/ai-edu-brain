@@ -53,7 +53,7 @@ Add at least one free query that avoids the words "cognitive offloading" and "co
 - PubMed connector, with `datetype: edat` for recent indexing.
 - Consensus connector: broad index, returns abstracts. At most 3 searches at a time.
 - Web search limited to arXiv, OSF/PsyArXiv, SSRN, publishers and conference sites. arXiv pages can be opened.
-- OpenAlex, Semantic Scholar, Crossref and Europe PMC APIs with `curl`, if the network allows them. If a host is refused, note it once and move on.
+- APIs with `curl`: OpenAlex (`api.openalex.org/works`, `filter=cites:W…` for forward citations), Crossref (`api.crossref.org/works/<doi>`, checks metadata), Europe PMC (`www.ebi.ac.uk/europepmc/webservices/rest/search`), arXiv (`export.arxiv.org/api/query`). Semantic Scholar (`api.semanticscholar.org`) often answers 429: retry once, then move on. Never put Kai's name or e-mail in a request.
 
 **Windows.**
 - Daily: from the last completed daily search minus 10 days. First run: 30 days.
