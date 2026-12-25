@@ -39,3 +39,4 @@ Ideeën:
 
 ---
 Wiki summary: [[Kai - AI writing workshop plan (GSMS)]]
+Idea for this workshop: [[Hybrid writing with AI – modes of control and your own style]]

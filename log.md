@@ -340,3 +340,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 
 ## 2026-12-23 idea | AI links added to Rosa's constellations (Kai's request)
 - [[Paradox van constellaties – van handelen naar uitvoeren]]: Kai's three links to AI (predictive AI and digital twins, GenAI doing student tasks, fairness of AI fraud rules), lightly edited for language; Claude's earlier suggestions replaced by pointers to vault pages
+
+## 2026-12-25 idea | hybrid writing and personal style (Kai's request)
+- New idea in Kai's words: [[Hybrid writing with AI – modes of control and your own style]] (seed), one note for both ideas at Kai's request; linked from [[AI writing workshop for GSMS – plan]]. Claude's additions and the evidence are in callouts. The fourth mode was agreed by Kai before the mixed evidence was found
+- Four new sources: [[Wang et al. 2025 - LLMs still struggle to imitate everyday authors]], [[Kim & Jurgens 2026 - Style-eliciting prompts]], [[McKinley 2026 - Beyond polishing]], [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]
+- Level names added to [[Molenaar 2022 - Towards hybrid human-AI learning technologies]] (from a later article, not the paper). Updated concepts: Context engineering, Writing as a process, Automation bias

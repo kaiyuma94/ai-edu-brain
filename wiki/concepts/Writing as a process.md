@@ -3,7 +3,7 @@ type: concept
 aliases: [Schrijfproces, Cognitive process model of writing]
 tags: [topic/writing]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Writing as a process
 
@@ -17,6 +17,7 @@ If AI can produce the text (translating) and much of the planning, what remains 
 - Pauses, revisions and source switches make the process observable. Source: [[Leijten & Van Waes 2013 - Keystroke logging in writing research]]
 - Iterative rather than linear writing with AI went with better texts. Source: [[Nguyen et al. 2024 - Human-AI collaboration patterns in AI-assisted academic writing]]
 - Knowledge telling vs knowledge transformation as a lens on AI-assisted writing traces. Source: [[Cheng et al. 2024 - Evidence-centered assessment for writing with generative AI]]
+- AI polishing changes stance and voice: less hedging and self-mention. Source: [[McKinley 2026 - Beyond polishing]]
 
 ### From the cognition study watch (Dec 2026)
 - Delayed AI-free transfer: structured +6.63 (95% CI 4.36–8.89) vs unstructured AI, +4.96 (3.32–6.60) vs conventional. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]

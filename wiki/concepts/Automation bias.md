@@ -3,7 +3,7 @@ type: concept
 aliases: [Automatiseringsbias, Over-reliance on AI, Automation complacency]
 tags: [topic/ai-judgement, level/medical-education]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Automation bias
 
@@ -30,6 +30,7 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (unverified). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
 - Mostly acceptance of AI suggestions; reliance postures mostly 'high' in reflections. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
 - Perceived AI trustworthiness linked to easier semantic integration of AI language. Source: [[Rao, Wu & Cai 2026 - A funny companion]]
+- People with machine learning training trusted a classifier that was right for the wrong reason (snow, not wolves), until they saw an explanation. Source: [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]
 
 ## Tensions and open questions
 - Can it be assessed directly, e.g. with planted AI errors in cases?

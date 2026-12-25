@@ -9,6 +9,7 @@ Every wiki page, one line each. Maintained by Claude.
 To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 
 ## Ideas
+- [[Hybrid writing with AI – modes of control and your own style]]: modes of writing with AI by who is in control, and describing your own style vs letting an LLM learn it; for the PhD writing workshop (Kai, seed)
 - [[Paradox van constellaties – van handelen naar uitvoeren]]: after Hartmut Rosa, constellations promise room to act but can reduce acting to executing; applied to predictive AI, student tasks and AI fraud rules (Kai, seed, nl)
 - [[Agent-curated living literature database for medical education]]: agents keep a live database of peer-reviewed med ed papers (PubMed, medRxiv, ERIC, Consensus) as a skill plus a scheduled task (Kai, seed)
 - [[Goal-driven allocation of cognitive labour between learner and AI]]: framework, synthesis and evidence gaps from the cognition study watch (researcher-generated, seed)
@@ -479,6 +480,10 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Oyserman 2015 - Pathways to success through identity-based motivation]] (theory)
 - [[Destin & Oyserman 2010 - Incentivizing education]] (theory)
 - [[Ariel, Dunlosky & Bailey 2009 - Agenda-based regulation of study-time allocation]] (theory)
+- [[Wang et al. 2025 - LLMs still struggle to imitate everyday authors]]: samples help, imitation of personal style stays weak (partly read)
+- [[Kim & Jurgens 2026 - Style-eliciting prompts]]: style instructions vs giving the text itself (abstract)
+- [[McKinley 2026 - Beyond polishing]]: AI polishing reduces hedging and self-mention (abstract)
+- [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]: LIME; origin of the husky in the snow example (partly read)
 ### Articles and talks
 - [[SCOPE - Professional development of students (open textbook)]] (open textbook, ch. 1)
 - [[Powell 2026 - Values-led GenAI toolkit for design education]] (blog)
