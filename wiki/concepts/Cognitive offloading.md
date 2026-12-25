@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Cognitive offloading
 
@@ -36,6 +36,12 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains (unverified). Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
 - Mixed: some creative gains, shallower design thinking in one condition (unverified). Source: [[Song et al. 2026 - GenAI-supported creative design and fNIRS]]
 - Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
+
+### From the AI cognition watch
+- Faster: 94 vs 206 seconds per case. Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
+- Neither extraneous nor intrinsic offloading predicted later critical thinking. Source: [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]]
+- Amount of AI use was not positively associated with performance. Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
+- AI access alone did not significantly lower unaided performance (OR 0.80, 95% CI 0.42–1.51). Source: [[Maier et al. 2026 - Designing against deskilling]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

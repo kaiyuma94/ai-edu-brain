@@ -230,6 +230,16 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Fan et al. 2026 - Human-first learning]] (preprint)
+- [[Li et al. 2026 - Instructor-designed AI across 19 universities]] (preprint)
+- [[Kremer et al. 2026 - LLM decision support in rheumatology]]
+- [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]] (preprint)
+- [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]]
+- [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]] (preprint)
+- [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
+- [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]] (preprint)
+- [[Maier et al. 2026 - Designing against deskilling]] (preprint)
+- [[Li et al. 2026 - Conversational behaviours predict unassisted performance]] (preprint)
 - [[Corbin et al. 2025 - The wicked problem of AI and assessment]]: AI and assessment as a wicked problem; permissions to compromise, diverge, iterate
 - [[Corbin et al. 2026 - Wicked solutions]]: why advice on AI and assessment always feels incomplete (book chapter)
 - [[Fleer et al. 2025 - Pedagogical approach to support professional identity formation (AMEE Guide 171)]]

@@ -3,7 +3,7 @@ type: concept
 aliases: [Productieve worsteling]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Productive struggle
 
@@ -27,6 +27,11 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 - An attempt-first feedback tool was not negatively associated with exams; authors advise against chatbot-style tutoring. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
 - A null result for 'think first' friction on transfer, at least with brief practice. Source: [[Trattner et al. 2026 - Deciding before AI advice]]
 - Lower perceived helpfulness and higher load: subjective ease understates value. Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
+
+### From the AI cognition watch
+- LLM from the start: better performance under time pressure, worse with sufficient time. Source: [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]]
+- More skipping in experiments 1 and 3, not significant in experiment 2. Source: [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]]
+- Thinking aloud went with better unaided play (ρ = +0.36). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

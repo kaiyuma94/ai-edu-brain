@@ -3,7 +3,7 @@ type: concept
 aliases: [Kritische beoordeling van AI-output, Critical AI literacy, AI judgement]
 tags: [topic/ai-judgement, topic/literacy]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Critical evaluation of AI output
 
@@ -39,6 +39,10 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 - Students judging AI output outperformed AI-evaluates and no-AI on unaided transfer (d ≈ 0.35–0.36). Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
 - AI revision removed many errors but introduced new, sometimes meaning-changing ones. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
 - Baseline for all Dutch umc staff: judge AI results critically (input quality, errors and bias, own responsibility). Source: [[UMCNL 2026 - Kernset competenties basis AI-geletterdheid]]
+
+### From the AI cognition watch
+- A Socratic dialogue alone did not build lasting checking skill. Source: [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]]
+- Cross-checking was associated with total score (β = 2.98, 95% CI 1.27–4.68), but not significantly after adjusting for basic knowledge (β = 1.08, p = .07). Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

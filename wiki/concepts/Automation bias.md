@@ -32,6 +32,9 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - Perceived AI trustworthiness linked to easier semantic integration of AI language. Source: [[Rao, Wu & Cai 2026 - A funny companion]]
 - People with machine learning training trusted a classifier that was right for the wrong reason (snow, not wolves), until they saw an explanation. Source: [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]
 
+### From the AI cognition watch
+- No accuracy gain: 22.2% → 33.3% with the LLM, 23.3% → 35.0% without (adjusted OR 0.99, 95% CI 0.45–2.19). Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
+
 ## Tensions and open questions
 - Can it be assessed directly, e.g. with planted AI errors in cases?
 

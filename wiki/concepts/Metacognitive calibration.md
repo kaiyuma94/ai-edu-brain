@@ -3,7 +3,7 @@ type: concept
 aliases: ["Calibration", "Illusion of understanding", "Processing fluency", "Judgements of learning", "Kalibratie"]
 tags: [topic/ai-and-learning, topic/ai-judgement]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Metacognitive calibration
 
@@ -21,6 +21,13 @@ If students cannot tell what they learned, satisfaction, confidence and perceive
 - High-fluency explanations tripled calibration bias (10.95 vs ~2–3). Source: [[Zhang 2026 - When AI makes learning feel effortless]]
 - Lower perceived helpfulness and higher load: subjective ease understates value. Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 - Components: partition discernment, calibrated monitoring, disciplinary verification, re-internalisation (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
+
+### From the AI cognition watch
+- Adding the assistant after the scaffold lowered intrinsic load and raised metacognitive evaluation. Source: [[Fan et al. 2026 - Human-first learning]]
+- No significant change in engagement or satisfaction, so those would have missed the learning gain. Source: [[Li et al. 2026 - Instructor-designed AI across 19 universities]]
+- Overconfidence rose in both groups (16.3% → 23.9% with the LLM; 13.7% → 19.7% without). Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
+- Extraneous offloading predicted feeling more competent with ChatGPT later on. Source: [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]]
+- Calibration was worst in students who had completed the AI course. Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
 
 ## Tensions and open questions
 - Calibration measures vary (bias vs absolute error) and results differ by measure

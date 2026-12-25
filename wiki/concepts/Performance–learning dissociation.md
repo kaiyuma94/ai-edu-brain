@@ -3,7 +3,7 @@ type: concept
 aliases: ["Performance vs learning", "Comfort trap", "Prestatie-leren-dissociatie"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Performance–learning dissociation
 
@@ -49,6 +49,16 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Better three-day topic recall (watch: 64.6% vs 45.6%). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 - No effect on exam performance: skill does not automatically change learning. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
 - AI tutor access: grades −0.37 SD, LMS participation −0.90 SD. Source: [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]
+
+### From the AI cognition watch
+- After AI was withdrawn: 24.6% correct for scaffold first vs 14.4% for assistant first (OR 2.19, 95% CI 1.15–4.14); unsupported students 9.0%. Source: [[Fan et al. 2026 - Human-first learning]]
+- AI-proof exam scores +0.32 SD at student level (95% CI 0.06–0.59) and +0.26 SD at class level (95% CI 0.02–0.51). Source: [[Li et al. 2026 - Instructor-designed AI across 19 universities]]
+- Immediate gain with the chatbot: d = 0.097, p = .023. Source: [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]]
+- One week later, without the chatbot, no advantage (pooled change vs control −0.100, p = .090). Source: [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]]
+- Unaided solve rate: 0.57 vs 0.74 (d = −0.45), 0.71 vs 0.77 (d = −0.20) and 0.76 vs 0.89 (d = −0.42). Source: [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]]
+- Unaided test: OR 1.51 (95% CI 0.98–2.33), significant only in the one-sided preregistered test. Source: [[Maier et al. 2026 - Designing against deskilling]]
+- Asking for the solution went with worse unaided play (ρ = −0.22) but better assisted play (ρ = +0.375). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
+- AI versus no AI made no difference to unaided performance (d = 0.08, p = .55). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
 
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based

@@ -3,7 +3,7 @@ type: concept
 aliases: ["Regulating cognitive offloading", "Peripheral vs constitutive offloading", "Augmentation vs automation"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 ---
 # Offloading regulation
 
@@ -25,6 +25,13 @@ Turns the 'support vs outsourcing' line in the faculty vision into something tea
 - Scaffolded AI in PBL improved application and case reasoning (unverified). Source: [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]]
 - Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
 - Components: partition discernment, calibrated monitoring, disciplinary verification, re-internalisation (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
+
+### From the AI cognition watch
+- During the later AI phase: 75.2% vs 66.0% (OR 1.73, 95% CI 1.12–2.68). Source: [[Fan et al. 2026 - Human-first learning]]
+- Offers measures for the peripheral vs constitutive distinction. Source: [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]]
+- Starting independently showed the opposite pattern. Source: [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]]
+- People who asked for answers did worst; those who asked for hints did about as well as controls (correlational). Source: [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]]
+- Metacognitive feedback roughly halved the odds of asking for full answers (OR 0.47, 95% CI 0.22–1.00). Source: [[Maier et al. 2026 - Designing against deskilling]]
 
 ## Tensions and open questions
 - Most evidence is from bundled interventions (structure + reflection + verification); which component does the work is unknown

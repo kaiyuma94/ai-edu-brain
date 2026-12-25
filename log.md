@@ -351,3 +351,8 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New: [[AI cognition watch register]] (68 papers: 37 already had a note, 31 in the register only, unverified) and [[AI cognition watch log]]
 - Method and register script in .claude/skills/ai-cognition-watch/; section *AI cognition watch* added to CLAUDE.md
 - [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]] verified against its PubMed record: real title, authors and DOI filled in
+
+## 2026-12-25 ingest | AI cognition watch, first daily run
+- 10 new sources: [[Maier et al. 2026 - Designing against deskilling]], [[Li et al. 2026 - Conversational behaviours predict unassisted performance]], [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]], [[Fan et al. 2026 - Human-first learning]], [[Li et al. 2026 - Instructor-designed AI across 19 universities]], [[Kremer et al. 2026 - LLM decision support in rheumatology]], [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]], [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]], [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]], [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
+- Evidence added under *From the AI cognition watch* in 8 concepts: Performance–learning dissociation, Offloading regulation, Metacognitive calibration, Cognitive offloading, Productive struggle, Automation bias, Critical evaluation of AI output, Custom AI tool development considerations
+- 23 papers added to [[AI cognition watch register]]; searches in [[AI cognition watch log]]
