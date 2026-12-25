@@ -54,6 +54,9 @@ Screened out, don't look again unless something changes:
 ## Runs
 Newest at the top. Keep 30 daily entries, then one summary line per month.
 
+### 2026-12-25 stopped
+- Kai stopped the daily search after the first run. The register and notes stay as they are; the due dates above no longer apply.
+
 ### 2026-12-25 first run (daily + weekly + monthly)
 - Windows: daily 25 November–25 December; citations since 10 November; look back from 26 September.
 - Clusters: A–F all queried, plus one free query (task substitution, effort allocation, monitoring accuracy, decision quality, cognitive apprenticeship, reliance calibration, productive struggle, persistence).

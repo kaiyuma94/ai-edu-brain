@@ -59,7 +59,7 @@ Kai's to-dos use the **Tasks** community plugin. The overview is `To-dos.md` (va
 
 ## AI cognition watch (agreed 2026-12-25)
 
-Claude searches every day for new studies on generative AI and human cognition, independently of Kai's ChatGPT watch, which stays as it is. The method is in `.claude/skills/ai-cognition-watch/SKILL.md`; read it before a run or before touching `wiki/watch/`.
+**Stopped by Kai on 2026-12-25: no daily search runs into this vault any more.** The register and notes stay. It was a daily search for new studies on generative AI and human cognition, independent of Kai's ChatGPT watch. The method is in `.claude/skills/ai-cognition-watch/SKILL.md`; read it before a run or before touching `wiki/watch/`.
 
 - All papers go in the register, `wiki/watch/register.json`, changed only with the skill's `register.py`. `AI cognition watch register.md` is generated from it.
 - Only papers worth keeping get a note in `wiki/sources/`, with `found_via: "[[AI cognition watch register]]"`. They show up in `bases/Cognition study watch.base`.
