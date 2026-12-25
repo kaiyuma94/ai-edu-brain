@@ -26,7 +26,7 @@ updated: 2026-12-15
 - [[Bassner et al. 2026 - Less stress, better scores, same learning]] (already in vault)
 - [[Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing]]
 - [[Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI]]
-- [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]] (unverified)
+- [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]] (verified 2026-12-25)
 - [[Rismanchian et al. 2026 - Faster completion, less learning]] (already in vault)
 - [[Strömberg, Lei & Wu 2026 - The generative AI learning penalty]]
 - [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]

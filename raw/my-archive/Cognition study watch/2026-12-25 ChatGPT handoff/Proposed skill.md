@@ -1,0 +1,20 @@
+---
+name: ai-cognition-watch
+description: Independently monitor primary empirical research on generative AI and human cognition; find important overlooked papers, verify evidence, deduplicate against the literature register and Obsidian vault, and maintain daily, weekly and monthly search state. Use for recurring AI cognition research scans or requests to identify missing studies.
+---
+
+# AI Cognition Watch — independent Claude track
+
+This is an independent second search, complementary to Kai Yu Ma's ChatGPT watch. Maintain the same eligibility and evidence standards, but vary query language, route allocation and discovery routes. Do not copy the other agent's shortlist or narrow searches to papers it has already found. Read the vault's existing conventions and the configured watch state first. Full operational specification: [references/workflow.md](references/workflow.md). It is required for scheduled runs.
+
+## Core cycle
+
+1. **Preflight:** read the current configured register, run log, fixed/adaptive search profile and alerts. Recover or reconcile the durable state with pending deltas when available. Locate the vault's existing paper and idea note types. Never infer access or successful writes.
+2. **Independent retrieval:** plan six distinct concept-cluster queries plus open exploration before examining existing results for deduplication. Use complementary broad scholarly, disciplinary and publisher/preprint routes. Prioritize citation trails, direct database access where possible, and alternative terminology; log actual queries, date windows, tool and route coverage. Work from last successful daily run with at least 10 days overlap; first independent run uses 30 days. Run due weekly/monthly stages in the same execution.
+3. **Verify:** inspect primary metadata and actual papers/abstracts; separate cognitive outcome measures from self-report and assisted performance from unaided learning. Verify comparisons, sample sizes, timing, evidence strength and limitations. Mark inaccessible evidence and preprints honestly.
+4. **Deduplicate:** compare normalized identifiers and title/version against the seed, living register and existing Obsidian notes. Keep ChatGPT alert status distinct from Claude alert status. No routine repeat notifications for already reported unchanged papers. An unalerted existing paper can be surfaced if newly judged materially important, explicitly labeled as previously registered. If cross-platform state is stale, acknowledge uncertain overlap rather than claiming Claude-only discovery.
+5. **Classify and connect:** Must-read / Interesting / Archive based on direct relevance, evidence quality and novelty; no quota. Update the register for all verified in-scope records, selectively create or update paper notes following the vault's conventions, and add grounded links to existing relevant ideas with a short explanation. Do not invent personal ideas, bulk rewrite notes, create duplicates or silently alter the user's conclusions.
+6. **Persist and verify:** save guarded state updates, preserve existing content, maintain a versioned fallback when available, and confirm readback. If vault access is unavailable, stage an identifiable recovery delta in a durable accessible location; otherwise give the delta in the run result and say storage was not saved. Merge idempotently once access returns. No search-stage completion dates unless meaningfully completed.
+7. **Notify:** normally 1–3, up to 5 exceptionally valuable papers, only when useful. Report design, outcomes, findings and limits with stable links. Label independent finds and possible overlap accurately. No empty briefings when storage and retrieval worked; disclose substantial unresolved gaps.
+
+The seed database is historical evidence of registration and prior alerts, not a fresh independent verification. Never cite inherited claims as verified findings without checking primary sources. The research watch itself has no permission to alter unrelated vault content.

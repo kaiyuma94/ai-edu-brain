@@ -345,3 +345,9 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - New idea in Kai's words: [[Hybrid writing with AI – modes of control and your own style]] (seed), one note for both ideas at Kai's request; linked from [[AI writing workshop for GSMS – plan]]. Claude's additions and the evidence are in callouts. The fourth mode was agreed by Kai before the mixed evidence was found
 - Four new sources: [[Wang et al. 2025 - LLMs still struggle to imitate everyday authors]], [[Kim & Jurgens 2026 - Style-eliciting prompts]], [[McKinley 2026 - Beyond polishing]], [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]
 - Level names added to [[Molenaar 2022 - Towards hybrid human-AI learning technologies]] (from a later article, not the paper). Updated concepts: Context engineering, Writing as a process, Automation bias
+
+## 2026-12-25 setup | Daily AI cognition watch (Kai's request)
+- ChatGPT's handoff package stored in raw/my-archive/Cognition study watch/2026-12-25 ChatGPT handoff/ (register of 68 papers, original prompts, proposed skill)
+- New: [[AI cognition watch register]] (68 papers: 37 already had a note, 31 in the register only, unverified) and [[AI cognition watch log]]
+- Method and register script in .claude/skills/ai-cognition-watch/; section *AI cognition watch* added to CLAUDE.md
+- [[Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG]] verified against its PubMed record: real title, authors and DOI filled in

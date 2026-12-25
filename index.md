@@ -168,6 +168,7 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]: closed pilot of an AI feedback tool; lessons on teacher demand and workflow fit
 - [[Kai - UG AI Education Leads network (Dec 2026)]]: UG faculties' AI priorities, CTL framework and roadmap
 - [[Kai - Cognition study watch 2026-12-15]]: weekly ChatGPT literature watch on GenAI and cognition (view: bases/Cognition study watch.base)
+- [[AI cognition watch register]]: all papers found by the ChatGPT watch and Claude's daily watch; search history in [[AI cognition watch log]]
 - [[Kai - AI values workshop slides (NVMO version)]]
 - [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
 - [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
