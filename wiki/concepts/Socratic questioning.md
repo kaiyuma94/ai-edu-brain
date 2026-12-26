@@ -3,7 +3,7 @@ type: concept
 aliases: [Socratisch vragen, Socratic tutor]
 tags: [topic/tutoring]
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Socratic questioning
 
@@ -25,8 +25,14 @@ A design pattern for AI tutors and a role for teachers in questioning AI-generat
 - Deeper follow-up questioning associated with better performance; accepting answers with worse (unverified). Source: [[Dietrich et al. 2026 - What makes learning with GenAI effective]]
 - Question chains increased monitoring and project performance (unverified). Source: [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]]
 
-## Tensions and open questions
+### From the AI Cognition Observatory
+- A commercial 'learning mode' scored 13.0 points below teaching and 16.5 points below the ordinary chatbot on a test without AI, while worksheet scores were higher (g = 0.66) (preprint). Source: [[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]]
+- Socratic AI feedback beat direct answers on near transfer after seven days (OR 1.80, 95% CI 1.40–2.30) (preprint). Source: [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]
+- An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy. Source: [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
+- A curriculum-aligned GPT improved preparation (10.3 vs 9.4 of 12) and group discussion, with no clear difference in retention. Source: [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]
 
+## Tensions and open questions
+- **Studies disagree:** Socratic AI feedback beat direct answers after a week ([[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]), but a commercial "learning mode" that asks questions scored below an ordinary chatbot straight afterwards ([[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]]). Task, tool and timing differ.
 
 ## Related
 - [[Epistemic agency]]

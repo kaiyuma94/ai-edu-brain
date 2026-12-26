@@ -3,7 +3,7 @@ type: concept
 aliases: [Deskilling, Never-skilling, Mis-skilling, Ontleren van vaardigheden]
 tags: [topic/learning-outcomes, context/medical]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-26
 ---
 # Deskilling, never-skilling and mis-skilling
 
@@ -22,6 +22,12 @@ For learning outcomes this is the case for keeping some competences explicit and
 - Heavier AI use correlates with lower critical thinking, strongest in young users (correlational). Source: [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]
 - Learners rely on AI rather than learn from it and drop when it is removed. Source: [[Darvishi et al. 2024 - Impact of AI assistance on student agency]]
 - Structured AI use did not deskill; unaided reasoning improved (RCT, residents). Source: [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]]
+
+### From the AI Cognition Observatory
+- Consultants scored higher on three data science tasks with ChatGPT, with no evidence of more technical knowledge without it. Source: [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
+- Learning a new library with AI lowered conceptual understanding, code reading and debugging, without a clear time gain (preprint). Source: [[Shen & Tamkin 2026 - How AI impacts skill formation]]
+- Better written clinical reasoning with ChatGPT (median 9.50 vs 8.50 of 10), slightly worse one month later without it (difference 0.48 points, 95% CI 0.16–0.80) (preprint). Source: [[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]]
+- Starting from an AI scribe draft lowered note quality (77.0 vs 82.4 of 100), mainly in assessment, plan and adverse drug reactions. Source: [[Lei et al. 2026 - AI scribe-first workflow and clinical note quality]]
 
 ## Tensions and open questions
 - Evidence for deskilling is still thin and mostly observational; never-skilling is largely a prediction
