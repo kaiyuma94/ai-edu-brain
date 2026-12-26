@@ -3,7 +3,7 @@ type: concept
 aliases: [SRL, Zelfregulerend leren]
 tags: [topic/feedback]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Self-regulated learning
 
@@ -31,6 +31,10 @@ Working well with AI needs self-regulation: deciding when to use it, checking ou
 - Question chains increased monitoring and project performance (unverified). Source: [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]]
 - Sustained monitoring associated with substantive conversational engagement (OR = 5.78, p = .001) (unverified). Source: [[Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring]]
 - Study effort follows goal-based agendas (theory). Source: [[Ariel, Dunlosky & Bailey 2009 - Agenda-based regulation of study-time allocation]]
+
+### From the AI Cognition Observatory
+- Metacognitive support first gave more knowledge gain than last or than generic AI (0.61 vs 0.06 and 0.03 points; d ≈ 0.4). Source: [[Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving]]
+- A custom GPT in 12 weeks of problem-based training improved critical thinking (+7.11 points on the Cornell test, 95% CI 4.50–9.72). Source: [[Shalong et al. 2024 - Custom GPT for self-directed learning in medical students]]
 
 ## Tensions and open questions
 - Strongly linked to part 3 of this topic (assessing AI judgement / evaluative judgement).

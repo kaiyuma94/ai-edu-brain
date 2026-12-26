@@ -3,7 +3,7 @@ type: concept
 aliases: [Human oversight, Menselijke controle]
 tags: [topic/assessment, topic/ethics]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-26
 ---
 # Human in the loop
 
@@ -21,6 +21,9 @@ updated: 2026-12-11
 - Human–AI co-produced feedback keeps students' trust when disclosed (preprint). Source: [[Zhang et al. 2025 - Trust in AI, human and co-produced feedback]]
 - AI supporting the human tutor rather than replacing them improved mastery (preprint). Source: [[Wang, Ribeiro et al. 2024 - Tutor CoPilot]]
 - GDPR art. 22: no solely automated grading decisions. Source: [[Kai - UG AI grader project meeting (Nov 2026)]]
+
+### From the AI Cognition Observatory
+- Physicians with GPT-4 did no better than GPT-4 alone (−0.9 points, 95% CI −9.0 to 7.2). Source: [[Goh et al. 2025 - GPT-4 assistance for physician management reasoning]]
 
 ## Related
 - [[AI-assisted grading]] · [[Examination board]]

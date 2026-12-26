@@ -3,7 +3,7 @@ type: concept
 aliases: [Samenwerkingspatronen mens-AI, Passive delegation vs partnership]
 tags: [topic/writing]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Human-AI collaboration patterns
 
@@ -22,8 +22,14 @@ The pattern, not just whether AI was used, seems to relate to quality and learni
 - Iterative evaluation–revision cycles associated with better products (unverified). Source: [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]]
 - Scaffolds shifted prompting from completion requests to critique and comparison. Source: [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
 
+### From the AI Cognition Observatory
+- With AI they still performed below expert data scientists. Source: [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
+- Access to an LLM did not improve diagnostic reasoning (76% vs 74%, difference 2 points, 95% CI −4 to 8). Source: [[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]
+- GPT-4 improved management reasoning (+6.5 points, 95% CI 2.7–10.2) and added about two minutes per case. Source: [[Goh et al. 2025 - GPT-4 assistance for physician management reasoning]]
+
 ## Tensions and open questions
 - Correlation, not causation: stronger students may simply use AI better
+- **Results differ per task:** the same group found no gain from an LLM for diagnosis ([[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]) and a gain for management decisions ([[Goh et al. 2025 - GPT-4 assistance for physician management reasoning]]).
 
 ## Related
 - [[Learner as director]] · [[Outsourcing intellectual work]] · [[Cognitive surrender]] · [[AI interaction logs as evidence]] · [[Self-regulated learning]]

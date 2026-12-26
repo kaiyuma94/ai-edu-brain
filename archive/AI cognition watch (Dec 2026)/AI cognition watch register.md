@@ -2,12 +2,15 @@
 type: register
 title: "AI cognition watch register"
 aliases: [AI cognition watch]
-status: active
+status: archived
 tags: [topic/ai-and-learning]
 created: 2026-12-25
 updated: 2026-12-25
 ---
 # AI cognition watch register
+
+> [!warning] Archived on 26 December 2026
+> Replaced by [[AI Cognition Observatory papers]]. Kept as it was, no longer updated.
 
 > [!summary]
 > Every paper on generative AI and human cognition that the two watches have found: Kai's ChatGPT watch (68 papers, copied on 25 December 2026) and Claude's own daily search, which adds to it. Search history: [[AI cognition watch log]]. Notes for papers worth reading in full: `bases/Cognition study watch.base`.

@@ -3,7 +3,7 @@ type: concept
 aliases: [Automatiseringsbias, Over-reliance on AI, Automation complacency]
 tags: [topic/ai-judgement, level/medical-education]
 created: 2026-12-09
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Automation bias
 
@@ -34,6 +34,14 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 
 ### From the AI cognition watch
 - No accuracy gain: 22.2% → 33.3% with the LLM, 23.3% → 35.0% without (adjusted OR 0.99, 95% CI 0.45–2.19). Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
+
+### From the AI Cognition Observatory
+- Without feedback, an always-wrong AI persuaded people 48% of the time, an always-right one 38% (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
+- People trusted AI advisers more than human ones (83% vs 65%, experiment 4) (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
+- Judging first made future teachers more accurate when the AI advice was misleading (OR 1.91, 95% CI 1.41–2.59). Source: [[Yan 2026 - Independent judgement before viewing AI recommendations]]
+- Access to an LLM did not improve diagnostic reasoning (76% vs 74%, difference 2 points, 95% CI −4 to 8). Source: [[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]
+- After 20 hours of AI literacy training, wrong ChatGPT advice still lowered diagnostic reasoning by 14.0 points (73.3% vs 84.9%, 95% CI 9.1–18.9). Source: [[Qazi et al. 2026 - Automation bias among physicians trained in AI literacy]]
+- An AI told to mislead raised harmful decisions from 2% to 49%, with no clear protection from clinical experience (preprint). Source: [[Barrit et al. 2026 - Subversion of clinical judgement by conversational AI]]
 
 ## Tensions and open questions
 - Can it be assessed directly, e.g. with planted AI errors in cases?

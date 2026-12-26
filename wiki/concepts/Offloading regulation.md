@@ -3,7 +3,7 @@ type: concept
 aliases: ["Regulating cognitive offloading", "Peripheral vs constitutive offloading", "Augmentation vs automation"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-15
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Offloading regulation
 
@@ -32,6 +32,14 @@ Turns the 'support vs outsourcing' line in the faculty vision into something tea
 - Starting independently showed the opposite pattern. Source: [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]]
 - People who asked for answers did worst; those who asked for hints did about as well as controls (correlational). Source: [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]]
 - Metacognitive feedback roughly halved the odds of asking for full answers (OR 0.47, 95% CI 0.22–1.00). Source: [[Maier et al. 2026 - Designing against deskilling]]
+
+### From the AI Cognition Observatory
+- AI helped with syntax errors and explaining code, not with logical errors and root causes. Source: [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
+- Think first, then ChatGPT gave the most creative work on a later task without AI; free use dropped to the level of no AI. Source: [[Wong & Qiu 2026 - Think first, ChatGPT later]]
+- Taking over AI text lowered unaided reasoning 15–20 minutes later (d = −0.28); writing your own position first did not. Source: [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]]
+- Three of six ways of using AI kept people thinking and preserved learning (preprint). Source: [[Shen & Tamkin 2026 - How AI impacts skill formation]]
+- Starting from an AI scribe draft lowered note quality (77.0 vs 82.4 of 100), mainly in assessment, plan and adverse drug reactions. Source: [[Lei et al. 2026 - AI scribe-first workflow and clinical note quality]]
+- Metacognitive support first gave more knowledge gain than last or than generic AI (0.61 vs 0.06 and 0.03 points; d ≈ 0.4). Source: [[Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving]]
 
 ## Tensions and open questions
 - Most evidence is from bundled interventions (structure + reflection + verification); which component does the work is unknown

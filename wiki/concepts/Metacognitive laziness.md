@@ -3,7 +3,7 @@ type: concept
 aliases: ["Metacognitive offloading", "Metacognitieve luiheid"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Metacognitive laziness
 
@@ -24,6 +24,9 @@ Self-regulation is what lets students judge whether they have understood somethi
 
 ### From the cognition study watch (Dec 2026)
 - High AI assistance increased metacognitive disengagement (d = 0.67), partly via offloading. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
+
+### From the AI Cognition Observatory
+- Higher AI literacy went with less accurate self-judgement. Source: [[Fernandes et al. 2025 - AI makes you smarter but none the wiser]]
 
 ## Tensions and open questions
 - Can AI also scaffold metacognition instead of replacing it?
