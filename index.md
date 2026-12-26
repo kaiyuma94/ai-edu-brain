@@ -168,7 +168,7 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Kai - AI feedback tool pilot with Scorion and Eduface (2026)]]: closed pilot of an AI feedback tool; lessons on teacher demand and workflow fit
 - [[Kai - UG AI Education Leads network (Dec 2026)]]: UG faculties' AI priorities, CTL framework and roadmap
 - [[Kai - Cognition study watch 2026-12-15]]: weekly ChatGPT literature watch on GenAI and cognition (view: bases/Cognition study watch.base)
-- [[AI cognition watch register]]: all papers found by the ChatGPT watch and Claude's daily watch; search history in [[AI cognition watch log]]
+- [[AI Cognition Observatory papers]]: every paper in the AI Cognition Observatory by topic, refreshed weekly; replaces the archived [[AI cognition watch register]]
 - [[Kai - AI values workshop slides (NVMO version)]]
 - [[Kai - AI values workshops (Npuls grant idea, Dec 2026)]]
 - [[Kai - Position paper draft, AI-inclusive pedagogy (Dec 2026)]]
@@ -230,6 +230,33 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
+- [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
+- [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
+- [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]] (preprint)
+- [[Bergh et al. 2026 - Programming students' cognition with ChatGPT]] (preprint)
+- [[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]] (preprint)
+- [[Wong & Qiu 2026 - Think first, ChatGPT later]]
+- [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]]
+- [[Yan 2026 - Independent judgement before viewing AI recommendations]]
+- [[Walters & Tomaino 2026 - Large language models increase human overconfidence]] (preprint)
+- [[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]
+- [[Goh et al. 2025 - GPT-4 assistance for physician management reasoning]]
+- [[Shen & Tamkin 2026 - How AI impacts skill formation]] (preprint)
+- [[Fernandes et al. 2025 - AI makes you smarter but none the wiser]]
+- [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
+- [[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]] (preprint)
+- [[Qazi et al. 2026 - Automation bias among physicians trained in AI literacy]]
+- [[Barrit et al. 2026 - Subversion of clinical judgement by conversational AI]] (preprint)
+- [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]] (preprint)
+- [[Lei et al. 2026 - AI scribe-first workflow and clinical note quality]]
+- [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
+- [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]] (preprint)
+- [[Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving]]
+- [[Stadler et al. 2026 - ChatGPT vs Google in medical student scientific inquiry]]
+- [[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]
+- [[Shalong et al. 2024 - Custom GPT for self-directed learning in medical students]]
+- [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]
 - [[Fan et al. 2026 - Human-first learning]] (preprint)
 - [[Li et al. 2026 - Instructor-designed AI across 19 universities]] (preprint)
 - [[Kremer et al. 2026 - LLM decision support in rheumatology]]

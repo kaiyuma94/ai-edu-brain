@@ -3,7 +3,7 @@ type: concept
 aliases: ["Calibration", "Illusion of understanding", "Processing fluency", "Judgements of learning", "Kalibratie"]
 tags: [topic/ai-and-learning, topic/ai-judgement]
 created: 2026-12-15
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Metacognitive calibration
 
@@ -28,6 +28,13 @@ If students cannot tell what they learned, satisfaction, confidence and perceive
 - Overconfidence rose in both groups (16.3% → 23.9% with the LLM; 13.7% → 19.7% without). Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
 - Extraneous offloading predicted feeling more competent with ChatGPT later on. Source: [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]]
 - Calibration was worst in students who had completed the AI course. Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
+
+### From the AI Cognition Observatory
+- With feedback on accuracy, trust did follow quality (67% for the helpful model, 21% for the unhelpful one) (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
+- Access to an LLM raised overplacement (d = 0.20–0.75), overestimation (d = 0.39–0.57) and overprecision (d = 0.21–0.22) (preprint). Source: [[Walters & Tomaino 2026 - Large language models increase human overconfidence]]
+- Instructing the model to put forward what it does not know reduced confidence and overplacement (preprint). Source: [[Walters & Tomaino 2026 - Large language models increase human overconfidence]]
+- With AI, people scored three points higher than a norm group and overestimated themselves by four points. Source: [[Fernandes et al. 2025 - AI makes you smarter but none the wiser]]
+- Metacognitive support first gave more knowledge gain than last or than generic AI (0.61 vs 0.06 and 0.03 points; d ≈ 0.4). Source: [[Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving]]
 
 ## Tensions and open questions
 - Calibration measures vary (bias vs absolute error) and results differ by measure

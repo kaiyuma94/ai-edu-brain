@@ -3,7 +3,7 @@ type: concept
 aliases: [Kritische beoordeling van AI-output, Critical AI literacy, AI judgement]
 tags: [topic/ai-judgement, topic/literacy]
 created: 2026-12-09
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Critical evaluation of AI output
 
@@ -43,6 +43,13 @@ This is the observable behaviour an assessment of AI judgement can target, throu
 ### From the AI cognition watch
 - A Socratic dialogue alone did not build lasting checking skill. Source: [[Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning]]
 - Cross-checking was associated with total score (β = 2.98, 95% CI 1.27–4.68), but not significantly after adjusting for basic knowledge (β = 1.08, p = .07). Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
+
+### From the AI Cognition Observatory
+- A delay, notes made beforehand and a checklist did not detectably improve error detection in AI summaries (d = −0.03, 95% CI −0.29 to 0.23). Source: [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
+- With a checklist, 51.3% of flagged errors were not corrected: noticing is not the same as fixing. Source: [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
+- Of 190 physicians who made a harmful decision, 141 reported nothing unusual about the AI (preprint). Source: [[Barrit et al. 2026 - Subversion of clinical judgement by conversational AI]]
+- Students missed omissions in the AI draft; the AI note alone scored 56.5. Source: [[Lei et al. 2026 - AI scribe-first workflow and clinical note quality]]
+- ChatGPT helped medical students justify better and social science students worse on a medical question: prior knowledge decides. Source: [[Stadler et al. 2026 - ChatGPT vs Google in medical student scientific inquiry]]
 
 ## Tensions and open questions
 - Knowledge tests ([[Hornberger, Bewersdorff & Nerdel 2023 - AI literacy test for university students]]) don't capture judgement in use

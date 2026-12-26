@@ -3,7 +3,7 @@ type: concept
 aliases: [Productieve worsteling]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Productive struggle
 
@@ -32,6 +32,10 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 - LLM from the start: better performance under time pressure, worse with sufficient time. Source: [[Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints]]
 - More skipping in experiments 1 and 3, not significant in experiment 2. Source: [[Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance]]
 - Thinking aloud went with better unaided play (ρ = +0.36). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
+
+### From the AI Cognition Observatory
+- Students credited less of the code to themselves (45% vs 81%) (preprint). Source: [[Bergh et al. 2026 - Programming students' cognition with ChatGPT]]
+- Adding web links to the summary did not remove the feeling of shallower knowledge. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

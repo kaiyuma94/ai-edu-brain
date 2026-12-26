@@ -1,0 +1,1252 @@
+{
+ "comparisons": [
+  "claude-2026-12-25-1",
+  "claude-2026-12-25-2",
+  "claude-2026-12-25-4",
+  "collaboration-1",
+  "collaboration-4",
+  "collaboration-5",
+  "confidence-1",
+  "confidence-5",
+  "effort-2",
+  "effort-5",
+  "offloading-1",
+  "offloading-2",
+  "offloading-4",
+  "offloading-5",
+  "performance-learning-1",
+  "performance-learning-2",
+  "performance-learning-3",
+  "reliance-2",
+  "reliance-3",
+  "reliance-6",
+  "retention-transfer-2",
+  "retention-transfer-3",
+  "retention-transfer-4",
+  "retention-transfer-6",
+  "search-depth-4",
+  "skills-work-4",
+  "skills-work-5"
+ ],
+ "papers": {
+  "arxiv:2201.06796": {
+   "decided": "2026-12-26",
+   "seen": "bfe86b23edce",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2401.13481": {
+   "decided": "2026-12-26",
+   "seen": "308556a5b53a",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2403.11164": {
+   "decided": "2026-12-26",
+   "seen": "43b8089a372b",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2405.00623": {
+   "decided": "2026-12-26",
+   "seen": "34c4d6f54d17",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2407.09975": {
+   "decided": "2026-12-26",
+   "seen": "5df7b1ac13c0",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2408.00024": {
+   "decided": "2026-12-26",
+   "seen": "6597b7dbc1b9",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2409.15981": {
+   "decided": "2026-12-26",
+   "seen": "02f794f6c82c",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2410.03017": {
+   "decided": "2026-12-26",
+   "note": "Wang, Ribeiro et al. 2024 - Tutor CoPilot",
+   "seen": "a67c37805e44"
+  },
+  "arxiv:2502.08554": {
+   "decided": "2026-12-26",
+   "seen": "80012122e01a",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2505.02151": {
+   "decided": "2026-12-26",
+   "seen": "63125e97da20",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2506.08872": {
+   "decided": "2026-12-26",
+   "note": "Kosmyna et al. 2025 - Your brain on ChatGPT",
+   "seen": "60d15bf4ec2f"
+  },
+  "arxiv:2506.10051": {
+   "decided": "2026-12-26",
+   "seen": "6baad485b1be",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2509.16778": {
+   "decided": "2026-12-26",
+   "seen": "d5218f3c6d5e",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2510.23324": {
+   "decided": "2026-12-26",
+   "seen": "09f1f34554f7",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2510.27681": {
+   "decided": "2026-12-26",
+   "seen": "658af3030277",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2511.02922": {
+   "decided": "2026-12-26",
+   "seen": "047f2024e8a5",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2601.20245": {
+   "decided": "2026-12-26",
+   "note": "Shen & Tamkin 2026 - How AI impacts skill formation",
+   "seen": "7a1ae69439a0"
+  },
+  "arxiv:2604.04721": {
+   "decided": "2026-12-26",
+   "note": "Liu et al. 2026 - AI assistance reduces persistence and hurts independent performance",
+   "seen": "5a168b7f499e"
+  },
+  "arxiv:2604.18538": {
+   "decided": "2026-12-26",
+   "seen": "6352265aee7c",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2605.21629": {
+   "decided": "2026-12-26",
+   "note": "Rismanchian et al. 2026 - Faster completion, less learning",
+   "seen": "53acdc84f8b2"
+  },
+  "arxiv:2605.23177": {
+   "decided": "2026-12-26",
+   "seen": "b60cb57610fc",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2606.11669": {
+   "decided": "2026-12-26",
+   "seen": "6a7c6e7b48bf",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "arxiv:2609.20143": {
+   "decided": "2026-12-26",
+   "note": "Maier et al. 2026 - Designing against deskilling",
+   "seen": "05a9d23c7b78"
+  },
+  "arxiv:2609.21194": {
+   "decided": "2026-12-26",
+   "note": "Bergh et al. 2026 - Programming students' cognition with ChatGPT",
+   "seen": "ffd70c8fd7fb"
+  },
+  "arxiv:2609.39518": {
+   "decided": "2026-12-26",
+   "seen": "a401dfdba3b3",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "arxiv:2610.01518": {
+   "decided": "2026-12-26",
+   "seen": "d3653d25c038",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2610.07097": {
+   "decided": "2026-12-26",
+   "seen": "25cc0aa94f0e",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2610.07800": {
+   "decided": "2026-12-26",
+   "seen": "b96db9fb079e",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2610.09400": {
+   "decided": "2026-12-26",
+   "seen": "b6e416794207",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "arxiv:2610.09547": {
+   "decided": "2026-12-26",
+   "note": "Li et al. 2026 - Conversational behaviours predict unassisted performance",
+   "seen": "54d3fdddfdf2"
+  },
+  "arxiv:2610.12755": {
+   "decided": "2026-12-26",
+   "seen": "5e8b5cb33f95",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2610.14660": {
+   "decided": "2026-12-26",
+   "seen": "ac18aeb34bd4",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2610.30945": {
+   "decided": "2026-12-26",
+   "note": "Kewenig et al. 2026 - Metacognitive scaffolds create productive friction",
+   "seen": "cc84392ac613"
+  },
+  "arxiv:2610.31481": {
+   "decided": "2026-12-26",
+   "note": "Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)",
+   "seen": "961e916ab36c"
+  },
+  "arxiv:2610.37862": {
+   "decided": "2026-12-26",
+   "seen": "dad71d0fe940",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.02087": {
+   "decided": "2026-12-26",
+   "seen": "adc6cf22747a",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.09269": {
+   "decided": "2026-12-26",
+   "seen": "0472f8f4cc31",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "arxiv:2611.12019": {
+   "decided": "2026-12-26",
+   "seen": "aa1a6989b6b9",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.14833": {
+   "decided": "2026-12-26",
+   "note": "Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong",
+   "seen": "06281cf51491"
+  },
+  "arxiv:2611.14901": {
+   "decided": "2026-12-26",
+   "seen": "885f25dd9250",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.16667": {
+   "decided": "2026-12-26",
+   "seen": "3c379d4aabe1",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.19099": {
+   "decided": "2026-12-26",
+   "note": "Li et al. 2026 - Instructor-designed AI across 19 universities",
+   "seen": "a332360ad464"
+  },
+  "arxiv:2611.19652": {
+   "decided": "2026-12-26",
+   "seen": "7798339f6bb9",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.24216": {
+   "decided": "2026-12-26",
+   "seen": "0b4a636ad3ed",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.26663": {
+   "decided": "2026-12-26",
+   "seen": "671e98240215",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2611.28951": {
+   "decided": "2026-12-26",
+   "seen": "f4685c8e75e0",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2612.05758": {
+   "decided": "2026-12-26",
+   "note": "Trattner et al. 2026 - Deciding before AI advice",
+   "seen": "4c288c7b633b"
+  },
+  "arxiv:2612.07938": {
+   "decided": "2026-12-26",
+   "seen": "09ca1ba26f9c",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2612.11295": {
+   "decided": "2026-12-26",
+   "seen": "19abd6cb06ef",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "arxiv:2612.21169": {
+   "decided": "2026-12-26",
+   "seen": "942d50ae0587",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2612.22620": {
+   "decided": "2026-12-26",
+   "note": "Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes",
+   "seen": "3ed985f6604b"
+  },
+  "arxiv:2612.26774": {
+   "decided": "2026-12-26",
+   "seen": "2d5252345009",
+   "skip": "Must-read, but about scam detection: outside the vault's scope"
+  },
+  "arxiv:2612.29127": {
+   "decided": "2026-12-26",
+   "seen": "e28427626680",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2612.33616": {
+   "decided": "2026-12-26",
+   "seen": "e5d188086416",
+   "skip": "first selection: overview is enough"
+  },
+  "arxiv:2612.37424": {
+   "decided": "2026-12-26",
+   "seen": "3141ecf44774",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1001/jamanetworkopen.2024.40969": {
+   "decided": "2026-12-26",
+   "note": "Goh et al. 2024 - Large language model influence on diagnostic reasoning",
+   "seen": "d6f47bd08534"
+  },
+  "doi:10.1002/pra2.1287": {
+   "decided": "2026-12-26",
+   "note": "Singh, Guan & Rieh 2025 - Enhancing critical thinking in generative AI search with metacognitive prompts",
+   "seen": "29aabbdb4b5f"
+  },
+  "doi:10.1007/s00330-024-10727-2": {
+   "decided": "2026-12-26",
+   "seen": "2a8a7782c4c8",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1007/s10639-024-13107-x": {
+   "decided": "2026-12-26",
+   "seen": "40dacb426b96",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1007/s10648-026-10118-7": {
+   "decided": "2026-12-26",
+   "note": "Wong & Qiu 2026 - Think first, ChatGPT later",
+   "seen": "35ea3dae2c58"
+  },
+  "doi:10.1007/s10648-026-10133-8": {
+   "decided": "2026-12-26",
+   "seen": "d30f5aba774d",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1007/s10956-026-10369-7": {
+   "decided": "2026-12-26",
+   "note": "Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring",
+   "seen": "8e4aa868a34a"
+  },
+  "doi:10.1007/s10956-026-10374-w": {
+   "decided": "2026-12-26",
+   "note": "Dietrich et al. 2026 - What makes learning with GenAI effective",
+   "seen": "54b7af9774e8"
+  },
+  "doi:10.1007/s40692-026-00410-4": {
+   "decided": "2026-12-26",
+   "note": "Albadarin et al. 2026 - AI-assisted debugging, learning and retention",
+   "seen": "7f7b7b5c28d6"
+  },
+  "doi:10.1007/s40692-026-00415-z": {
+   "decided": "2026-12-26",
+   "note": "Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help",
+   "seen": "8c6b531b1f57"
+  },
+  "doi:10.1007/s41599-023-02269-7": {
+   "decided": "2026-12-26",
+   "seen": "1afd66a66853",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.actpsy.2026.108130": {
+   "decided": "2026-12-26",
+   "seen": "ccaf63c741e1",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.caeai.2023.100198": {
+   "decided": "2026-12-26",
+   "seen": "c96422553ccb",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.caeai.2023.100199": {
+   "decided": "2026-12-26",
+   "note": "Meyer et al. 2024 - AI-generated feedback increases text revision and motivation",
+   "seen": "0237565bcfc7"
+  },
+  "doi:10.1016/j.chb.2024.108386": {
+   "decided": "2026-12-26",
+   "note": "Stadler, Bannert & Sailer 2024 - Cognitive ease at a cost",
+   "seen": "f843d35c2111"
+  },
+  "doi:10.1016/j.chb.2025.108779": {
+   "decided": "2026-12-26",
+   "note": "Fernandes et al. 2025 - AI makes you smarter but none the wiser",
+   "seen": "8d77e8961a94"
+  },
+  "doi:10.1016/j.compedu.2024.105031": {
+   "decided": "2026-12-26",
+   "seen": "da70c7231d78",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.compedu.2026.105802": {
+   "decided": "2026-12-26",
+   "note": "Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving",
+   "seen": "6bb246495fbf"
+  },
+  "doi:10.1016/j.forsciint.2026.113152": {
+   "decided": "2026-12-26",
+   "seen": "93f2901e0e1e",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.ipm.2026.105046": {
+   "decided": "2026-12-26",
+   "seen": "c46d35fca762",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.ssaho.2025.102287": {
+   "decided": "2026-12-26",
+   "note": "Barcaui 2025 - ChatGPT as a cognitive crutch",
+   "seen": "e7fc384906ea"
+  },
+  "doi:10.1016/j.stueduc.2025.101480": {
+   "decided": "2026-12-26",
+   "seen": "e7efb1424c3b",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.techsoc.2025.103087": {
+   "decided": "2026-12-26",
+   "seen": "01db143b1531",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1016/j.tsc.2026.102422": {
+   "decided": "2026-12-26",
+   "seen": "f0bf1b7e8418",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1037/apl0001296": {
+   "decided": "2026-12-26",
+   "seen": "0a4cfa543e5d",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1037/mac0000254": {
+   "decided": "2026-12-26",
+   "seen": "b0376ae4ae81",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41562-024-01953-1": {
+   "decided": "2026-12-26",
+   "seen": "88c9834210e2",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41562-026-02566-6": {
+   "decided": "2026-12-26",
+   "note": "Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers",
+   "seen": "1bbab0f6af3c"
+  },
+  "doi:10.1038/s41591-024-03456-y": {
+   "decided": "2026-12-26",
+   "note": "Goh et al. 2025 - GPT-4 assistance for physician management reasoning",
+   "seen": "c9e2d0878ef8"
+  },
+  "doi:10.1038/s41591-026-04765-0": {
+   "decided": "2026-12-26",
+   "seen": "a08b11820ab3",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41598-023-31341-0": {
+   "decided": "2026-12-26",
+   "seen": "404960e2dc19",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41598-024-69423-2": {
+   "decided": "2026-12-26",
+   "seen": "7ea4cc29bc41",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41598-025-97652-6": {
+   "decided": "2026-12-26",
+   "note": "Kestin et al. 2025 - AI tutoring outperforms in-class active learning",
+   "seen": "a88168f1e86a"
+  },
+  "doi:10.1038/s41598-025-98385-2": {
+   "decided": "2026-12-26",
+   "seen": "b6708bf09988",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s41598-026-78577-0": {
+   "decided": "2026-12-26",
+   "note": "Liu et al. 2026 - GenAI-assisted design problem exploration",
+   "seen": "dfb32bfe33c7"
+  },
+  "doi:10.1038/s41598-026-80733-5": {
+   "decided": "2026-12-26",
+   "note": "Xing et al. 2026 - Source transparency and accuracy warnings",
+   "seen": "05e53e3f221d"
+  },
+  "doi:10.1038/s41598-026-81859-2": {
+   "decided": "2026-12-26",
+   "note": "Xiao et al. 2026 - Brief instruction improves learning-oriented prompting",
+   "seen": "122d664b4774"
+  },
+  "doi:10.1038/s41746-026-03083-6": {
+   "decided": "2026-12-26",
+   "note": "Yang et al. 2026 - Multi-agent AI patient for clinical interview training",
+   "seen": "7e2e3a41f0ce"
+  },
+  "doi:10.1038/s41746-026-03111-5": {
+   "decided": "2026-12-26",
+   "seen": "270323ef72d4",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1038/s42256-024-00976-7": {
+   "decided": "2026-12-26",
+   "seen": "687a90018c95",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1056/aioa2501001": {
+   "decided": "2026-12-26",
+   "note": "Qazi et al. 2026 - Automation bias among physicians trained in AI literacy",
+   "seen": "9de1ccd11b7f"
+  },
+  "doi:10.1073/pnas.2422633122": {
+   "decided": "2026-12-26",
+   "note": "Bastani et al. 2025 - Generative AI without guardrails can harm learning",
+   "seen": "5f97cc5c7ff3"
+  },
+  "doi:10.1080/03075079.2024.2316881": {
+   "decided": "2026-12-26",
+   "seen": "a84fefb3df72",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1080/2331186x.2024.2410101": {
+   "decided": "2026-12-26",
+   "seen": "f0015255c877",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1088/1361-6552/aeb63d": {
+   "decided": "2026-12-26",
+   "seen": "7727ef50533e",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1093/ehjdh/ztag188.158": {
+   "decided": "2026-12-26",
+   "seen": "553c7c57036d",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1093/pnasnexus/pgag353": {
+   "decided": "2026-12-26",
+   "seen": "97a9373d3982",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1093/postmj/qgae170": {
+   "decided": "2026-12-26",
+   "note": "Çiçek et al. 2025 - ChatGPT versus expert feedback on clinical reasoning",
+   "seen": "82a20285a946"
+  },
+  "doi:10.1111/bjet.13454": {
+   "decided": "2026-12-26",
+   "seen": "8b4c6f9aef36",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1111/bjet.13544": {
+   "decided": "2026-12-26",
+   "note": "Fan et al. 2025 - Beware of metacognitive laziness",
+   "seen": "c578bdc62906"
+  },
+  "doi:10.1111/bjet.13599": {
+   "decided": "2026-12-26",
+   "seen": "9cade55df8c7",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1111/cogs.70290": {
+   "decided": "2026-12-26",
+   "note": "Rao, Wu & Cai 2026 - A funny companion",
+   "seen": "8430419d63df"
+  },
+  "doi:10.1126/sciadv.adn5290": {
+   "decided": "2026-12-26",
+   "seen": "d72e35ddace7",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1126/science.adh2586": {
+   "decided": "2026-12-26",
+   "seen": "000deafcf56c",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1136/rmdopen-2026-007591": {
+   "decided": "2026-12-26",
+   "note": "Kremer et al. 2026 - LLM decision support in rheumatology",
+   "seen": "bc4c0d914d81"
+  },
+  "doi:10.1145/3411764.3445372": {
+   "decided": "2026-12-26",
+   "seen": "e6906e310aba",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3490099.3511105": {
+   "decided": "2026-12-26",
+   "seen": "877da71117a2",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3491101.3519665": {
+   "decided": "2026-12-26",
+   "seen": "fa9595e41486",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3544548.3580919": {
+   "decided": "2026-12-26",
+   "seen": "c328bfc9b263",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3544548.3581196": {
+   "decided": "2026-12-26",
+   "seen": "cece385af7d0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3576915.3623157": {
+   "decided": "2026-12-26",
+   "seen": "07201f94fe2a",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3586030": {
+   "decided": "2026-12-26",
+   "seen": "d46cd24fee35",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3597503.3639187": {
+   "decided": "2026-12-26",
+   "seen": "48c7715be109",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3613904.3642773": {
+   "decided": "2026-12-26",
+   "seen": "8977eb822086",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3617367": {
+   "decided": "2026-12-26",
+   "seen": "ea089f520db6",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3631802.3631806": {
+   "decided": "2026-12-26",
+   "seen": "0b4aa786c738",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3706598.3713778": {
+   "decided": "2026-12-26",
+   "note": "Lee et al. 2025 - The impact of generative AI on critical thinking",
+   "seen": "cf11aa7d1c97"
+  },
+  "doi:10.1145/3706598.3714097": {
+   "decided": "2026-12-26",
+   "seen": "4b861cc40ffb",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3706598.3714198": {
+   "decided": "2026-12-26",
+   "seen": "b4ca9209e02f",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3706599.3720123": {
+   "decided": "2026-12-26",
+   "seen": "e39710724ec0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1145/3708359.3712104": {
+   "decided": "2026-12-26",
+   "note": "Kazemitabaar et al. 2024 - Cognitive engagement techniques with AI-generated code",
+   "seen": "ba1c71f81d38"
+  },
+  "doi:10.1145/3834580.3838741": {
+   "decided": "2026-12-26",
+   "seen": "ca3d81d4941a",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1177/10711813261500039": {
+   "decided": "2026-12-26",
+   "seen": "9ac865149ce9",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "doi:10.1177/20552076261504553": {
+   "decided": "2026-12-26",
+   "seen": "8424610f21b0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s12909-025-07614-9": {
+   "decided": "2026-12-26",
+   "seen": "ae53cc18f171",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s12909-026-10217-7": {
+   "decided": "2026-12-26",
+   "seen": "cb2dbdba2fa8",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s12909-026-10504-3": {
+   "decided": "2026-12-26",
+   "note": "Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry",
+   "seen": "bd8c4f71ce8b"
+  },
+  "doi:10.1186/s12909-026-10856-w": {
+   "decided": "2026-12-26",
+   "note": "Wang et al. 2026 - iLN, a DeepSeek-based platform for teaching lupus nephritis",
+   "seen": "a4f49a76ef4f"
+  },
+  "doi:10.1186/s12912-026-05418-w": {
+   "decided": "2026-12-26",
+   "seen": "649c9cc9609b",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s12916-026-05464-w": {
+   "decided": "2026-12-26",
+   "seen": "8be891c8f0e5",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s40561-026-00478-6": {
+   "decided": "2026-12-26",
+   "note": "Yusuf et al. 2026 - When GenAI helps and when it hurts",
+   "seen": "922fe9571ca3"
+  },
+  "doi:10.1186/s40594-026-00652-9": {
+   "decided": "2026-12-26",
+   "note": "Huang et al. 2026 - From answer machine to collaborative partner",
+   "seen": "c19203a0fd2f"
+  },
+  "doi:10.1186/s40862-026-00474-w": {
+   "decided": "2026-12-26",
+   "note": "Huang & Sitler 2026 - Independent reproduction of AI-assisted writing",
+   "seen": "0cd0cfda2435"
+  },
+  "doi:10.1186/s41239-023-00425-2": {
+   "decided": "2026-12-26",
+   "seen": "170030c196ba",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s41239-024-00446-5": {
+   "decided": "2026-12-26",
+   "seen": "aeb2328736e0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1186/s41239-026-00628-3": {
+   "decided": "2026-12-26",
+   "note": "Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design",
+   "seen": "85d0abe58ab1"
+  },
+  "doi:10.1186/s41239-026-00632-7": {
+   "decided": "2026-12-26",
+   "note": "Lin et al. 2026 - Question-chain prompting in a GenAI environment",
+   "seen": "64b9995e9cb9"
+  },
+  "doi:10.1186/s41239-026-00645-2": {
+   "decided": "2026-12-26",
+   "seen": "55359885e004",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1287/orsc.2025.20702": {
+   "decided": "2026-12-26",
+   "seen": "1659700d699b",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1287/orsc.2025.21838": {
+   "decided": "2026-12-26",
+   "note": "Dell'Acqua et al. 2023 - Navigating the jagged technological frontier",
+   "seen": "99dd99c294c9"
+  },
+  "doi:10.1371/journal.pone.0304013": {
+   "decided": "2026-12-26",
+   "seen": "20a0e03949c4",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.1609/aies.v9i4.43310": {
+   "decided": "2026-12-26",
+   "seen": "32721b26718c",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.18235/0014578": {
+   "decided": "2026-12-26",
+   "seen": "54d3ce417ef0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-10247340/v1": {
+   "decided": "2026-12-26",
+   "seen": "c81f25114046",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-10463281/v1": {
+   "decided": "2026-12-26",
+   "note": "Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later",
+   "seen": "b800e266ae90"
+  },
+  "doi:10.21203/rs.3.rs-10545020/v1": {
+   "decided": "2026-12-26",
+   "note": "Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer",
+   "seen": "1e6a50147261"
+  },
+  "doi:10.21203/rs.3.rs-11115839/v1": {
+   "decided": "2026-12-26",
+   "seen": "03755a21d947",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11340513/v1": {
+   "decided": "2026-12-26",
+   "seen": "29988a7e5baa",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11351646/v1": {
+   "decided": "2026-12-26",
+   "seen": "d41d05813a41",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11417031/v1": {
+   "decided": "2026-12-26",
+   "note": "Fan et al. 2026 - Human-first learning",
+   "seen": "ccd011a0c044"
+  },
+  "doi:10.21203/rs.3.rs-11512296/v1": {
+   "decided": "2026-12-26",
+   "seen": "b89846f6f24d",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11558894/v1": {
+   "decided": "2026-12-26",
+   "seen": "f6562b56ceb2",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11821669/v1": {
+   "decided": "2026-12-26",
+   "seen": "0a2d456dcca0",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-11935565/v1": {
+   "decided": "2026-12-26",
+   "seen": "be191d2bda92",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.21203/rs.3.rs-12089847/v1": {
+   "decided": "2026-12-26",
+   "note": "Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation",
+   "seen": "44d965506d24"
+  },
+  "doi:10.2139/ssrn.7808663": {
+   "decided": "2026-12-26",
+   "note": "Walters & Tomaino 2026 - Large language models increase human overconfidence",
+   "seen": "db51d1997b67"
+  },
+  "doi:10.2147/amep.s650067": {
+   "decided": "2026-12-26",
+   "seen": "3fd9f2500e18",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.2196/102908": {
+   "decided": "2026-12-26",
+   "note": "Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study",
+   "seen": "0bd3e32c5278"
+  },
+  "doi:10.2196/105832": {
+   "decided": "2026-12-26",
+   "note": "Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students",
+   "seen": "5af01d4d0128"
+  },
+  "doi:10.2196/116661": {
+   "decided": "2026-12-26",
+   "note": "Lei et al. 2026 - AI scribe-first workflow and clinical note quality",
+   "seen": "a34e76c6576e"
+  },
+  "doi:10.2196/90938": {
+   "decided": "2026-12-26",
+   "seen": "7532969763de",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.2196/preprints.114435": {
+   "decided": "2026-12-26",
+   "seen": "23f2ceb6e514",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.2196/preprints.118577": {
+   "decided": "2026-12-26",
+   "note": "Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later",
+   "seen": "087b0181f599"
+  },
+  "doi:10.26300/y3f8-vh05": {
+   "decided": "2026-12-26",
+   "note": "Liu et al. 2026 - Course-integrated AI tutoring randomized university trial",
+   "seen": "7fda49a5b64b"
+  },
+  "doi:10.31234/f29hv_v1": {
+   "decided": "2026-12-26",
+   "seen": "bcbd8f930797",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "doi:10.31234/osf.io/83jum_v2": {
+   "decided": "2026-12-26",
+   "seen": "4da4ebd7af25",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "doi:10.31234/osf.io/yk25n_v1": {
+   "decided": "2026-12-26",
+   "note": "Shaw & Nave 2026 - Thinking fast, slow, and artificial",
+   "seen": "cdf535834138"
+  },
+  "doi:10.31757/euer.1011": {
+   "decided": "2026-12-26",
+   "note": "Stadler et al. 2026 - ChatGPT vs Google in medical student scientific inquiry",
+   "seen": "225af9fdb13b"
+  },
+  "doi:10.32996/ijllt.2026.9.12.11": {
+   "decided": "2026-12-26",
+   "seen": "69bc8505c568",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fcomp.2026.1974501": {
+   "decided": "2026-12-26",
+   "seen": "5d1b384c1aeb",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2023.1260843": {
+   "decided": "2026-12-26",
+   "seen": "9a6ff74ed5c3",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.1904842": {
+   "decided": "2026-12-26",
+   "seen": "44239f73d4e5",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.1906199": {
+   "decided": "2026-12-26",
+   "note": "Chen 2026 - Layer-sensitive cognitive offloading in AI-assisted writing",
+   "seen": "af6ad5ae45d4"
+  },
+  "doi:10.3389/fpsyg.2026.1910545": {
+   "decided": "2026-12-26",
+   "note": "Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows",
+   "seen": "26b56bdaa106"
+  },
+  "doi:10.3389/fpsyg.2026.1923236": {
+   "decided": "2026-12-26",
+   "seen": "8347e3bfcb71",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.1924393": {
+   "decided": "2026-12-26",
+   "seen": "855be03d544f",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.1926110": {
+   "decided": "2026-12-26",
+   "note": "Ren 2026 - College students' metacognitive awareness of generative-AI reliance",
+   "seen": "c6cd63882736"
+  },
+  "doi:10.3389/fpsyg.2026.1936522": {
+   "decided": "2026-12-26",
+   "note": "Yan 2026 - Independent judgement before viewing AI recommendations",
+   "seen": "40c33ade6eef"
+  },
+  "doi:10.3389/fpsyg.2026.1946196": {
+   "decided": "2026-12-26",
+   "seen": "f0c94e0f21ba",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.1948254": {
+   "decided": "2026-12-26",
+   "note": "Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use",
+   "seen": "262a1accf8db"
+  },
+  "doi:10.3389/fpsyg.2026.1975833": {
+   "decided": "2026-12-26",
+   "note": "Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality",
+   "seen": "8b7f24c2940f"
+  },
+  "doi:10.3389/fpsyg.2026.2003031": {
+   "decided": "2026-12-26",
+   "note": "Zhang 2026 - When AI makes learning feel effortless",
+   "seen": "9c8f27bdd478"
+  },
+  "doi:10.3389/fpsyg.2026.2007654": {
+   "decided": "2026-12-26",
+   "note": "Zhang et al. 2026 - Teacher-regulated generative AI in structured group tasks",
+   "seen": "d9c56632497d"
+  },
+  "doi:10.3389/fpsyg.2026.2016954": {
+   "decided": "2026-12-26",
+   "seen": "dd7c615f5874",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.2024512": {
+   "decided": "2026-12-26",
+   "seen": "6f906c07c8b7",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3389/fpsyg.2026.2024913": {
+   "decided": "2026-12-26",
+   "note": "Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision",
+   "seen": "00d03562847b"
+  },
+  "doi:10.3389/fpsyg.2026.2038588": {
+   "decided": "2026-12-26",
+   "note": "Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing",
+   "seen": "7cebaa96ccdd"
+  },
+  "doi:10.3389/frai.2026.2002139": {
+   "decided": "2026-12-26",
+   "note": "Ribeiro da Silva Junior et al. 2026 - PhysioExercise GPT 6-month follow-up",
+   "seen": "3ff9cd971490"
+  },
+  "doi:10.3390/app14104115": {
+   "decided": "2026-12-26",
+   "seen": "1416d689e90c",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/computers15110827": {
+   "decided": "2026-12-26",
+   "note": "Li 2026 - Scaffold or crutch, LLM practice in vocational education",
+   "seen": "94d8a95f9df2"
+  },
+  "doi:10.3390/computers15110855": {
+   "decided": "2026-12-26",
+   "seen": "64743b6cf45c",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/diagnostics16193241": {
+   "decided": "2026-12-26",
+   "seen": "c81d402ca4cc",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/educsci16040651": {
+   "decided": "2026-12-26",
+   "seen": "cd6fda9daacc",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/jintelligence14100248": {
+   "decided": "2026-12-26",
+   "seen": "299b3b35f83a",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/jintelligence14120313": {
+   "decided": "2026-12-26",
+   "seen": "10ce1e6751c4",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/jintelligence14120344": {
+   "decided": "2026-12-26",
+   "seen": "5e2d0343c543",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/math12050629": {
+   "decided": "2026-12-26",
+   "seen": "9fe8e6ca6e68",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3390/youth6040144": {
+   "decided": "2026-12-26",
+   "seen": "a385efb6c4e1",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3791/75542": {
+   "decided": "2026-12-26",
+   "seen": "ff86e8f3d95f",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3791/75967": {
+   "decided": "2026-12-26",
+   "seen": "8a8839fe77c3",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.3946/kjme.2026.219": {
+   "decided": "2026-12-26",
+   "seen": "0c872fdb1648",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.46328/ijte.607": {
+   "decided": "2026-12-26",
+   "seen": "7e6d31006d2a",
+   "skip": "first selection: overview is enough"
+  },
+  "doi:10.64898/2026.10.05.26364541": {
+   "decided": "2026-12-26",
+   "note": "Barrit et al. 2026 - Subversion of clinical judgement by conversational AI",
+   "seen": "d06cd98a5354"
+  },
+  "pmid:39139501": {
+   "decided": "2026-12-26",
+   "seen": "186d432b24e6",
+   "skip": "first selection: overview is enough"
+  },
+  "pmid:39425996": {
+   "decided": "2026-12-26",
+   "note": "Shalong et al. 2024 - Custom GPT for self-directed learning in medical students",
+   "seen": "33263f9f5c6d"
+  },
+  "pmid:40424023": {
+   "decided": "2026-12-26",
+   "seen": "34146c1937f2",
+   "skip": "first selection: overview is enough"
+  },
+  "pmid:40656250": {
+   "decided": "2026-12-26",
+   "seen": "d8667fac27f4",
+   "skip": "first selection: overview is enough"
+  },
+  "pmid:41051839": {
+   "decided": "2026-12-26",
+   "seen": "b0e55987a41a",
+   "skip": "first selection: overview is enough"
+  },
+  "pmid:41163786": {
+   "decided": "2026-12-26",
+   "note": "Melumad & Yun 2025 - Large language models versus web search on depth of learning",
+   "seen": "527a06ca85f6"
+  },
+  "pmid:42335853": {
+   "decided": "2026-12-26",
+   "note": "Zhang et al. 2026 - ChatGPT versus human instructor, retention, transfer and EEG",
+   "seen": "76b85abbf81d"
+  },
+  "url:https://academic.oup.com/qje/article/140/2/889/7990658": {
+   "decided": "2026-12-26",
+   "seen": "fdb95b654a86",
+   "skip": "first selection: overview is enough"
+  },
+  "url:https://aisel.aisnet.org/icis2026/user_engage/user_engage/24/": {
+   "decided": "2026-12-26",
+   "note": "Kelch 2026 - Fluent but false, the oversight-correction gap",
+   "seen": "e287d1c24bac"
+  },
+  "url:https://aisel.aisnet.org/treos_amcis2026/56/": {
+   "decided": "2026-12-26",
+   "seen": "389d1e48019e",
+   "skip": "not checked at the source in the observatory yet"
+  },
+  "url:https://cepr.org/publications/dp21577": {
+   "decided": "2026-12-26",
+   "note": "Strömberg, Lei & Wu 2026 - The generative AI learning penalty",
+   "seen": "ab64160c14ea"
+  },
+  "url:https://eric.ed.gov/?id=EJ1406952": {
+   "decided": "2026-12-26",
+   "seen": "10958de2b912",
+   "skip": "first selection: overview is enough"
+  },
+  "url:https://eric.ed.gov/?id=EJ1424887": {
+   "decided": "2026-12-26",
+   "seen": "66389ac252da",
+   "skip": "first selection: overview is enough"
+  },
+  "url:https://ginabai.github.io/publications/icseseet24_ChatGPTinIntro": {
+   "decided": "2026-12-26",
+   "seen": "1cbc9ba6c209",
+   "skip": "first selection: overview is enough"
+  },
+  "url:https://reproducibility.worldbank.org/catalog/419": {
+   "decided": "2026-12-26",
+   "note": "De Simone et al. 2025 - From chalkboards to chatbots",
+   "seen": "daaff6502b53"
+  },
+  "url:https://www.dangoldstein.com/papers/spatharioti_rothschild_goldstein_hofman_LLM_Search_CHI25.pdf": {
+   "decided": "2026-12-26",
+   "seen": "6d333ccae47e",
+   "skip": "first selection: overview is enough"
+  },
+  "url:https://www.iza.org/index.php/publications/dp/18792/experimental-evidence-on-the-learning-impact-of-generative-ai": {
+   "decided": "2026-12-26",
+   "note": "Contractor & Reyes 2026 - Experimental evidence on the learning impact of generative AI",
+   "seen": "f812cc695f69"
+  },
+  "url:https://www.mdpi.com/2076-328X/16/9/1671": {
+   "decided": "2026-12-26",
+   "note": "Fan & Chang 2026 - Telling students to evaluate does not make it happen",
+   "seen": "fd6f42e5b962"
+  },
+  "url:https://www.sciencedirect.com/science/article/pii/S0360131526000163": {
+   "decided": "2026-12-26",
+   "note": "Song et al. 2026 - GenAI-supported creative design and fNIRS",
+   "seen": "32f6ffa27f6a"
+  },
+  "url:https://www.sciencedirect.com/science/article/pii/S2666920X25001778": {
+   "decided": "2026-12-26",
+   "note": "Bassner et al. 2026 - Less stress, better scores, same learning",
+   "seen": "3ea94bd508b3"
+  }
+ },
+ "vault_only": [
+  {
+   "finding": "Two-wave panel (398, then 296 ChatGPT users aged 18–29): neither supportive nor task-central offloading predicted later critical thinking. Survey-based, abstract only; a null result with two waves is weak evidence of no effect.",
+   "id": "doi:10.31234/6e2d2",
+   "note": "Liebenwein, Wölfle & Schmuck 2026 - Support or substitution",
+   "title": "Liebenwein et al. — Support or Substitution? A Longitudinal Study of Extraneous and Intrinsic Cognitive Offloading to ChatGPT",
+   "url": "https://doi.org/10.31234/6e2d2"
+  },
+  {
+   "finding": "Experiment (393): an LLM available from the start helped critical thinking under time pressure and hurt it when there was enough time. One task; abstract only, no effect sizes seen. Older find (April).",
+   "id": "doi:10.1145/3772318.3791796",
+   "note": "Zhi, Kumar & Lee 2026 - LLM use and critical thinking under time constraints",
+   "title": "Zhi et al. — Investigating the Effects of LLM Use on Critical Thinking Under Time Constraints: Access Timing and Time Availability",
+   "url": "https://doi.org/10.1145/3772318.3791796"
+  },
+  {
+   "finding": "Preregistered three-country experiment (about 2,200): a Socratic LLM fact-check chatbot gave a small immediate gain (d = 0.10) that was gone after a week without it. Pooled decline borderline (p = .09); scripted dialogue.",
+   "id": "arxiv:2609.32739",
+   "note": "Jaidka et al. 2026 - Chatbot engagement does not always beget metalearning",
+   "title": "Jaidka et al. — Chatbot Engagement Does Not Always Beget Metalearning: Evidence from Three Countries",
+   "url": "https://arxiv.org/abs/2609.32739"
+  },
+  {
+   "finding": "Two preregistered experiments (200 and 198): an LLM adviser raised confidence and lowered effort; effects on understanding and on performance after withdrawal were mixed and depended on the scoring. Checked on the abstract only.",
+   "id": "arxiv:2610.00163",
+   "note": null,
+   "title": "Welsch — When the AI Leaves the Tailorshop",
+   "url": "https://arxiv.org/abs/2610.00163"
+  },
+  {
+   "finding": "Randomised (96 students, 4 weeks): an interface that makes students justify source use before inserting AI text improved an unaided essay by 1.38 of 20 points over a standard chatbot. No group without AI. Checked on the abstract only.",
+   "id": "doi:10.1016/j.caeo.2026.100434",
+   "note": null,
+   "title": "Aldamen et al. — SourceTrace: Designing epistemic friction for source-based argument writing",
+   "url": "https://doi.org/10.1016/j.caeo.2026.100434"
+  },
+  {
+   "finding": "Two experiments (562 in total): an expert assistant plus a peer-like agent that shows common errors gave the best unaided maths performance. Older find. Checked on the abstract only.",
+   "id": "arxiv:2604.02677",
+   "note": null,
+   "title": "Kumar et al. — Human Thinking under Plural LLM Assistance",
+   "url": "https://arxiv.org/abs/2604.02677"
+  },
+  {
+   "finding": "85 participants: a standard chatbot gave high perceived understanding with the lowest objective learning; guided hints gave the largest gains. Older find. Checked on the abstract only.",
+   "id": "doi:10.1145/3808045.3808055",
+   "note": null,
+   "title": "Eleftheriou, Pallis & Constantinides — Confidence Without Competence in AI-Assisted Knowledge Work",
+   "url": "https://doi.org/10.1145/3808045.3808055"
+  },
+  {
+   "finding": "Experiment (535) with four LLMs on reasoning items: confidence separated right from wrong answers less well with AI advice than without. Checked on the abstract only.",
+   "id": "arxiv:2609.16793",
+   "note": null,
+   "title": "Welsch et al. — Available but Unclaimed: Human-AI Synergy",
+   "url": "https://arxiv.org/abs/2609.16793"
+  },
+  {
+   "finding": "Lab experiment (92 doctoral students): AI made them faster and more accurate, with lower perceived learning. Learning itself was self-reported. Checked on the abstract only.",
+   "id": "doi:10.1016/j.techfore.2026.124989",
+   "note": null,
+   "title": "Meucci et al. — The AI dilemma in higher education",
+   "url": "https://doi.org/10.1016/j.techfore.2026.124989"
+  },
+  {
+   "finding": "One course, three strategies: asking only about own work gave the best result four weeks later, unrestricted AI the worst. Allocation is not described in the abstract. Checked on the abstract only.",
+   "id": "doi:10.3390/su182111277",
+   "note": null,
+   "title": "Li, Hu & Huang — A Request Protocol for Generative AI in Engineering Graphics",
+   "url": "https://doi.org/10.3390/su182111277"
+  },
+  {
+   "finding": "Reports a randomised trial (480 students): own answer first, then AI as challenger, beat unguided AI on a test 7–14 days later (g = 0.40). Posted on Figshare by a single author; look again if it is published. Checked on the abstract only.",
+   "id": "doi:10.6084/m9.figshare.35320918",
+   "note": null,
+   "title": "Zhu — Reflective-Verification Use of Generative AI in Accounting Learning",
+   "url": "https://doi.org/10.6084/m9.figshare.35320918"
+  }
+ ]
+}

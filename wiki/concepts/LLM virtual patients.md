@@ -3,7 +3,7 @@ type: concept
 aliases: ["Virtual patients", "AI patient actor", "AI simulated patient", "Virtuele patiënt"]
 tags: [level/medical-education, topic/tutoring]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-26
 ---
 # LLM virtual patients
 
@@ -23,6 +23,9 @@ Standardized patients are expensive and scarce; LLM patients allow unlimited, lo
 - Dental RCT: AI patients beat peer role-play for communication. Source: [[Xie et al. 2026 - AI virtual patients for dentist-patient communication training]]
 - Don't replicate real patients; best for foundational skills. Source: [[Masters et al. 2025 - AMEE Guide 178 AI in HPE assessment]]
 - Scenario A1 in Kai's tool: AI patient as extra practice, embedded in human feedback. Source: [[Kai - AI Onderwijs Herontwerp scenario collection]]
+
+### From the AI Cognition Observatory
+- An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy. Source: [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
 
 ## Tensions and open questions
 - Most outcomes are immediate; long-term clinical transfer unknown

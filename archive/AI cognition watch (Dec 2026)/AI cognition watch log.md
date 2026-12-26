@@ -1,11 +1,14 @@
 ---
 type: log
 title: "AI cognition watch log"
-status: active
+status: archived
 created: 2026-12-25
 updated: 2026-12-25
 ---
 # AI cognition watch log
+
+> [!warning] Archived on 26 December 2026
+> Replaced by [[AI Cognition Observatory papers]]. Kept as it was, no longer updated.
 
 Search history of Claude's daily watch. Papers are in the [[AI cognition watch register]]. ChatGPT's own search log is in `raw/my-archive/Cognition study watch/2026-12-25 ChatGPT handoff/`.
 

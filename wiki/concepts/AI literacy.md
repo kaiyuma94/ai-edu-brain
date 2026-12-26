@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-geletterdheid, Applied AI literacy]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # AI literacy
 
@@ -46,8 +46,13 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 - Brief structured AI training improved error correction (d = 0.81) (unverified). Source: [[Huang et al. 2026 - From answer machine to collaborative partner]]
 - Instruction improved prompting skill durably, scaling with ICAP engagement level. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
 
+### From the AI Cognition Observatory
+- Higher AI literacy went with less accurate self-judgement. Source: [[Fernandes et al. 2025 - AI makes you smarter but none the wiser]]
+- After 20 hours of AI literacy training, wrong ChatGPT advice still lowered diagnostic reasoning by 14.0 points (73.3% vs 84.9%, 95% CI 9.1–18.9). Source: [[Qazi et al. 2026 - Automation bias among physicians trained in AI literacy]]
+
 ## Tensions and open questions
 - Several old-vault notes (peer review of a scoping review) will add to this page.
+- Does AI literacy protect against wrong AI advice? Higher literacy went with less accurate self-judgement ([[Fernandes et al. 2025 - AI makes you smarter but none the wiser]]), and trained physicians still followed planted errors ([[Qazi et al. 2026 - Automation bias among physicians trained in AI literacy]], no untrained group).
 
 ## Related
 - [[Teacher professional development for AI]]

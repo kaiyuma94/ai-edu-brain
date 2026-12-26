@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Cognitive offloading
 
@@ -42,6 +42,10 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Neither extraneous nor intrinsic offloading predicted later critical thinking. Source: [[Liebenwein, Wölfle & Schmuck 2026 - Support or substitution]]
 - Amount of AI use was not positively associated with performance. Source: [[Kurç, Dansuk & Tunalı 2026 - Verification behaviour and calibration in physiotherapy students]]
 - AI access alone did not significantly lower unaided performance (OR 0.80, 95% CI 0.42–1.51). Source: [[Maier et al. 2026 - Designing against deskilling]]
+
+### From the AI Cognition Observatory
+- Learning from LLM summaries led to sparser, less original advice than web search, even with the same facts. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
+- Help from GPT-4o in spotting misinformation disappeared as soon as it was removed (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

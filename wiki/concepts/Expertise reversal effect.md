@@ -3,7 +3,7 @@ type: concept
 aliases: ["Expertise reversal"]
 tags: [topic/theory, topic/ai-and-learning]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Expertise reversal effect
 
@@ -14,6 +14,9 @@ Argues against one-size-fits-all AI support: guidance should adapt to prior know
 
 ## Evidence
 - Detailed AI guidance helps novices and hurts more expert students (unverified). Source: [[Yusuf et al. 2026 - When GenAI helps and when it hurts]]
+
+### From the AI Cognition Observatory
+- ChatGPT helped medical students justify better and social science students worse on a medical question: prior knowledge decides. Source: [[Stadler et al. 2026 - ChatGPT vs Google in medical student scientific inquiry]]
 
 ## Tensions and open questions
 - Only one (unverified) AI study so far

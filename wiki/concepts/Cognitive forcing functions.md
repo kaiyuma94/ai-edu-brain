@@ -3,7 +3,7 @@ type: concept
 aliases: ["Cognitive forcing", "Designed friction", "Friction-induced AI"]
 tags: [topic/ai-judgement, topic/theory]
 created: 2026-12-11
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Cognitive forcing functions
 
@@ -26,9 +26,16 @@ A concrete instructional and tool-design lever against [[Automation bias]], [[Co
 - A short no-AI retrieval attempt reduced positive calibration bias. Source: [[Zhang 2026 - When AI makes learning feel effortless]]
 - Scaffolds improved essay quality (watch: g = 0.29) and short-lag transfer after removal (g = 0.21). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 
+### From the AI Cognition Observatory
+- A delay, notes made beforehand and a checklist did not detectably improve error detection in AI summaries (d = −0.03, 95% CI −0.29 to 0.23). Source: [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
+- Think first, then ChatGPT gave the most creative work on a later task without AI; free use dropped to the level of no AI. Source: [[Wong & Qiu 2026 - Think first, ChatGPT later]]
+- Taking over AI text lowered unaided reasoning 15–20 minutes later (d = −0.28); writing your own position first did not. Source: [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]]
+- Judging first made future teachers more accurate when the AI advice was misleading (OR 1.91, 95% CI 1.41–2.59). Source: [[Yan 2026 - Independent judgement before viewing AI recommendations]]
+
 ## Tensions and open questions
 - Students dislike friction: risk that they route around it with unrestricted tools
 - Benefits larger for those who already like effortful thinking
+- **Studies disagree on "think first":** it helped later work or resistance to wrong advice in [[Wong & Qiu 2026 - Think first, ChatGPT later]], [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]] and [[Yan 2026 - Independent judgement before viewing AI recommendations]], but not delayed accuracy in [[Trattner et al. 2026 - Deciding before AI advice]] or error detection in [[Kelch 2026 - Fluent but false, the oversight-correction gap]]. Answering first occurs on both sides, so the task and the measure seem to matter.
 
 ## Related
 - [[Automation bias]]

@@ -3,7 +3,7 @@ type: concept
 aliases: ["Performance vs learning", "Comfort trap", "Prestatie-leren-dissociatie"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Performance–learning dissociation
 
@@ -60,10 +60,28 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Asking for the solution went with worse unaided play (ρ = −0.22) but better assisted play (ρ = +0.375). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
 - AI versus no AI made no difference to unaided performance (d = 0.08, p = .55). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
 
+### From the AI Cognition Observatory
+- No difference on the closed-book test right after the course; seven weeks later the authors report better retention without AI. Source: [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
+- Consultants scored higher on three data science tasks with ChatGPT, with no evidence of more technical knowledge without it. Source: [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
+- Better code with ChatGPT (89% vs 69%), lower recall straight away (41% vs 53%) and after 48 hours (39% vs 52%) (preprint). Source: [[Bergh et al. 2026 - Programming students' cognition with ChatGPT]]
+- A commercial 'learning mode' scored 13.0 points below teaching and 16.5 points below the ordinary chatbot on a test without AI, while worksheet scores were higher (g = 0.66) (preprint). Source: [[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]]
+- Think first, then ChatGPT gave the most creative work on a later task without AI; free use dropped to the level of no AI. Source: [[Wong & Qiu 2026 - Think first, ChatGPT later]]
+- Taking over AI text lowered unaided reasoning 15–20 minutes later (d = −0.28); writing your own position first did not. Source: [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]]
+- Learning a new library with AI lowered conceptual understanding, code reading and debugging, without a clear time gain (preprint). Source: [[Shen & Tamkin 2026 - How AI impacts skill formation]]
+- Learning from LLM summaries led to sparser, less original advice than web search, even with the same facts. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
+- Better written clinical reasoning with ChatGPT (median 9.50 vs 8.50 of 10), slightly worse one month later without it (difference 0.48 points, 95% CI 0.16–0.80) (preprint). Source: [[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]]
+- Socratic AI feedback beat direct answers on near transfer after seven days (OR 1.80, 95% CI 1.40–2.30) (preprint). Source: [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]
+- Help from GPT-4o in spotting misinformation disappeared as soon as it was removed (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
+- LLM practice: +5.1 points straight away, −4.1 points after three weeks without AI, but randomisation tests did not confirm the later loss (p = 0.21–0.33). Source: [[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]
+- A custom GPT in 12 weeks of problem-based training improved critical thinking (+7.11 points on the Cornell test, 95% CI 4.50–9.72). Source: [[Shalong et al. 2024 - Custom GPT for self-directed learning in medical students]]
+- A curriculum-aligned GPT improved preparation (10.3 vs 9.4 of 12) and group discussion, with no clear difference in retention. Source: [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]
+
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based
 - Effect depends on design: unrestricted chat vs scaffolded tutor
 - Which skills should be performed with AI anyway (and assessed that way)?
+- **Studies disagree:** an unrestricted chatbot lowered later scores without AI ([[Bastani et al. 2025 - Generative AI without guardrails can harm learning]]), while AI support designed by the teachers themselves raised them ([[Li et al. 2026 - Instructor-designed AI across 19 universities]]). The design may explain it, but neither trial tested that.
+- **Studies disagree on a delayed cost:** lower scores after 45 days ([[Barcaui 2025 - ChatGPT as a cognitive crutch]]) and one month ([[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]], weak evidence), unconfirmed after three weeks ([[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]), and better four-week transfer with structured use ([[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]).
 
 ## Related
 - [[Cognitive offloading]]

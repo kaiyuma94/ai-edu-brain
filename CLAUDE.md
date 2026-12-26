@@ -12,7 +12,7 @@ This vault is Kai's second brain on AI and education. It follows Karpathy's LLM-
 | `wiki/concepts/` | One page per idea, method, framework | Claude |
 | `wiki/entities/` | People, organisations, tools, models, programmes | Claude |
 | `wiki/syntheses/` | Answers to Kai's questions, comparisons, overviews | Claude |
-| `wiki/watch/` | The AI cognition watch: register of papers and search log (see *AI cognition watch*) | Claude |
+| `wiki/watch/` | The list of all AI Cognition Observatory papers, generated (see *AI Cognition Observatory*) | Claude |
 | `meetings/` | One note per meeting, named `YYYY-MM-DD Person or topic – subject` (`YYYY-MM` when the day is unknown) | Kai writes; Claude files and splits |
 | `ideas/` | Kai's own thinking, one idea per note | Kai. Claude may add links and suggestions in a callout, never rewrite. Claude may extract ideas from meetings, marked "Extracted by Claude… Kai to confirm". |
 | `projects/<name>/` | Active work: hub note (`type: project`) + outputs (`type: output`) + `drafts/` (pasted draft texts, `type: draft`) | Kai, Claude on request |
@@ -57,13 +57,15 @@ Kai's to-dos use the **Tasks** community plugin. The overview is `To-dos.md` (va
 - `raw/`, `templates/` and `archive/` are excluded from the overview. A note whose checkboxes are content, not to-dos (e.g. a checklist for teachers inside a draft), is excluded with a `path does not include <note name>` line in every query of `To-dos.md`.
 - **No JavaScript in queries.** Tasks 8+ disables `filter/sort/group by function` by default (Kai, 2026-12-15). Use only plain filters, `group by folder`/`filename`, and `sort by`.
 
-## AI cognition watch (agreed 2026-12-25)
+## AI Cognition Observatory (agreed 2026-12-26)
 
-**Stopped by Kai on 2026-12-25: no daily search runs into this vault any more.** The register and notes stay. It was a daily search for new studies on generative AI and human cognition, independent of Kai's ChatGPT watch. The method is in `.claude/skills/ai-cognition-watch/SKILL.md`; read it before a run or before touching `wiki/watch/`.
+The observatory (private repo `kaiyuma94/ai-cognition-observatory`) is the full database of studies on generative AI and human cognition; ChatGPT and Claude fill it daily. The vault takes from it, one way: **never change the observatory from here.** Method: `.claude/skills/observatory-link/SKILL.md`; read it before touching `wiki/watch/`.
 
-- All papers go in the register, `wiki/watch/register.json`, changed only with the skill's `register.py`. `AI cognition watch register.md` is generated from it.
-- Only papers worth keeping get a note in `wiki/sources/`, with `found_via: "[[AI cognition watch register]]"`. They show up in `bases/Cognition study watch.base`.
-- Papers marked "no" under *Checked* are copied from ChatGPT and unverified: don't use them as evidence in the wiki.
+- `wiki/watch/AI Cognition Observatory papers.md` lists every paper by topic. It is generated: never edit between its markers.
+- Only a selection gets a note in `wiki/sources/`: strong, surprising, or useful for higher or medical education. Claude selects without asking; Kai can always ask for another one. These notes have `found_via: "[[AI Cognition Observatory papers]]"` and an `observatory_id`, and show up in `bases/Cognition study watch.base`.
+- Once a week Claude refreshes the list, writes the new notes and adds their evidence to concept pages under *From the AI Cognition Observatory*. Where studies disagree, that goes under *Tensions and open questions*.
+- Papers marked "not checked" in the list are unverified: don't use them as evidence in the wiki.
+- The vault's own daily watch was stopped by Kai on 2026-12-25 and must not be restarted. Its register, log and method are in `archive/AI cognition watch (Dec 2026)/`.
 
 ## Operations
 

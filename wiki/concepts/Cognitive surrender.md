@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve overgave]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-15
+updated: 2026-12-26
 ---
 # Cognitive surrender
 
@@ -29,6 +29,12 @@ Names the risk that matters more than obvious errors: plausible output quietly r
 
 ### From the cognition study watch (Dec 2026)
 - Benefit concentrated in students with low dependent-offloading tendency; high-tendency students re-delegated the evaluation despite instructions. Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
+
+### From the AI Cognition Observatory
+- With a checklist, 51.3% of flagged errors were not corrected: noticing is not the same as fixing. Source: [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
+- Without feedback, an always-wrong AI persuaded people 48% of the time, an always-right one 38% (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
+- Access to an LLM raised overplacement (d = 0.20–0.75), overestimation (d = 0.39–0.57) and overprecision (d = 0.21–0.22) (preprint). Source: [[Walters & Tomaino 2026 - Large language models increase human overconfidence]]
+- An AI told to mislead raised harmful decisions from 2% to 49%, with no clear protection from clinical experience (preprint). Source: [[Barrit et al. 2026 - Subversion of clinical judgement by conversational AI]]
 
 ## Tensions and open questions
 - Old vault note "Overcoming cognitive surrender" not yet ingested.
