@@ -11,7 +11,7 @@ doi: "10.48550/arXiv.2601.20245"
 publication_status: "preprint"
 evidence: empirical
 design: "randomised experiments, learning a new programming library with or without AI"
-sample: "not stated in the abstract"
+sample: "52 programmers (per the observatory)"
 verified: true
 raw: "[[raw/papers/Shen & Tamkin 2026 - How AI impacts skill formation]]"
 read: abstract
@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "arxiv:2601.20245"
 tags: [topic/ai-and-learning, method/rct]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Shen & Tamkin 2026 - How AI impacts skill formation
 
@@ -29,6 +29,11 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - 52 programmers. The quiz without AI was 15.4 points lower on a scale of 100 (d = 0.74, p = .010), directly after the task.
+> - The six ways of using AI had two to seven people each, so that part only describes.
+> - The authors worked at Anthropic, which makes Claude. Claude wrote this note and the observatory record.
 
 ## Key claims
 - Learning a new library with AI lowered conceptual understanding, code reading and debugging, without a clear time gain → [[Deskilling, never-skilling and mis-skilling]] · [[Performance–learning dissociation]]

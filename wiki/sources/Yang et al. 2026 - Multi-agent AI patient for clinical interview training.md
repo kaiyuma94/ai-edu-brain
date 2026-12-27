@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.1038/s41746-026-03083-6"
 tags: [topic/ai-and-learning, method/rct, level/medical-education, topic/tutoring]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Yang et al. 2026 - Multi-agent AI patient for clinical interview training
 
@@ -29,6 +29,10 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26. The observatory agent read the full text; this note was written from the abstract and the observatory record.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - The control group only read cases and never practised with a simulated patient, so the AI group had also practised the exam format.
+> - The platform's own AI scored the exam, which had one case.
 
 ## Key claims
 - An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy → [[LLM virtual patients]] · [[Socratic questioning]]

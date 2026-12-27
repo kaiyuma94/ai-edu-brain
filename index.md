@@ -230,6 +230,12 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[EU 2026 - Digital Omnibus on AI]]
 - [[MIT 2026 - Report of the ad hoc committee on AI use in teaching, learning and research training]]: MIT institution-wide AI committee report
 ### Papers
+- [[Kumar et al. 2025 - Human creativity in the age of LLMs]]
+- [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]] (working paper)
+- [[Xue et al. 2026 - AI-assisted diagnostics teaching and six-month retention]]
+- [[Yanagita et al. 2026 - AI versus human standardized patient]]
+- [[Chen et al. 2026 - Metacognitive scaffolding for clinical reasoning beyond Socratic questioning]]
+- [[Dahmani et al. 2026 - AI before, after or throughout a task]] (preprint)
 - [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
 - [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
 - [[Kelch 2026 - Fluent but false, the oversight-correction gap]]
@@ -488,24 +494,24 @@ To-dos: [[To-dos]] (overview) and [[To-do inbox]] (quick capture).
 - [[Zhang et al. 2026 - Teacher-regulated generative AI in structured group tasks]]
 - [[Trattner et al. 2026 - Deciding before AI advice]] (preprint)
 - [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
-- [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]] (unverified)
+- [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]]
 - [[Ribeiro da Silva Junior et al. 2026 - PhysioExercise GPT 6-month follow-up]]
 - [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
 - [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
 - [[Zhang 2026 - When AI makes learning feel effortless]]
-- [[Xing et al. 2026 - Source transparency and accuracy warnings]] (unverified)
+- [[Xing et al. 2026 - Source transparency and accuracy warnings]]
 - [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
-- [[Huang et al. 2026 - From answer machine to collaborative partner]] (unverified)
+- [[Huang et al. 2026 - From answer machine to collaborative partner]]
 - [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]] (preprint)
 - [[Lin et al. 2026 - Question-chain prompting in a GenAI environment]] (unverified)
-- [[Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring]] (unverified)
-- [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]] (unverified)
+- [[Kim & Jho 2026 - Student-initiated questioning in LLM-based physics tutoring]]
+- [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]]
 - [[Liu et al. 2026 - GenAI-assisted design problem exploration]] (unverified)
 - [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
 - [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]] (preprint)
-- [[Yusuf et al. 2026 - When GenAI helps and when it hurts]] (unverified)
-- [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]] (unverified)
-- [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]] (unverified)
+- [[Yusuf et al. 2026 - When GenAI helps and when it hurts]]
+- [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
+- [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]]
 - [[Wang et al. 2026 - iLN, a DeepSeek-based platform for teaching lupus nephritis]] (unverified)
 - [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]] (working paper)
 - [[Song et al. 2026 - GenAI-supported creative design and fNIRS]] (unverified)

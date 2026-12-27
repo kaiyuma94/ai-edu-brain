@@ -3,7 +3,7 @@ type: concept
 aliases: [AI-geletterdheid, Applied AI literacy]
 tags: [topic/literacy]
 created: 2026-12-08
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # AI literacy
 
@@ -43,7 +43,7 @@ Stakeholders ask where it belongs in the curriculum and whether learning objecti
 
 ### From the cognition study watch (Dec 2026)
 - Complexity strengthens, AI literacy weakens the negative path. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
-- Brief structured AI training improved error correction (d = 0.81) (unverified). Source: [[Huang et al. 2026 - From answer machine to collaborative partner]]
+- Brief structured AI training improved error correction (d = 0.81). Source: [[Huang et al. 2026 - From answer machine to collaborative partner]]
 - Instruction improved prompting skill durably, scaling with ICAP engagement level. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
 
 ### From the AI Cognition Observatory

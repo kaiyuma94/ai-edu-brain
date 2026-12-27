@@ -19,7 +19,7 @@ status: ingested
 found_via: "[[AI cognition watch register]]"
 tags: [topic/ai-and-learning, topic/tutoring, topic/professional-development, method/rct, level/higher-ed]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Li et al. 2026 - Instructor-designed AI across 19 universities
 
@@ -28,6 +28,10 @@ updated: 2026-12-25
 
 > [!note] Read from: full text on arXiv, long PDFs read in part
 > Checked on 2026-12-25.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - Leaving out class-terms because their exams were not AI-proof was not preregistered.
+> - Teachers volunteered and got support. Students in comparison classes could still use AI on their own.
 
 ## Key claims
 - AI-proof exam scores +0.32 SD at student level (95% CI 0.06–0.59) and +0.26 SD at class level (95% CI 0.02–0.51) → [[Performance–learning dissociation]]

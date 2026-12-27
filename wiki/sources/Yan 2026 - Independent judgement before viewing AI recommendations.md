@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.3389/fpsyg.2026.1936522"
 tags: [topic/ai-and-learning, method/rct, level/higher-ed, topic/professional-development]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Yan 2026 - Independent judgement before viewing AI recommendations
 
@@ -30,8 +30,13 @@ updated: 2026-12-26
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
 
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - A test without AI two weeks later was inconclusive (p = .12).
+> - Not preregistered; twelve multiple-choice items with fixed texts, not a live AI.
+
 ## Key claims
 - Judging first made future teachers more accurate when the AI advice was misleading (OR 1.91, 95% CI 1.41–2.59) → [[Cognitive forcing functions]] · [[Automation bias]]
+- With correct advice, the order made no significant difference (OR 0.82, 95% CI 0.60–1.13; from the abstract) → [[Cognitive forcing functions]]
 - Caveats: One university, written scenarios with a fixed order. No evidence yet for real classroom decisions.
 
 ## Concepts and entities

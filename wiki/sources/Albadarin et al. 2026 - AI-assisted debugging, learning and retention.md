@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.1007/s40692-026-00410-4"
 tags: [topic/ai-and-learning, level/higher-ed]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Albadarin et al. 2026 - AI-assisted debugging, learning and retention
 
@@ -29,6 +29,9 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - The text says several times that students without AI scored higher after seven weeks (p < .001), but other statements contradict this and the tables could not be checked. The direction stays unsettled.
 
 ## Key claims
 - No difference on the closed-book test right after the course; seven weeks later the authors report better retention without AI → [[Performance–learning dissociation]]

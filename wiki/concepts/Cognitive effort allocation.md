@@ -3,7 +3,7 @@ type: concept
 aliases: ["Expected value of control", "Demand avoidance", "Law of less work", "Effort-based decision making"]
 tags: [topic/theory]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-27
 ---
 # Cognitive effort allocation
 
@@ -21,6 +21,9 @@ Explains offloading as a rational choice rather than laziness: when finishing th
 - Future identities motivate present effort when salient and actionable (theory). Source: [[Oyserman 2015 - Pathways to success through identity-based motivation]]
 - Effort rises when schoolwork is seen as an investment in a future identity (theory). Source: [[Destin & Oyserman 2010 - Incentivizing education]]
 - Study effort follows goal-based agendas (theory). Source: [[Ariel, Dunlosky & Bailey 2009 - Agenda-based regulation of study-time allocation]]
+
+### From the AI Cognition Observatory
+- Intensive AI use went with better work afterwards only when people also put in sustained effort themselves (association, working paper). Source: [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]]
 
 ## Tensions and open questions
 - Whether goal prioritisation causally changes AI delegation is untested (gap noted in the watch)

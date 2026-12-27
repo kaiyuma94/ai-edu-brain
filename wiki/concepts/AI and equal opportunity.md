@@ -3,7 +3,7 @@ type: concept
 aliases: [Kansengelijkheid, Equity, AI equity, Digital divide]
 tags: [topic/ethics, topic/policy]
 created: 2026-12-09
-updated: 2026-12-15
+updated: 2026-12-27
 ---
 # AI and equal opportunity
 
@@ -25,6 +25,9 @@ updated: 2026-12-15
 
 ### From the cognition study watch (Dec 2026)
 - Larger losses for first-generation students. Source: [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]
+
+### From the AI Cognition Observatory
+- With AI, the gap between higher- and lower-educated adults fell from 0.548 to 0.139 SD; without AI a sizable gap returned (working paper). Source: [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]]
 
 ## Tensions and open questions
 - Kai's faculty vision v1.1 still lacks the planned equity and fairness section: [[Faculty AI education vision]].

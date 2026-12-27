@@ -3,7 +3,7 @@ type: concept
 aliases: ["Performance vs learning", "Comfort trap", "Prestatie-leren-dissociatie"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-10
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Performance–learning dissociation
 
@@ -43,7 +43,7 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - AI-only learning scored below text-only on an independent test (unverified). Source: [[Dietrich et al. 2026 - What makes learning with GenAI effective]]
 - Small independent-performance gain with teacher-regulated AI (B = 0.506, p = .013; d = 0.196). Source: [[Zhang et al. 2026 - Teacher-regulated generative AI in structured group tasks]]
 - Same assisted performance, different independent outcome: the difference is in the process. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
-- Independent reproduction showed reduced lexical diversity and syntactic complexity (unverified). Source: [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]]
+- Independent reproduction showed reduced lexical diversity and syntactic complexity. Source: [[Huang & Sitler 2026 - Independent reproduction of AI-assisted writing]]
 - GPT group higher at 3 and 6 months, but baseline imbalance and unadjusted analysis. Source: [[Ribeiro da Silva Junior et al. 2026 - PhysioExercise GPT 6-month follow-up]]
 - High-fluency explanations tripled calibration bias (10.95 vs ~2–3). Source: [[Zhang 2026 - When AI makes learning feel effortless]]
 - Better three-day topic recall (watch: 64.6% vs 45.6%). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
@@ -75,6 +75,13 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - LLM practice: +5.1 points straight away, −4.1 points after three weeks without AI, but randomisation tests did not confirm the later loss (p = 0.21–0.33). Source: [[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]
 - A custom GPT in 12 weeks of problem-based training improved critical thinking (+7.11 points on the Cornell test, 95% CI 4.50–9.72). Source: [[Shalong et al. 2024 - Custom GPT for self-directed learning in medical students]]
 - A curriculum-aligned GPT improved preparation (10.3 vs 9.4 of 12) and group discussion, with no clear difference in retention. Source: [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]
+- Word puzzles without AI: 10.6 percentage points lower after coach-style guidance than after practice alone (95% CI 2.7 to 18.6). Source: [[Kumar et al. 2025 - Human creativity in the age of LLMs]]
+- Direct answers did not differ detectably from no AI on the same test (p = .68). Source: [[Kumar et al. 2025 - Human creativity in the age of LLMs]]
+- With AI, the gap between higher- and lower-educated adults fell from 0.548 to 0.139 SD; without AI a sizable gap returned (working paper). Source: [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]]
+- After the AI was removed, AI users did not do worse than controls, and lower-educated participants kept part of their gain (working paper). Source: [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]]
+- Residents taught with a structured programme that included an LLM reasoned better without AI (7.32 vs 5.12 of 10), but did not get the main diagnosis right significantly more often. Source: [[Wang et al. 2026 - Structured LLM-integrated framework for independent clinical reasoning in residency]]
+- Medical students taught with AI: no significant difference after the course, less knowledge lost after six months in two of three areas (+2.1 and +2.4 points; not randomised, AI access at the test unclear). Source: [[Xue et al. 2026 - AI-assisted diagnostics teaching and six-month retention]]
+- Understanding of the task straight afterwards did not differ detectably between AI workflows (preprint). Source: [[Dahmani et al. 2026 - AI before, after or throughout a task]]
 
 ## Tensions and open questions
 - Most studies are short-term, single-course and mostly lab-based
@@ -82,6 +89,8 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Which skills should be performed with AI anyway (and assessed that way)?
 - **Studies disagree:** an unrestricted chatbot lowered later scores without AI ([[Bastani et al. 2025 - Generative AI without guardrails can harm learning]]), while AI support designed by the teachers themselves raised them ([[Li et al. 2026 - Instructor-designed AI across 19 universities]]). The design may explain it, but neither trial tested that.
 - **Studies disagree on a delayed cost:** lower scores after 45 days ([[Barcaui 2025 - ChatGPT as a cognitive crutch]]) and one month ([[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]], weak evidence), unconfirmed after three weeks ([[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]), and better four-week transfer with structured use ([[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]).
+- **Earlier access without exam loss:** an AI proof tutor raised homework but made no detectable exam difference ([[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]), unlike the unguarded chatbot in [[Bastani et al. 2025 - Generative AI without guardrails can harm learning]]. Tool design and setting differ (university vs school), and the first study still leaves room for harm (95% CI −5.60 to 0.66).
+- **Delayed results in medical education point both ways:** less forgetting after six months in [[Xue et al. 2026 - AI-assisted diagnostics teaching and six-month retention]] (not randomised) and slightly lower scores after one month in [[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]] (raters hardly agreed). Both are weak, and they measured different things: knowledge and written reasoning.
 
 ## Related
 - [[Cognitive offloading]]

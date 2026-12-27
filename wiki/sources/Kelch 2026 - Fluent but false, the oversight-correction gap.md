@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "url:https://aisel.aisnet.org/icis2026/user_engage/user_engage/24/"
 tags: [topic/ai-and-learning]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Kelch 2026 - Fluent but false, the oversight-correction gap
 
@@ -29,6 +29,9 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract (via a page reader)
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - Preregistered. 42% of the participants found none of the errors.
 
 ## Key claims
 - A delay, notes made beforehand and a checklist did not detectably improve error detection in AI summaries (d = −0.03, 95% CI −0.29 to 0.23) → [[Cognitive forcing functions]] · [[Critical evaluation of AI output]]

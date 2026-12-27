@@ -19,7 +19,7 @@ status: ingested
 found_via: "[[AI cognition watch register]]"
 tags: [topic/ai-and-learning, method/rct, level/medical-education]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Fan et al. 2026 - Human-first learning
 
@@ -29,11 +29,16 @@ updated: 2026-12-25
 > [!note] Read from: abstract
 > Checked on 2026-12-25.
 
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - The final test came one week later and was a single task.
+> - Preregistered. The 107 excluded students had too little interaction or were suspected of using other AI.
+> - The scaffold is itself an AI tutor, so this compares kinds of AI, plus a group without support.
+
 ## Key claims
 - After AI was withdrawn: 24.6% correct for scaffold first vs 14.4% for assistant first (OR 2.19, 95% CI 1.15–4.14); unsupported students 9.0% → [[Performance–learning dissociation]]
 - During the later AI phase: 75.2% vs 66.0% (OR 1.73, 95% CI 1.12–2.68) → [[Offloading regulation]]
 - Adding the assistant after the scaffold lowered intrinsic load and raised metacognitive evaluation → [[Metacognitive calibration]]
-- Caveats: Preprint, read from the abstract only. 107 of 496 students were not analysed; accuracy without AI is low in every group; how long after withdrawal the final test took place is not stated in the abstract.
+- Caveats: Preprint, read from the abstract only. 107 of 496 students were not analysed; accuracy without AI is low in every group.
 
 ## Concepts and entities
 [[Performance–learning dissociation]] · [[Offloading regulation]] · [[Metacognitive calibration]]

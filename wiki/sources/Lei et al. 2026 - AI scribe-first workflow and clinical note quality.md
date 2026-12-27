@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.2196/116661"
 tags: [topic/ai-and-learning, level/medical-education]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Lei et al. 2026 - AI scribe-first workflow and clinical note quality
 
@@ -29,6 +29,9 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (read there as an abstract)
+> - 74.7% of the students worked from a ready-made AI draft.
 
 ## Key claims
 - Starting from an AI scribe draft lowered note quality (77.0 vs 82.4 of 100), mainly in assessment, plan and adverse drug reactions → [[Offloading regulation]] · [[Deskilling, never-skilling and mis-skilling]]

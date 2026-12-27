@@ -3,7 +3,7 @@ type: concept
 aliases: ["Hallucination detection", "Hallucination literacy", "Claim-level verification"]
 tags: [topic/ai-judgement, level/medical-education]
 created: 2026-12-11
-updated: 2026-12-15
+updated: 2026-12-27
 ---
 # AI hallucination literacy
 
@@ -22,7 +22,7 @@ In medical education this is a safety skill. Studies show that students and trai
 - Domain knowledge is the precondition for catching fabrications (conceptual). Source: [[Elstad 2024 - AI in education: rationale, principles, and instructional implications]]
 
 ### From the cognition study watch (Dec 2026)
-- Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (unverified). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
+- Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (the 22% from the study watch only). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
 
 ## Tensions and open questions
 - Can detection be trained, or does it mostly follow domain expertise?

@@ -3,7 +3,7 @@ type: concept
 aliases: [Automatiseringsbias, Over-reliance on AI, Automation complacency]
 tags: [topic/ai-judgement, level/medical-education]
 created: 2026-12-09
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Automation bias
 
@@ -27,7 +27,7 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - Misleading AI explanations lower novices' diagnostic accuracy; confidence does not flag it (RCT; read via blog). Source: [[Teng et al. 2026 - Impact of AI misinformation on diagnostic accuracy in novice medical students]]
 
 ### From the cognition study watch (Dec 2026)
-- Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (unverified). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
+- Source transparency + accuracy warnings: incorrect acceptance 45% → 21%, verification 22% → 52% (the 22% from the study watch only). Source: [[Xing et al. 2026 - Source transparency and accuracy warnings]]
 - Mostly acceptance of AI suggestions; reliance postures mostly 'high' in reflections. Source: [[Luo & Chen 2026 - Learner engagement with GenAI in legal translation revision]]
 - Perceived AI trustworthiness linked to easier semantic integration of AI language. Source: [[Rao, Wu & Cai 2026 - A funny companion]]
 - People with machine learning training trusted a classifier that was right for the wrong reason (snow, not wolves), until they saw an explanation. Source: [[Ribeiro, Singh & Guestrin 2016 - Why should I trust you]]
@@ -36,7 +36,7 @@ The failure mode that assessing AI judgement aims to prevent; especially relevan
 - No accuracy gain: 22.2% → 33.3% with the LLM, 23.3% → 35.0% without (adjusted OR 0.99, 95% CI 0.45–2.19). Source: [[Kremer et al. 2026 - LLM decision support in rheumatology]]
 
 ### From the AI Cognition Observatory
-- Without feedback, an always-wrong AI persuaded people 48% of the time, an always-right one 38% (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
+- Without feedback, an always-wrong AI persuaded people 48% of the time, an always-right one 38%, not a significant difference (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
 - People trusted AI advisers more than human ones (83% vs 65%, experiment 4) (preprint). Source: [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]]
 - Judging first made future teachers more accurate when the AI advice was misleading (OR 1.91, 95% CI 1.41–2.59). Source: [[Yan 2026 - Independent judgement before viewing AI recommendations]]
 - Access to an LLM did not improve diagnostic reasoning (76% vs 74%, difference 2 points, 95% CI −4 to 8). Source: [[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]

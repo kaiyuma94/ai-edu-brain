@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.3389/fpsyg.2026.1910545"
 tags: [topic/ai-and-learning, method/rct]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows
 
@@ -29,6 +29,11 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - Not preregistered. Taking over AI text was an instruction, so it shows an extreme and not typical use.
+> - Own position first vs taking over: +0.59 on a 7-point scale (d = 0.45). Own position first vs no AI: no significant difference.
+> - The group without AI had extra writing practice.
 
 ## Key claims
 - Taking over AI text lowered unaided reasoning 15–20 minutes later (d = −0.28); writing your own position first did not → [[Offloading regulation]] · [[Performance–learning dissociation]] · [[Cognitive forcing functions]]

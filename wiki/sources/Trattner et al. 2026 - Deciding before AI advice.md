@@ -18,7 +18,7 @@ status: ingested
 found_via: "[[Kai - Cognition study watch 2026-12-15]]"
 tags: [topic/ai-judgement, method/rct]
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-27
 ---
 # Trattner et al. 2026 - Deciding before AI advice
 
@@ -26,6 +26,9 @@ updated: 2026-12-15
 > Adults practised verifying ten health claims with the AI answer shown before their judgement, after it, or with no AI. About eight days later they judged sixteen new claims without AI. Judging first increased the feeling of owning the judgement, but delayed accuracy did not improve (67.2% vs 70.0% answer-first and 68.4% no AI).
 
 **Read from abstract only.** Treat claims as provisional.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - Ten practice claims only, and not externally preregistered. The study cannot show that the conditions are equal.
 
 ## Key claims
 - Own-judgement-first raised perceived ownership but not delayed independent accuracy (OR = 0.791, 95% CI 0.624–1.002, p = .052) → [[Cognitive forcing functions]] · [[Epistemic agency]]

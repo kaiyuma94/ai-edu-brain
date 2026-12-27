@@ -3,7 +3,7 @@ type: concept
 aliases: [Productieve worsteling]
 tags: [topic/curriculum-design]
 created: 2026-12-08
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Productive struggle
 
@@ -36,6 +36,7 @@ AI makes struggle easy to skip. Kai's reflection on the AI interview format sugg
 ### From the AI Cognition Observatory
 - Students credited less of the code to themselves (45% vs 81%) (preprint). Source: [[Bergh et al. 2026 - Programming students' cognition with ChatGPT]]
 - Adding web links to the summary did not remove the feeling of shallower knowledge. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
+- AI throughout a task lowered self-reported engagement and ownership; AI only afterwards did not differ significantly from no AI (preprint). Source: [[Dahmani et al. 2026 - AI before, after or throughout a task]]
 
 ## Tensions and open questions
 - Is the ownership effect substantive or habit?

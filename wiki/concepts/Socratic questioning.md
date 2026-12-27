@@ -3,7 +3,7 @@ type: concept
 aliases: [Socratisch vragen, Socratic tutor]
 tags: [topic/tutoring]
 created: 2026-12-08
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Socratic questioning
 
@@ -30,9 +30,12 @@ A design pattern for AI tutors and a role for teachers in questioning AI-generat
 - Socratic AI feedback beat direct answers on near transfer after seven days (OR 1.80, 95% CI 1.40–2.30) (preprint). Source: [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]
 - An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy. Source: [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
 - A curriculum-aligned GPT improved preparation (10.3 vs 9.4 of 12) and group discussion, with no clear difference in retention. Source: [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]
+- Word puzzles without AI: 10.6 percentage points lower after coach-style guidance than after practice alone (95% CI 2.7 to 18.6). Source: [[Kumar et al. 2025 - Human creativity in the age of LLMs]]
+- Socratic questioning by AI was sometimes experienced as endless and as knowledge testing (design study). Source: [[Chen et al. 2026 - Metacognitive scaffolding for clinical reasoning beyond Socratic questioning]]
 
 ## Tensions and open questions
 - **Studies disagree:** Socratic AI feedback beat direct answers after a week ([[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]), but a commercial "learning mode" that asks questions scored below an ordinary chatbot straight afterwards ([[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]]). Task, tool and timing differ.
+- **Guidance is not always better than answers:** coach-style guidance lowered later scores without AI in [[Kumar et al. 2025 - Human creativity in the age of LLMs]], while Socratic feedback helped after a week in [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]. The first used fixed, long guidance on short puzzles and tested after a minute.
 
 ## Related
 - [[Epistemic agency]]

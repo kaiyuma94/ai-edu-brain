@@ -3,7 +3,7 @@ type: concept
 aliases: [Schrijfproces, Cognitive process model of writing]
 tags: [topic/writing]
 created: 2026-12-09
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Writing as a process
 
@@ -21,6 +21,9 @@ If AI can produce the text (translating) and much of the planning, what remains 
 
 ### From the cognition study watch (Dec 2026)
 - Delayed AI-free transfer: structured +6.63 (95% CI 4.36–8.89) vs unstructured AI, +4.96 (3.32–6.60) vs conventional. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
+
+### From the AI Cognition Observatory
+- Texts became more alike with AI before or throughout; with AI afterwards they stayed closer to the variety without AI (preprint). Source: [[Dahmani et al. 2026 - AI before, after or throughout a task]]
 
 ## Tensions and open questions
 - Which parts of the process should be the student's own in lane 1, and which may be shared with AI in lane 2?

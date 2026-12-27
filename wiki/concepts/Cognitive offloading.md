@@ -3,7 +3,7 @@ type: concept
 aliases: [Cognitieve ontlasting, Offloading]
 tags: [topic/theory]
 created: 2026-12-09
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Cognitive offloading
 
@@ -33,7 +33,7 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 - Losses concentrated among students whose completion times suggest outsourcing; users who kept normal completion times lost little. Source: [[Strömberg, Lei & Wu 2026 - The generative AI learning penalty]]
 - +100 chatbot messages ≈ −3.02 exam points; lower self-efficacy predicted more chatbot use. Source: [[Chen et al. 2026 - Supporting or replacing students' reasoning (proof learning)]]
 - High AI assistance increased metacognitive disengagement (d = 0.67), partly via offloading. Source: [[Xiao, Men & Zhang 2026 - Metacognitive disengagement and knowledge innovation quality]]
-- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains (unverified). Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
+- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains. Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
 - Mixed: some creative gains, shallower design thinking in one condition (unverified). Source: [[Song et al. 2026 - GenAI-supported creative design and fNIRS]]
 - Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
 

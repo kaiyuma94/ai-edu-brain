@@ -3,7 +3,7 @@ type: concept
 aliases: [Samenwerkingspatronen mens-AI, Passive delegation vs partnership]
 tags: [topic/writing]
 created: 2026-12-09
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Human-AI collaboration patterns
 
@@ -19,13 +19,15 @@ The pattern, not just whether AI was used, seems to relate to quality and learni
 - Meta-analysis: combinations worse than best alone on average; gains for creative tasks and when humans are stronger. Source: [[Vaccaro, Almaatouq & Malone 2024 - When combinations of humans and AI are useful]]
 
 ### From the cognition study watch (Dec 2026)
-- Iterative evaluation–revision cycles associated with better products (unverified). Source: [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]]
+- Iterative evaluation–revision cycles associated with better products. Source: [[Fang et al. 2026 - Human-AI collaborative patterns in pre-service teachers' instructional design]]
 - Scaffolds shifted prompting from completion requests to critique and comparison. Source: [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
 
 ### From the AI Cognition Observatory
 - With AI they still performed below expert data scientists. Source: [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
 - Access to an LLM did not improve diagnostic reasoning (76% vs 74%, difference 2 points, 95% CI −4 to 8). Source: [[Goh et al. 2024 - Large language model influence on diagnostic reasoning]]
 - GPT-4 improved management reasoning (+6.5 points, 95% CI 2.7–10.2) and added about two minutes per case. Source: [[Goh et al. 2025 - GPT-4 assistance for physician management reasoning]]
+- Output was rated higher in all three AI workflows: before, after or throughout the task (4.71 to 5.08 vs 2.77 without AI) (preprint). Source: [[Dahmani et al. 2026 - AI before, after or throughout a task]]
+- AI throughout a task lowered self-reported engagement and ownership; AI only afterwards did not differ significantly from no AI (preprint). Source: [[Dahmani et al. 2026 - AI before, after or throughout a task]]
 
 ## Tensions and open questions
 - Correlation, not causation: stronger students may simply use AI better

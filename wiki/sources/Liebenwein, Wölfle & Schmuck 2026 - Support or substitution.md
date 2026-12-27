@@ -19,7 +19,7 @@ status: ingested
 found_via: "[[AI cognition watch register]]"
 tags: [topic/ai-and-learning, level/higher-ed]
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Liebenwein, Wölfle & Schmuck 2026 - Support or substitution
 
@@ -29,11 +29,14 @@ updated: 2026-12-25
 > [!note] Read from: abstract
 > Checked on 2026-12-25.
 
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - The second wave came one month after the first. Critical thinking was self-reported, and small effects could have been missed.
+
 ## Key claims
 - Neither extraneous nor intrinsic offloading predicted later critical thinking → [[Cognitive offloading]]
 - Extraneous offloading predicted feeling more competent with ChatGPT later on → [[Metacognitive calibration]]
 - Offers measures for the peripheral vs constitutive distinction → [[Offloading regulation]]
-- Caveats: Preprint, read from the abstract only. Survey measures, two waves, a quarter of participants lost; no significant association is not proof of no effect. The gap between waves is not in the abstract.
+- Caveats: Preprint, read from the abstract only. Survey measures, two waves, a quarter of participants lost; no significant association is not proof of no effect.
 
 ## Concepts and entities
 [[Cognitive offloading]] · [[Metacognitive calibration]] · [[Offloading regulation]]

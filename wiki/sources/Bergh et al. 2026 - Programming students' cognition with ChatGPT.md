@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "arxiv:2609.21194"
 tags: [topic/ai-and-learning, level/higher-ed]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Bergh et al. 2026 - Programming students' cognition with ChatGPT
 
@@ -29,6 +29,10 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - The ChatGPT group spent less time on the task (16.4 vs 24.1 minutes), which may explain part of the difference.
+> - The test asked what students remembered of their own solution, not how well they program.
 
 ## Key claims
 - Better code with ChatGPT (89% vs 69%), lower recall straight away (41% vs 53%) and after 48 hours (39% vs 52%) → [[Performance–learning dissociation]]

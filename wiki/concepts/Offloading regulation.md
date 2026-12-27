@@ -3,7 +3,7 @@ type: concept
 aliases: ["Regulating cognitive offloading", "Peripheral vs constitutive offloading", "Augmentation vs automation"]
 tags: [topic/ai-and-learning, topic/theory]
 created: 2026-12-15
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Offloading regulation
 
@@ -20,9 +20,9 @@ Turns the 'support vs outsourcing' line in the faculty vision into something tea
 - Delayed AI-free transfer: structured +6.63 (95% CI 4.36–8.89) vs unstructured AI, +4.96 (3.32–6.60) vs conventional. Source: [[Huang 2026 - Structured GenAI instructional package and delayed transfer in L2 writing]]
 - Benefit concentrated in students with low dependent-offloading tendency; high-tendency students re-delegated the evaluation despite instructions. Source: [[Fan & Chang 2026 - Telling students to evaluate does not make it happen]]
 - Higher team product scores with scaffolded AI. Source: [[Wang 2026 - Design-thinking scaffolds for learner-agency-preserving AI use]]
-- Argues for adaptive scaffolding that fades (unverified). Source: [[Yusuf et al. 2026 - When GenAI helps and when it hurts]]
-- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains (unverified). Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
-- Scaffolded AI in PBL improved application and case reasoning (unverified). Source: [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]]
+- Argues for matching AI support to what learners already know. Source: [[Yusuf et al. 2026 - When GenAI helps and when it hurts]]
+- Beneficial offloading: reducing extraneous load (language barrier) mediated learning gains. Source: [[Veng & Rutherford 2026 - Reduction in cognitive load mediates effect of GenAI chatbot help]]
+- Scaffolded AI in PBL went with better application and case reasoning (not randomised). Source: [[Sheng et al. 2026 - GenAI in cognitive apprenticeship PBL in biochemistry]]
 - Offloading is judged against the learning goal: peripheral vs constitutive operations (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
 - Components: partition discernment, calibrated monitoring, disciplinary verification, re-internalisation (unverified) (theory). Source: [[Nakamura 2026 - Augmentation or erosion]]
 
@@ -40,6 +40,7 @@ Turns the 'support vs outsourcing' line in the faculty vision into something tea
 - Three of six ways of using AI kept people thinking and preserved learning (preprint). Source: [[Shen & Tamkin 2026 - How AI impacts skill formation]]
 - Starting from an AI scribe draft lowered note quality (77.0 vs 82.4 of 100), mainly in assessment, plan and adverse drug reactions. Source: [[Lei et al. 2026 - AI scribe-first workflow and clinical note quality]]
 - Metacognitive support first gave more knowledge gain than last or than generic AI (0.61 vs 0.06 and 0.03 points; d ≈ 0.4). Source: [[Kozachek et al. 2026 - Order of scaffolding AI agents in problem solving]]
+- Intensive AI use went with better work afterwards only when people also put in sustained effort themselves (association, working paper). Source: [[Cruces et al. 2026 - Generative AI and education-based productivity gaps]]
 
 ## Tensions and open questions
 - Most evidence is from bundled interventions (structure + reflection + verification); which component does the work is unknown

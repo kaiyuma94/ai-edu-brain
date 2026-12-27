@@ -3,7 +3,7 @@ type: concept
 aliases: ["Cognitive forcing", "Designed friction", "Friction-induced AI"]
 tags: [topic/ai-judgement, topic/theory]
 created: 2026-12-11
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Cognitive forcing functions
 
@@ -31,6 +31,7 @@ A concrete instructional and tool-design lever against [[Automation bias]], [[Co
 - Think first, then ChatGPT gave the most creative work on a later task without AI; free use dropped to the level of no AI. Source: [[Wong & Qiu 2026 - Think first, ChatGPT later]]
 - Taking over AI text lowered unaided reasoning 15–20 minutes later (d = −0.28); writing your own position first did not. Source: [[Liu et al. 2026 - Borrowed or kept, self-generation-first and direct-adoption AI workflows]]
 - Judging first made future teachers more accurate when the AI advice was misleading (OR 1.91, 95% CI 1.41–2.59). Source: [[Yan 2026 - Independent judgement before viewing AI recommendations]]
+- When the AI advice was correct, judging first or later made no significant difference (OR 0.82, 95% CI 0.60–1.13). Source: [[Yan 2026 - Independent judgement before viewing AI recommendations]]
 
 ## Tensions and open questions
 - Students dislike friction: risk that they route around it with unrestricted tools

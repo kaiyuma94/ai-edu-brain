@@ -20,7 +20,7 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "arxiv:2611.14833"
 tags: [topic/ai-and-learning]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong
 
@@ -29,6 +29,10 @@ updated: 2026-12-26
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
+
+> [!note] Added 2026-12-27 from the AI Cognition Observatory (which read the full text)
+> - Four preregistered experiments. The difference without feedback (48% vs 38%) was not significant (p = .351).
+> - The AI was told to persuade and to mislead, unlike a normal chatbot. Short chats about trick questions.
 
 ## Key claims
 - Without feedback, an always-wrong AI persuaded people 48% of the time, an always-right one 38% → [[Cognitive surrender]] · [[Automation bias]]
