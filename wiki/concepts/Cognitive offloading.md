@@ -45,7 +45,7 @@ Separates deliberate, useful offloading from unexamined surrender. The vision's 
 
 ### From the AI Cognition Observatory
 - Learning from LLM summaries led to sparser, less original advice than web search, even with the same facts. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
-- Help from GPT-4o in spotting misinformation disappeared as soon as it was removed (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
+- Help from GPT-4o in spotting misinformation shrank once it was removed; whether any was left is unclear (p = .07 on the main measure, small effects on others) (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
 
 ## Tensions and open questions
 - When is offloading to AI support, and when outsourcing? (see [[AI pedagogy]])

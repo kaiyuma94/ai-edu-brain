@@ -25,7 +25,7 @@ updated: 2026-12-27
 # Albadarin et al. 2026 - AI-assisted debugging, learning and retention
 
 > [!summary]
-> Students debugged code with LLAMA or with traditional teaching. AI helped with syntax errors and speed, the control group did better on logical errors. A closed-book test straight afterwards showed no difference; the authors report better retention in the control group seven weeks later.
+> Students debugged code with LLAMA or with traditional teaching. AI helped with syntax errors and speed, the control group did better on logical errors. A closed-book test straight afterwards showed no difference; the paper contradicts itself on who remembered more seven weeks later.
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26.
@@ -34,7 +34,7 @@ updated: 2026-12-27
 > - The text says several times that students without AI scored higher after seven weeks (p < .001), but other statements contradict this and the tables could not be checked. The direction stays unsettled.
 
 ## Key claims
-- No difference on the closed-book test right after the course; seven weeks later the authors report better retention without AI → [[Performance–learning dissociation]]
+- No difference on the closed-book test right after the course; the result after seven weeks is unsettled → [[Performance–learning dissociation]]
 - AI helped with syntax errors and explaining code, not with logical errors and root causes → [[Offloading regulation]]
 - Caveats: Not randomised. The observatory notes that a table and a figure in the paper contradict each other on the seven-week result, so do not cite its direction as settled.
 

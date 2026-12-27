@@ -24,7 +24,7 @@ updated: 2026-12-27
 # Liu et al. 2026 - Course-integrated AI tutoring randomized university trial
 
 > [!summary]
-> University of Maryland trial of an AI tutor built into courses. Access lowered final grades by 0.37 SD and LMS participation by 0.90 SD, with larger losses for first-generation students. The tutor seems to pull students away from existing learning activities.
+> University of Maryland trial of an AI tutor built into courses. Access lowered final grades by 0.37 SD in exactly matched sections (less, and uncertain, in the full sample) and LMS participation by 0.90 SD, with larger losses for first-generation students. The tutor seems to pull students away from existing learning activities.
 
 **Read from abstract only.** Treat claims as provisional.
 
@@ -34,7 +34,7 @@ updated: 2026-12-27
 > - It is unknown whether exams were taken without AI.
 
 ## Key claims
-- AI tutor access: grades −0.37 SD, LMS participation −0.90 SD → [[Performance–learning dissociation]]
+- AI tutor access: grades −0.37 SD in exactly matched sections, LMS participation −0.90 SD → [[Performance–learning dissociation]]
 - Larger losses for first-generation students → [[AI and equal opportunity]]
 - Watch adds: only ~15% used the tutor, mostly for answers and explanations (not on abstract page)
 - Caveats: Low uptake; LMS participation is a proxy, not cognitive engagement. Working paper.

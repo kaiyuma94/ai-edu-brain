@@ -25,7 +25,7 @@ Standardized patients are expensive and scarce; LLM patients allow unlimited, lo
 - Scenario A1 in Kai's tool: AI patient as extra practice, embedded in human feedback. Source: [[Kai - AI Onderwijs Herontwerp scenario collection]]
 
 ### From the AI Cognition Observatory
-- An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy. Source: [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
+- An AI patient with a questioning tutor improved interview skills in a later exam without the tutor, not diagnostic accuracy. The control group only read cases and never practised with a simulated patient. Source: [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]
 - Interview scores were higher with a human patient than with a text-based AI patient (23.9 vs 22.7, p = .001). Source: [[Yanagita et al. 2026 - AI versus human standardized patient]]
 - Students rated their own active engagement higher with the AI patient (6.2 vs 5.8 of 7); satisfaction and rapport did not differ significantly. Source: [[Yanagita et al. 2026 - AI versus human standardized patient]]
 - Adaptive support on demand was more balanced and let students choose what they needed (design study). Source: [[Chen et al. 2026 - Metacognitive scaffolding for clinical reasoning beyond Socratic questioning]]

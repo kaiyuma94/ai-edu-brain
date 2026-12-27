@@ -370,3 +370,10 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - 8 notes from the December study watch are no longer unverified (abstract read): Veng & Rutherford, Xing, Huang (answer machine), Kim & Jho, Fang, Sheng, Yusuf, Huang & Sitler. Each note says which numbers are still only from the watch. "(unverified)" removed on concept pages and in the index
 - 19 other notes got limits or corrections from the recheck, in a dated callout. Largest changes: [[Shaw & Nave 2026 - Thinking fast, slow, and artificial]] (rewards with feedback did reduce surrender), [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]] (control group never practised with a patient), [[Jones et al. 2026 - Do people trust AI assistants even when they are consistently wrong]] (48% vs 38% not significant)
 - Evidence added to 13 concepts; new lines under *Tensions and open questions* in Performance–learning dissociation, Socratic questioning and LLM virtual patients
+
+## 2026-12-27 fix | Concept lines corrected after the observatory recheck (Kai's request)
+- [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]: help shrank, not "disappeared"; what was left is unclear. On [[Performance–learning dissociation]] and [[Cognitive offloading]]
+- [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]: seven-week result is unsettled. On [[Performance–learning dissociation]]
+- [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]: −0.37 SD holds for exactly matched sections only. On [[Performance–learning dissociation]]
+- [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]: controls never practised with a simulated patient. On [[Socratic questioning]] and [[LLM virtual patients]]
+- Weekly method (.claude/skills/observatory-link/SKILL.md): future updates also correct concept lines when a paper's record changes

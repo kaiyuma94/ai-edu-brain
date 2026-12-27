@@ -48,7 +48,7 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - High-fluency explanations tripled calibration bias (10.95 vs ~2–3). Source: [[Zhang 2026 - When AI makes learning feel effortless]]
 - Better three-day topic recall (watch: 64.6% vs 45.6%). Source: [[Kewenig et al. 2026 - Metacognitive scaffolds create productive friction]]
 - No effect on exam performance: skill does not automatically change learning. Source: [[Xiao et al. 2026 - Brief instruction improves learning-oriented prompting]]
-- AI tutor access: grades −0.37 SD, LMS participation −0.90 SD. Source: [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]
+- AI tutor access: grades −0.37 SD in exactly matched sections, smaller and uncertain in the full sample (−2.88 points, p < .10); LMS participation −0.90 SD (working paper; unknown whether exams were AI-free). Source: [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]
 
 ### From the AI cognition watch
 - After AI was withdrawn: 24.6% correct for scaffold first vs 14.4% for assistant first (OR 2.19, 95% CI 1.15–4.14); unsupported students 9.0%. Source: [[Fan et al. 2026 - Human-first learning]]
@@ -61,7 +61,7 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - AI versus no AI made no difference to unaided performance (d = 0.08, p = .55). Source: [[Li et al. 2026 - Conversational behaviours predict unassisted performance]]
 
 ### From the AI Cognition Observatory
-- No difference on the closed-book test right after the course; seven weeks later the authors report better retention without AI. Source: [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
+- No difference on the closed-book test right after the course; the paper contradicts itself on who did better seven weeks later, so that result is unsettled (not randomised). Source: [[Albadarin et al. 2026 - AI-assisted debugging, learning and retention]]
 - Consultants scored higher on three data science tasks with ChatGPT, with no evidence of more technical knowledge without it. Source: [[Wiles et al. 2026 - Generative AI and the temporary upskilling of knowledge workers]]
 - Better code with ChatGPT (89% vs 69%), lower recall straight away (41% vs 53%) and after 48 hours (39% vs 52%) (preprint). Source: [[Bergh et al. 2026 - Programming students' cognition with ChatGPT]]
 - A commercial 'learning mode' scored 13.0 points below teaching and 16.5 points below the ordinary chatbot on a test without AI, while worksheet scores were higher (g = 0.66) (preprint). Source: [[Lyu, Chung & Zhang 2026 - Do AI learning modes improve learning outcomes]]
@@ -71,7 +71,7 @@ It is the central finding of the 'effects of AI on learning' literature, and it 
 - Learning from LLM summaries led to sparser, less original advice than web search, even with the same facts. Source: [[Melumad & Yun 2025 - Large language models versus web search on depth of learning]]
 - Better written clinical reasoning with ChatGPT (median 9.50 vs 8.50 of 10), slightly worse one month later without it (difference 0.48 points, 95% CI 0.16–0.80) (preprint). Source: [[Errifaiy et al. 2026 - Guided ChatGPT use and clinical reasoning one month later]]
 - Socratic AI feedback beat direct answers on near transfer after seven days (OR 1.80, 95% CI 1.40–2.30) (preprint). Source: [[Lu, Zhang & Li 2026 - Socratic AI feedback and learning transfer]]
-- Help from GPT-4o in spotting misinformation disappeared as soon as it was removed (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
+- Help from GPT-4o in spotting misinformation shrank once it was removed; whether any was left is unclear (p = .07 on the main measure, small effects on others) (preprint). Source: [[Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation]]
 - LLM practice: +5.1 points straight away, −4.1 points after three weeks without AI, but randomisation tests did not confirm the later loss (p = 0.21–0.33). Source: [[Li 2026 - Scaffold or crutch, LLM practice in vocational education]]
 - A custom GPT in 12 weeks of problem-based training improved critical thinking (+7.11 points on the Cornell test, 95% CI 4.50–9.72). Source: [[Shalong et al. 2024 - Custom GPT for self-directed learning in medical students]]
 - A curriculum-aligned GPT improved preparation (10.3 vs 9.4 of 12) and group discussion, with no clear difference in retention. Source: [[Roark et al. 2026 - Curriculum-aligned GPT for pathology self-study]]

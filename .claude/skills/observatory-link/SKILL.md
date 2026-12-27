@@ -23,7 +23,7 @@ The observatory holds every paper. The vault holds a list of all of them, and fu
    - Usually 0 to 5 notes a week. There is no quota.
    - Two ids can be one paper (a preprint on two servers, or a preprint and its article): give both the same note.
 4. Write the notes (below), then `note ID "NAME"` or `skip ID "REASON"` for each.
-5. Changed papers: update the vault note if the finding, status or limitations changed, and give a skipped paper a second look.
+5. Changed papers: update the vault note if the finding, status or limitations changed, and give a skipped paper a second look. Then search the concept pages for lines that link to that note, and correct every line the change makes wrong or too strong. Name corrected claims in `log.md`.
 6. Comparisons: when studies contrast or qualify each other, add one line under *Tensions and open questions* on the concept page, with both notes and why they may differ. Skip a comparison that is already there or adds nothing.
 7. `seen`, `render`, `validate`. Add the new notes to `index.md` and one entry to `log.md`. A week with only a refreshed list needs no log entry.
 8. Save as the scheduled task or Kai says, then check that the push arrived.
@@ -35,7 +35,7 @@ Follow *Ingest* in `CLAUDE.md`, with a recent observatory note as the example (s
 - **Read the abstract or paper yourself** before writing: Europe PMC, OpenAlex, `export.arxiv.org`, the PubMed connector or a page reader. `verified: true` and `read:` describe what was read for this note, not what the observatory read. If nothing can be opened, skip the paper with that reason.
 - A number or limitation that comes only from the observatory record is attributed to it in the note.
 - Keep apart: results with AI, without AI straight afterwards, and later. "No difference found" is not "no effect". Mark preprints.
-- Each key claim also goes on its concept pages, under *From the AI Cognition Observatory*, with the source link. Add that heading when it is missing. Never edit other evidence lines.
+- Each key claim also goes on its concept pages, under *From the AI Cognition Observatory*, with the source link. Add that heading when it is missing. Correct an existing line only when its paper changed in the observatory (step 5). Never edit other evidence lines.
 - *Connection to Kai's work* links only ideas and projects you have read, and says whether the paper supports, complicates or contradicts them. Never edit Kai's own notes. No synthesis pages.
 - Plain English and short sentences.
 
