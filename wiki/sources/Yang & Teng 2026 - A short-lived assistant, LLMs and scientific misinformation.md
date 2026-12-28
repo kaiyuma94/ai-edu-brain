@@ -20,18 +20,18 @@ found_via: "[[AI Cognition Observatory papers]]"
 observatory_id: "doi:10.21203/rs.3.rs-12089847/v1"
 tags: [topic/ai-and-learning]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Yang & Teng 2026 - A short-lived assistant, LLMs and scientific misinformation
 
 > [!summary]
-> GPT-4o's answers helped people tell true from false science statements, but the advantage was gone once the answers were removed.
+> GPT-4o's answers helped people tell true from false science statements, but the advantage shrank once the answers were removed. Whether any of it was left is unclear.
 
 > [!note] Read from: abstract
 > Checked on 2026-12-26. The observatory agent read the full text; this note was written from the abstract and the observatory record.
 
 ## Key claims
-- Help from GPT-4o in spotting misinformation disappeared as soon as it was removed → [[Performance–learning dissociation]] · [[Cognitive offloading]]
+- Help from GPT-4o in spotting misinformation shrank once it was removed; whether any was left is unclear (numbers from the observatory: p = .07 on the main measure, small effects on others) → [[Performance–learning dissociation]] · [[Cognitive offloading]]
 - Caveats: Preprint. Fixed AI answers rather than a chat, and the same statements in the same session.
 
 ## Concepts and entities
