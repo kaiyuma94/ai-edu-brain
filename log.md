@@ -377,3 +377,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 - [[Liu et al. 2026 - Course-integrated AI tutoring randomized university trial]]: −0.37 SD holds for exactly matched sections only. On [[Performance–learning dissociation]]
 - [[Yang et al. 2026 - Multi-agent AI patient for clinical interview training]]: controls never practised with a simulated patient. On [[Socratic questioning]] and [[LLM virtual patients]]
 - Weekly method (.claude/skills/observatory-link/SKILL.md): future updates also correct concept lines when a paper's record changes
+
+## 2026-12-27 note | Evidence base for the NVMO scenario app (Kai's request)
+- New: [[Evidence base for the scenario app]] in the NVMO project, linked from its hub: link to the source list, status, and six papers still read as abstract only
+- One to-do for Kai, planned for 2027-01-04: get the PDFs of those six papers
