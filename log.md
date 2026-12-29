@@ -381,3 +381,7 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 ## 2026-12-27 note | Evidence base for the NVMO scenario app (Kai's request)
 - New: [[Evidence base for the scenario app]] in the NVMO project, linked from its hub: link to the source list, status, and six papers still read as abstract only
 - One to-do for Kai, planned for 2027-01-04: get the PDFs of those six papers
+
+## 2026-12-29 fix | Warning on Gerlich 2025
+- [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]: the journal published an [expression of concern](https://www.mdpi.com/2075-4698/16/12/475) about the data on 21 December 2026. Warning added there and on [[Cognitive offloading]] and [[Deskilling, never-skilling and mis-skilling]]
+- The Npuls grant draft also cites this paper; its text is unchanged until Kai decides
