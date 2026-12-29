@@ -12,12 +12,15 @@ read: abstract
 status: ingested
 tags: [topic/ai-judgement, method/survey]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-29
 ---
 # Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking
 
 > [!summary]
 > Mixed-methods study (survey of 666 UK participants, interviews with 50). Heavier AI tool use correlated with lower critical thinking scores, mediated by cognitive offloading. Younger participants were more dependent on AI and scored lower; higher education was associated with better critical thinking regardless of AI use. Widely cited, but self-report and correlational; a correction was published in 2025.
+
+> [!warning] Under investigation (21 December 2026)
+> The journal published an [expression of concern](https://www.mdpi.com/2075-4698/16/12/475) about the accuracy of the data in this paper and is investigating. Don't use it as evidence until that is settled. All eight critical thinking items in its questionnaire are self-report.
 
 **Read from abstract only.** Treat claims as provisional.
 
