@@ -8,7 +8,7 @@ status: draft
 summary: "First full draft of the Npuls AIDO proposal (v0.1, by Claude): values-based reflection cycle on own AI use, SCOPE approach, CIMO, method, timeline, budget, ethics."
 raw:
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-29
 ---
 # Proposal draft v0.1 (Dec 2026)
 
@@ -25,7 +25,7 @@ updated: 2026-12-11
 
 ## 1. Rationale
 
-Students use generative AI daily, for study tasks and in private life, mostly without explicit guidance. Choices about AI use are therefore shaped less by formal rules than by what is easy and by what peers and teachers implicitly signal: the hidden curriculum (Hafferty & Franks, 1994; Ma & Smit, 2026). Choosing the path of least effort is a rational default, as people avoid anticipated cognitive demand (Kool et al., 2010 **[TBC: verify reference]**). With GenAI this default has consequences. Offloading cognitive work to AI can turn into cognitive surrender, uncritically adopting AI output (Risko & Gilbert, 2016; Shaw & Nave, 2026, preprint), and unguided use can raise performance while reducing learning (Bastani et al., 2025) or weaken self-regulation and critical thinking (Fan et al., 2025; Lee et al., 2025; Gerlich, 2025).
+Students use generative AI daily, for study tasks and in private life, mostly without explicit guidance. Choices about AI use are therefore shaped less by formal rules than by what is easy and by what peers and teachers implicitly signal: the hidden curriculum (Hafferty & Franks, 1994; Ma & Smit, 2026). Choosing the path of least effort is a rational default, as people avoid anticipated cognitive demand (Kool et al., 2010 **[TBC: verify reference]**). With GenAI this default has consequences. Offloading cognitive work to AI can turn into cognitive surrender, uncritically adopting AI output (Risko & Gilbert, 2016; Shaw & Nave, 2026, preprint), and unguided use can raise performance while reducing learning (Bastani et al., 2025) or weaken self-regulation (Fan et al., 2025), critical thinking effort (Lee et al., 2025) and reasoning straight afterwards without AI (Liu et al., 2026).
 
 Most institutional responses address this with rules, declarations and assessment redesign. These are necessary but do not help students develop their own ethical judgement about when and why to use AI. That judgement depends on values (efficiency, creativity, sustainability, ownership, honesty, care), and people are often unaware of the values underlying their behaviour. Every choice for AI also trades off values: gaining speed may mean losing creativity, ownership or sustainability. Students recognise benefits of GenAI more readily than risks and individually name only a few of its ethical, social and environmental implications (Quince & Nikolic, 2025).
 
@@ -167,10 +167,10 @@ Rates follow the government rates guide **[TBC: correct rates per scale; amounts
 - Fleer, J., Smit, M. J., Boer, H. J., Knevel, M., Velthuis, F., Trippenzee, M., de Carvalho Filho, M. A., & Scholtens, S. (2025). An evidence-informed pedagogical approach to support professional identity formation in medical students: AMEE Guide No. 171. *Medical Teacher*, 47(4), 580–588.
 - Friedman, B., & Hendry, D. G. (2012). The Envisioning Cards. *Proceedings of CHI 2012*, 1145–1148.
 - Garcia, T., et al. (2024). The effect of value-focused discussions on scientists' ethical decision making. arXiv preprint 2401.06292.
-- Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. *Societies*, 15(1), 6.
 - Hafferty, F. W., & Franks, R. (1994). The hidden curriculum, ethics teaching, and the structure of medical education. *Academic Medicine*.
 - Kool, W., McGuire, J. T., Rosen, Z. B., & Botvinick, M. M. (2010). Decision making and the avoidance of cognitive demand. *Journal of Experimental Psychology: General* **[TBC: verify]**.
 - Lee, H.-P., et al. (2025). The impact of generative AI on critical thinking. *CHI 2025*.
+- Liu, C., et al. (2026). Borrowed or kept? How self-generation-first and direct-adoption AI workflows shape immediate unaided reasoning. *Frontiers in Psychology*, 17, 1910545.
 - Ma, K. Y., & Smit, M. J. (2026). Verantwoord generatieve kunstmatige intelligentie-gebruik van de student begint bij de docent. *Tijdschrift voor Urologie*, 16(6).
 - Meijerman, I., Wijsman, L., & Kirschner, F. (2025). Adding a scholarly analysis of teaching and learning to SoTL: the Utrecht Roadmap for SoTL. *International Journal for Academic Development*, 30(4), 474–488.
 - Powell, R. (2026). Values-led generative AI in design education: a toolkit for confident, critical practice. ALT blog.

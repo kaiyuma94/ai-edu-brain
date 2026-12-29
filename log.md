@@ -384,4 +384,4 @@ Append-only. Newest at the bottom. Format: `## YYYY-MM-DD op | subject` followed
 
 ## 2026-12-29 fix | Warning on Gerlich 2025
 - [[Gerlich 2025 - AI tools in society, cognitive offloading and critical thinking]]: the journal published an [expression of concern](https://www.mdpi.com/2075-4698/16/12/475) about the data on 21 December 2026. Warning added there and on [[Cognitive offloading]] and [[Deskilling, never-skilling and mis-skilling]]
-- The Npuls grant draft also cites this paper; its text is unchanged until Kai decides
+- Npuls grant draft: citation replaced by Liu et al. (2026), "Borrowed or kept?", with Kai's OK
